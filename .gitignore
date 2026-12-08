@@ -1,0 +1,6 @@
+# Source workbooks hold booking numbers and real spend — never publish them.
+source/*.xlsx
+*.xlsx
+*.docx
+__pycache__/
+.DS_Store
