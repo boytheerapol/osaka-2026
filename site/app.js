@@ -111,20 +111,22 @@
     const cols = ["#c8402b", "#d9642b", "#e3a15a", "#a8331f"];
     const leaves = Array.from({ length: 16 }, (_, i) =>
       `<g transform="translate(${rnd(40, 680).toFixed(0)},0) scale(${rnd(0.9, 1.6).toFixed(2)})"><path d="M0 -6 L2 -1.5 L6.5 -3 L3.5 1 L5 6 L0 3.5 L-5 6 L-3.5 1 L-6.5 -3 L-2 -1.5Z" fill="${cols[i % 4]}" style="transform-box:fill-box;transform-origin:center;animation:h-leaf ${rnd(9, 15).toFixed(1)}s ease-in-out ${(-rnd(0, 15)).toFixed(1)}s infinite"/></g>`).join("");
-    const lantern = (x, y, c, dk, delay) => `<g class="sw" style="animation-delay:${delay}s"><line x1="${x}" y1="${y}" x2="${x}" y2="${y + 8}" stroke="#3a4a6e"/><rect x="${x - 8}" y="${y + 8}" width="16" height="22" rx="7" fill="${c}"/><rect x="${x - 8}" y="${y + 16}" width="16" height="2" fill="${dk}"/></g>`;
+    const lantern = (x, y, c, dk, delay) => `<g class="sw" style="animation-delay:${delay}s"><line x1="${x}" y1="${y}" x2="${x}" y2="${y + 8}" style="stroke:var(--h-string)"/><rect x="${x - 8}" y="${y + 8}" width="16" height="22" rx="7" fill="${c}"/><rect x="${x - 8}" y="${y + 16}" width="16" height="2" fill="${dk}"/></g>`;
     return `<svg viewBox="0 0 680 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="ภาพวาดคืนฤดูหนาวในคันไซ: ปราสาทโอซาก้า ซุ้มโทริอิสีแดง ต้นคริสต์มาส กวางนาระ และรถไฟ ท่ามกลางหิมะและใบเมเปิลที่ร่วงลงมา">
-      <rect width="680" height="440" fill="#0f1a33"/>
-      <circle cx="520" cy="118" r="36" fill="#f3e7c9"/><circle cx="536" cy="106" r="34" fill="#0f1a33"/>
-      <g fill="#f3e7c9"><circle class="tw" cx="430" cy="190" r="1.4"/><circle class="tw" cx="600" cy="210" r="1.4" style="animation-delay:.5s"/><circle class="tw" cx="640" cy="90" r="1.4" style="animation-delay:1s"/><circle class="tw" cx="470" cy="60" r="1.4" style="animation-delay:.3s"/><circle class="tw" cx="380" cy="230" r="1.4" style="animation-delay:.8s"/></g>
-      <path d="M500 28 Q590 58 680 30" fill="none" stroke="#3a4a6e" stroke-width="1"/>
+      <rect width="680" height="440" style="fill:var(--h-sky)"/>
+      <g class="sun"><circle cx="520" cy="118" r="82" fill="#f8cfa3" opacity=".22"/><circle cx="520" cy="118" r="60" fill="#f8cfa3" opacity=".4"/><circle cx="520" cy="118" r="38" fill="#ec8a52"/></g>
+      <g class="cloud" style="fill:#fffaf1"><g class="drift"><rect x="360" y="62" width="110" height="18" rx="9"/><rect x="384" y="50" width="56" height="20" rx="10"/></g><g class="drift" style="animation-delay:-6s"><rect x="452" y="150" width="130" height="18" rx="9"/><rect x="480" y="138" width="60" height="20" rx="10"/></g><g class="drift" style="animation-delay:-11s"><rect x="40" y="210" width="90" height="14" rx="7"/></g></g>
+      <g class="moon"><circle cx="520" cy="118" r="36" fill="#f3e7c9"/><circle cx="536" cy="106" r="34" style="fill:var(--h-sky)"/></g>
+      <g class="stars" fill="#f3e7c9"><circle class="tw" cx="430" cy="190" r="1.4"/><circle class="tw" cx="600" cy="210" r="1.4" style="animation-delay:.5s"/><circle class="tw" cx="640" cy="90" r="1.4" style="animation-delay:1s"/><circle class="tw" cx="470" cy="60" r="1.4" style="animation-delay:.3s"/><circle class="tw" cx="380" cy="230" r="1.4" style="animation-delay:.8s"/></g>
+      <path d="M500 28 Q590 58 680 30" fill="none" style="stroke:var(--h-string)" stroke-width="1"/>
       ${lantern(560, 40, "#c8402b", "#7a1f2b", 0)}${lantern(636, 40, "#e3a15a", "#9a5a24", 0.7)}
       <g transform="translate(0,100)">
-        <path d="M0 225 L80 200 L170 214 L260 186 L360 206 L460 190 L560 206 L680 192 V340 H0Z" fill="#17233f"/>
-        <g transform="translate(-455,0)" fill="#1f2f52"><rect x="588" y="140" width="10" height="70"/><rect x="580" y="132" width="26" height="10"/><rect x="590" y="116" width="6" height="16"/><path d="M572 210 L614 210 L598 170 L588 170Z"/></g>
-        <rect class="tw" x="136" y="118" width="4" height="4" fill="#e3a15a" style="animation-duration:2.4s"/>
+        <path d="M0 225 L80 200 L170 214 L260 186 L360 206 L460 190 L560 206 L680 192 V340 H0Z" style="fill:var(--h-hill)"/>
+        <g transform="translate(-455,0)" style="fill:var(--h-tower)"><rect x="588" y="140" width="10" height="70"/><rect x="580" y="132" width="26" height="10"/><rect x="590" y="116" width="6" height="16"/><path d="M572 210 L614 210 L598 170 L588 170Z"/></g>
+        <rect class="tw" x="136" y="118" width="4" height="4" style="fill:var(--h-win);animation-duration:2.4s"/>
         <g transform="translate(26,0)">
-          <g fill="#24365c"><rect x="236" y="214" width="120" height="44"/><path d="M224 214 L368 214 L346 200 L246 200Z"/><rect x="258" y="182" width="76" height="20"/><path d="M248 184 L344 184 L328 170 L264 170Z"/><rect x="274" y="152" width="44" height="20"/><path d="M264 154 L328 154 L314 140 L278 140Z"/><path d="M290 140 L302 140 L296 130Z"/></g>
-          <g fill="#e3a15a" class="win"><rect x="252" y="226" width="6" height="8"/><rect x="272" y="226" width="6" height="8"/><rect x="314" y="226" width="6" height="8"/><rect x="334" y="226" width="6" height="8"/><rect x="272" y="188" width="5" height="7"/><rect x="315" y="188" width="5" height="7"/><rect x="293" y="158" width="5" height="7"/></g>
+          <g style="fill:var(--h-castle)"><rect x="236" y="214" width="120" height="44"/><path d="M224 214 L368 214 L346 200 L246 200Z"/><rect x="258" y="182" width="76" height="20"/><path d="M248 184 L344 184 L328 170 L264 170Z"/><rect x="274" y="152" width="44" height="20"/><path d="M264 154 L328 154 L314 140 L278 140Z"/><path d="M290 140 L302 140 L296 130Z"/></g>
+          <g style="fill:var(--h-win)" class="win"><rect x="252" y="226" width="6" height="8"/><rect x="272" y="226" width="6" height="8"/><rect x="314" y="226" width="6" height="8"/><rect x="334" y="226" width="6" height="8"/><rect x="272" y="188" width="5" height="7"/><rect x="315" y="188" width="5" height="7"/><rect x="293" y="158" width="5" height="7"/></g>
         </g>
         <g transform="translate(8,0)">
           <g fill="#c8402b"><rect x="404" y="206" width="6" height="56"/><rect x="452" y="206" width="6" height="56"/><path d="M392 198 Q431 192 470 198 L470 204 L392 204Z"/><rect x="398" y="212" width="66" height="5"/><rect x="428" y="204" width="6" height="8"/></g>
@@ -132,16 +134,16 @@
           <g fill="#86291a"><rect x="532" y="221" width="4" height="41"/><rect x="562" y="221" width="4" height="41"/><path d="M525 215 Q549 211 573 215 L573 219 L525 219Z"/><rect x="528" y="225" width="42" height="3"/></g>
         </g>
         <g transform="translate(74,0)">
-          <path d="M150 170 L184 252 L116 252Z" fill="#163b33"/>
+          <path d="M150 170 L184 252 L116 252Z" style="fill:var(--h-tree)"/>
           <g fill="#ffd27a"><circle class="tw" cx="150" cy="188" r="2.3"/><circle class="tw" cx="142" cy="208" r="2.3" style="animation-delay:.4s"/><circle class="tw" cx="160" cy="220" r="2.3" style="animation-delay:.8s"/><circle class="tw" cx="134" cy="236" r="2.3" style="animation-delay:.2s"/><circle class="tw" cx="168" cy="240" r="2.3" style="animation-delay:1s"/><circle class="tw" cx="150" cy="246" r="2.3" style="animation-delay:.6s"/></g>
           <circle cx="150" cy="166" r="4.5" fill="#ffd27a"/>
         </g>
-        <rect x="0" y="258" width="680" height="82" fill="#0b1222"/>
-        <g transform="translate(88,0)" fill="#0b1222"><ellipse cx="62" cy="250" rx="24" ry="10"/><path d="M80 246 L90 224 L96 226 L86 250Z"/><ellipse cx="94" cy="222" rx="9" ry="5"/><path d="M42 254 v14 M49 254 v14 M74 254 v14 M81 254 v14" stroke="#0b1222" stroke-width="3"/><path d="M92 218 l-5 -13 M92 212 l-7 -4 M97 218 l3 -13" stroke="#0b1222" stroke-width="2" fill="none"/></g>
-        <line x1="0" y1="290" x2="680" y2="290" stroke="#24365c" stroke-width="2"/>
+        <rect x="0" y="258" width="680" height="82" style="fill:var(--h-ground)"/>
+        <g transform="translate(88,0)" style="fill:var(--h-ground)"><ellipse cx="62" cy="250" rx="24" ry="10"/><path d="M80 246 L90 224 L96 226 L86 250Z"/><ellipse cx="94" cy="222" rx="9" ry="5"/><path d="M42 254 v14 M49 254 v14 M74 254 v14 M81 254 v14" style="stroke:var(--h-ground)" stroke-width="3"/><path d="M92 218 l-5 -13 M92 212 l-7 -4 M97 218 l3 -13" style="stroke:var(--h-ground)" stroke-width="2" fill="none"/></g>
+        <line x1="0" y1="290" x2="680" y2="290" style="stroke:var(--h-track)" stroke-width="2"/>
         <g class="train"><rect x="0" y="272" width="200" height="16" rx="6" fill="#7a1f2b"/><g fill="#ffe3b0"><rect x="14" y="276" width="16" height="6" rx="1"/><rect x="38" y="276" width="16" height="6" rx="1"/><rect x="62" y="276" width="16" height="6" rx="1"/><rect x="110" y="276" width="16" height="6" rx="1"/><rect x="134" y="276" width="16" height="6" rx="1"/><rect x="158" y="276" width="16" height="6" rx="1"/></g></g>
       </g>
-      <g fill="#e8eefc" opacity=".75">${snow}</g><g>${leaves}</g>
+      <g style="fill:var(--h-snow)" opacity=".8">${snow}</g><g>${leaves}</g>
     </svg>`;
   }
 
