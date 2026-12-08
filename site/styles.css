@@ -64,7 +64,7 @@ h1{font-size:28px}h2{font-size:22px;margin-top:28px}h3{font-size:17px}
 /* ---------- hero ---------- */
 /* Light theme = winter morning with the sun; dark theme = Christmas night with the moon. */
 .hero{--h-sky:#f6e6cf;--h-string:#c4a88d;--h-hill:#ecd4b4;--h-tower:#cdb397;--h-castle:#5b5470;--h-win:#f6e6cf;
-  --h-tree:#2f5b47;--h-ground:#3f3a52;--h-track:#6d6784;--h-snow:#ffffff;
+  --h-tree:#2f5b47;--h-ground:#3f3a52;--h-track:#6d6784;--h-snow:#9ab8dc;
   --h-kicker:#b5321f;--h-title:#1b2033;--h-sub:#5b5470;--h-sub-b:#1b2033}
 :root[data-theme=dark] .hero{--h-sky:#0f1a33;--h-string:#3a4a6e;--h-hill:#17233f;--h-tower:#1f2f52;--h-castle:#24365c;--h-win:#e3a15a;
   --h-tree:#163b33;--h-ground:#0b1222;--h-track:#24365c;--h-snow:#e8eefc;
