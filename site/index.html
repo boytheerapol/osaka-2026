@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Osaka 2026 · Osaka Kyoto Nara Uji</title>
+  <meta name="description" content="โปรแกรมทริป Osaka · Kyoto · Nara · Uji 19–26 ธ.ค. 2026">
+  <meta name="theme-color" content="#f8efe0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17120f" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Osaka 2026">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+Thai:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="หน้าแรก"><span class="brand-mark" aria-hidden="true">大阪</span><span class="brand-text">OSAKA <b>2026</b></span></a>
+    <div class="top-actions">
+      <button class="mode-toggle" id="modeToggle" type="button" aria-pressed="false">
+        <span class="mode-icon" aria-hidden="true">🚆</span><span class="mode-label">โหมดเดินทาง</span>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="สลับธีมมืด/สว่าง">🌓</button>
+    </div>
+  </header>
+  <div class="offline-pill" id="offlinePill" hidden>ออฟไลน์ · ใช้ข้อมูลที่บันทึกไว้</div>
+  <main id="main" tabindex="-1"><p class="loading">กำลังโหลดโปรแกรม…</p></main>
+  <nav class="tabbar" id="tabbar" aria-label="เมนูหลัก">
+    <a href="#/" data-tab="home"><span aria-hidden="true">🏮</span><small>ภาพรวม</small></a>
+    <a href="#/day/1" data-tab="day"><span aria-hidden="true">🗓️</span><small>รายวัน</small></a>
+    <a href="#/eat" data-tab="eat"><span aria-hidden="true">🍜</span><small>กิน</small></a>
+    <a href="#/explore" data-tab="explore"><span aria-hidden="true">🛍️</span><small>ช้อป/เที่ยว</small></a>
+    <a href="#/guide" data-tab="guide"><span aria-hidden="true">📘</span><small>คู่มือ</small></a>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
