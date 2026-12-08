@@ -306,6 +306,7 @@ def main():
             "intro": dm.get("intro", ""),
             "depart": dm.get("depart", ""),
             "places": dm.get("places", []),
+            "stops": dm.get("stops", []),
             "highlight": o.get("highlight", ""),
             "hotel": o.get("hotel", ""),
             "routeUrl": o.get("routeUrl", ""),

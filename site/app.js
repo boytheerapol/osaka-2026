@@ -81,24 +81,43 @@
   const mapBtn = (url, label = "🗺 เปิด Google Maps", cls = "btn-map") =>
     safeUrl(url) ? `<a class="btn ${cls} btn-sm" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>` : "";
 
-  function carousel(photos) {
+  const httpsUrl = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u || "") ? u : "");
+  function carousel(photos, label = "รูปไฮไลท์", eager = false) {
     if (!photos || !photos.length) return "";
     return `<div class="carousel" data-carousel>
-      <div class="slides" tabindex="0" aria-label="รูปไฮไลท์ของวัน">
-        ${photos.map((p, i) => `<figure class="slide"><img src="${esc(p.url)}" alt="${esc(p.caption)}" loading="${i ? "lazy" : "eager"}" decoding="async">
-          <figcaption>${esc(p.caption)}<small>📷 ${esc(p.credit)} · <a href="${esc(safeUrl(p.page))}" target="_blank" rel="noopener">ที่มา</a></small></figcaption></figure>`).join("")}
+      <div class="slides" tabindex="0" aria-label="${esc(label)}">
+        ${photos.map((p, i) => `<figure class="slide"><img src="${esc(p.src || p.url)}" alt="${esc(p.caption)}" loading="${!i && eager ? "eager" : "lazy"}" decoding="async">
+          <figcaption>${esc(p.caption)}<small>${esc(p.credit)}${httpsUrl(p.page) ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ที่มา</a>` : ""}</small></figcaption></figure>`).join("")}
       </div>
       ${photos.length > 1 ? `<button class="cbtn prev" type="button" aria-label="รูปก่อนหน้า">‹</button><button class="cbtn next" type="button" aria-label="รูปถัดไป">›</button>
       <div class="dots">${photos.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>` : ""}
     </div>`;
   }
+  // Carousels advance every 4.5 s while on screen; touch, hover or focus pauses them; reduced motion turns autoplay off.
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  let carouselIo = null;
   function initCarousels(root) {
+    carouselIo?.disconnect();
+    carouselIo = new IntersectionObserver((es) => es.forEach((e) => { e.target._visible = e.isIntersecting; }), { threshold: 0.6 });
     $$("[data-carousel]", root).forEach((c) => {
-      const sl = $(".slides", c), dots = $$(".dots i", c);
-      const go = (d) => { const w = sl.clientWidth; sl.scrollTo({ left: Math.round(sl.scrollLeft / w + d) * w, behavior: "smooth" }); };
-      sl.addEventListener("scroll", () => { const i = Math.round(sl.scrollLeft / sl.clientWidth); dots.forEach((x, k) => x.classList.toggle("on", k === i)); }, { passive: true });
-      $(".prev", c)?.addEventListener("click", () => go(-1));
-      $(".next", c)?.addEventListener("click", () => go(1));
+      const sl = $(".slides", c), dots = $$(".dots i", c), n = dots.length;
+      let pausedUntil = 0;
+      const hold = (ms = 8000) => { pausedUntil = Date.now() + ms; };
+      const idx = () => Math.round(sl.scrollLeft / sl.clientWidth);
+      const to = (i) => sl.scrollTo({ left: ((i + n) % n) * sl.clientWidth, behavior: "smooth" });
+      sl.addEventListener("scroll", () => { const i = idx(); dots.forEach((x, k) => x.classList.toggle("on", k === i)); }, { passive: true });
+      $(".prev", c)?.addEventListener("click", () => { hold(); to(idx() - 1); });
+      $(".next", c)?.addEventListener("click", () => { hold(); to(idx() + 1); });
+      if (n < 2) return;
+      ["pointerdown", "wheel", "focusin"].forEach((ev) => c.addEventListener(ev, () => hold(), { passive: true }));
+      c.addEventListener("mouseenter", () => hold(1e9));
+      c.addEventListener("mouseleave", () => hold(2000));
+      carouselIo.observe(c);
+      const t = setInterval(() => {
+        if (!c.isConnected) return clearInterval(t);
+        if (calm.matches || !c._visible || document.hidden || Date.now() < pausedUntil) return;
+        to(idx() + 1);
+      }, 4500);
     });
   }
   const dayLabel = (d) => `D${d.n} · ${d.date.replace(" 2026", "")}`;
@@ -152,6 +171,7 @@
     const m = f.route.match(/\((\w{3})\)\s*([\d:]+).*\((\w{3})\)\s*([\d:]+)(.*)$/);
     return m ? { from: m[1], dep: m[2], to: m[3], arr: m[4] + m[5].trim() } : null;
   };
+  const cover = (d) => (d.stops || []).find((s) => s.kind !== "meal" && s.photos?.length)?.photos[0] || d.photos?.[0] || {};
   function viewHome() {
     return `
     <section class="hero">
@@ -167,7 +187,7 @@
     <div class="sec-head"><h2>โปรแกรม 8 วัน</h2><span class="muted">แตะเพื่อดูรายละเอียด</span></div>
     <div class="days">${T.days.map((d) => `
       <a class="dcard" href="#/day/${d.n}">
-        <div class="thumb" style="background-image:url('${esc(d.photos[0]?.url || "")}')" role="img" aria-label="${esc(d.photos[0]?.caption || "")}"><b>D${d.n}</b></div>
+        <div class="thumb" style="background-image:url('${esc(cover(d).src || cover(d).url || "")}')" role="img" aria-label="${esc(cover(d).caption || "")}"><b>D${d.n}</b></div>
         <div class="body">
           <div class="meta"><span>${esc(d.dateLabel || d.date)}</span><span class="when">${esc(d.depart)}</span></div>
           <h3>${esc(d.title)}</h3>
@@ -197,18 +217,46 @@
     const prev = T.days.find((x) => x.n === d.n - 1), next = T.days.find((x) => x.n === d.n + 1);
     return `
     ${dayBar("day", d.n)}
-    ${carousel(d.photos)}
-    <p class="eyebrow">${esc(dayLabel(d))}</p><h1>${esc(d.title)}</h1>
-    <p>${esc(d.intro)}</p>
-    <h2>โปรแกรมของวัน</h2>
-    <ul class="tl">${d.timeline.map((t) => `<li>
-      <div><span class="t">${esc(t.time)}</span> · <strong>${esc(t.title)}</strong></div>
-      ${t.place ? `<div class="place">${esc(t.place)}</div>` : ""}
-      ${t.food ? `<div class="food">${esc(t.food)}</div>` : ""}
-    </li>`).join("")}</ul>
-    <div class="row" style="justify-content:space-between;margin-top:16px">
-      ${prev ? `<a class="btn" href="#/day/${prev.n}">‹ D${prev.n}</a>` : "<span></span>"}${next ? `<a class="btn" href="#/day/${next.n}">D${next.n} ›</a>` : ""}
-    </div>${footer()}`;
+    <header class="dayhead">
+      <p class="eyebrow">${esc(dayLabel(d))}${d.depart ? ` · ${esc(d.depart)}` : ""}</p>
+      <h1>${esc(d.title)}</h1>
+      ${d.intro ? `<p class="lede">${esc(d.intro)}</p>` : ""}
+    </header>
+    ${stopsHtml(d)}
+    <nav class="daynav">
+      ${prev ? `<a href="#/day/${prev.n}"><small>วันก่อนหน้า</small>D${prev.n} · ${esc(prev.title)}</a>` : "<span></span>"}
+      ${next ? `<a class="nx" href="#/day/${next.n}"><small>วันถัดไป</small>D${next.n} · ${esc(next.title)}</a>` : ""}
+    </nav>${footer()}`;
+  }
+
+  const GROUPS = { kids: "กลุ่มเด็ก · Universal Studios Japan", adults: "กลุ่มผู้ใหญ่ · Kobe" };
+  const kindLabel = (s) => (s.kind === "light" ? "ไฟประดับคริสต์มาส" : s.kind === "meal" ? s.meal || "มื้ออาหาร" : "");
+  function stopHtml(s, i) {
+    const label = kindLabel(s);
+    return `<article class="stop ${esc(s.kind)}">
+      <div class="stop-time"><span>${esc(s.time)}</span></div>
+      <div class="stop-card">
+        ${carousel(s.photos, s.name, i === 0)}
+        <div class="stop-text">
+          ${label ? `<p class="stop-kind">${esc(label)}</p>` : ""}
+          <h2>${esc(s.name)}</h2>${s.jp ? `<p class="jp">${esc(s.jp)}</p>` : ""}
+          ${(s.text || "").split("\n").filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join("")}
+          ${s.signature ? `<p class="sig"><b>เมนูเด่น</b>${esc(s.signature)}</p>` : ""}
+          ${s.season ? `<p class="season">${esc(s.season)}</p>` : ""}
+        </div>
+      </div>
+    </article>`;
+  }
+  function stopsHtml(d) {
+    let out = "", grp = null;
+    (d.stops || []).forEach((s, i) => {
+      if ((s.group || null) !== grp) {
+        grp = s.group || null;
+        if (grp) out += `<h2 class="grouphead">${esc(GROUPS[grp] || grp)}</h2>`;
+      }
+      out += stopHtml(s, i);
+    });
+    return out ? `<div class="stops">${out}</div>` : "";
   }
 
   function dayBar(kind, cur) {

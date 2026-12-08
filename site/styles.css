@@ -160,14 +160,51 @@ h1{font-size:28px}h2{font-size:22px;margin-top:28px}h3{font-size:17px}
 .cbtn.prev{left:10px}.cbtn.next{right:10px}
 @media(min-width:720px){.carousel{margin:4px 0 12px}.slides{border-radius:var(--r)}}
 
-/* ---------- day page timeline (phase 2 will replace) ---------- */
-.tl{list-style:none;margin:0;padding:0}
-.tl li{border-left:2px solid var(--line-2);padding:2px 0 16px 16px;margin-left:6px;position:relative}
-.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid var(--bg)}
-.tl .t{font-weight:500;color:var(--red)}
-.tl .place{color:var(--mute);font-size:14px}
-.tl .detail{font-size:15px}
-.tl .food{font-size:14px}
+/* ---------- day page: story stops ---------- */
+.dayhead{margin:6px 0 8px}
+.dayhead h1{font-size:clamp(28px,7vw,36px);line-height:1.25}
+.lede{font-size:17px;line-height:1.8;color:color-mix(in srgb,var(--ink) 82%,var(--bg));margin:10px 0 0}
+.stops{margin-top:22px}
+.stop{margin:0 0 26px}
+.stop-time{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:13px;font-weight:600;color:var(--red);letter-spacing:.04em}
+.stop-time::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px var(--red-soft)}
+.stop-card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.stop .carousel{margin:0}
+.stop .slides{border-radius:0}
+.stop .dots{position:absolute;left:0;right:0;bottom:10px;margin:0}
+.stop .dots i{background:rgba(255,255,255,.55)}
+.stop .dots i.on{background:#fff}
+.stop .slide figcaption{padding:34px 16px 26px;font-size:13px}
+.stop .cbtn{opacity:0;transition:opacity .2s}
+.stop .carousel:hover .cbtn{opacity:1}
+.stop-text{padding:16px 18px 20px}
+.stop-kind{font-size:12px;letter-spacing:.14em;color:var(--gold);font-weight:600;margin:0 0 4px}
+.stop-text h2{font-size:23px;margin:0}
+.stop-text .jp{margin:2px 0 10px;color:var(--mute);font-size:13px}
+.stop-text p{margin:0 0 10px;font-size:15.5px;line-height:1.8}
+.stop-text p:last-child{margin-bottom:0}
+.sig{background:var(--gold-soft);border-radius:14px;padding:10px 14px;font-size:15px!important;line-height:1.6!important}
+.sig b{display:block;font-size:11.5px;letter-spacing:.14em;color:var(--red);font-weight:600}
+.season{font-size:13.5px!important;color:var(--gold);font-weight:500}
+.season::before{content:"✦ "}
+.stop.meal .stop-card{background:color-mix(in srgb,var(--card) 88%,var(--gold-soft))}
+.stop.light .stop-card{background:#111c36;border-color:#22305a;color:#efe6d3}
+.stop.light .stop-text .jp{color:#9ea7c2}
+.stop.light .stop-kind,.stop.light .season{color:#e3b066}
+.stop.light .stop-time{color:#e3a15a}
+.stop.light .stop-time::before{background:#e3a15a;box-shadow:0 0 0 4px rgba(227,161,90,.25)}
+.grouphead{display:inline-block;font-size:17px;margin:12px 0 16px;padding:6px 14px;border-radius:999px;background:var(--navy-2);color:#f3e7c9}
+.daynav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:30px 0 0}
+.daynav a{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;color:var(--ink);font-family:var(--serif);font-size:15px;line-height:1.4}
+.daynav a small{display:block;font-family:var(--sans);font-size:12px;color:var(--mute);margin-bottom:2px}
+.daynav a.nx{text-align:right;grid-column:2}
+@media(min-width:720px){
+  .stops{position:relative;padding-left:84px}
+  .stops::before{content:"";position:absolute;left:31px;top:8px;bottom:8px;width:1px;background:var(--line-2)}
+  .stop{position:relative}
+  .stop-time{position:absolute;left:-84px;top:0;width:64px;justify-content:center;flex-direction:column;gap:6px;background:var(--bg);padding:2px 0}
+  .grouphead{margin-left:-84px}
+}
 
 /* ---------- travel mode ---------- */
 .daybar{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}

@@ -1,5 +1,5 @@
 /* Offline support: shell stale-while-revalidate, trip.json network-first, Wikimedia photos cached on first view. */
-const VERSION = "osaka26-v4";
+const VERSION = "osaka26-v5";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json", "icons/icon.svg", "icons/icon-192.png", "qr.svg"];
 
 self.addEventListener("install", (e) => {
