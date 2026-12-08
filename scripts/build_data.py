@@ -35,12 +35,26 @@ def scrub(t):
     t = s(t)
     t = re.sub(r"\([^()]*\bv\d[^()]*\)", "", t)        # "(เร็วกว่า v6 ~50 นาที)"
     t = re.sub(r"\s*\((?:เดิม|เคย)[^()]*\)", "", t)             # "(เดิม 08:30)" change-log leftovers
+    t = re.sub(r"\s*\([^()]*\bsheet\s*\d[^()]*\)", "", t)     # "(ดู sheet 8)" workbook pointers
     t = re.sub(r"\bv\d(\.\d)?\s*[:·]\s*", "", t)         # "v7: "
     segs = re.split(r"(?<=\s)·(?=\s)", t)
-    segs = [x for x in segs if not re.search(r"\bv\d(\.\d)?\b|คุณ\s*Boy|ยืนยันจากคุณ|ปรับตามคุณ", x)]
+    segs = [x for x in segs if not re.search(r"\bv\d(\.\d)?\b|คุณ\s*Boy|ยืนยันจากคุณ|ปรับตามคุณ|\bsheet\s*\d", x)]
     t = " · ".join(x.strip() for x in segs if x.strip())
     t = re.sub(r"\s{2,}", " ", t).strip(" ·")
     return t
+
+
+MONEY = re.compile(r"[¥฿]|บาท|เยน|ตามโพย")
+
+
+def nomoney(t):
+    """Customer text: drop '(…¥…)' asides and every '·' segment that mentions money."""
+    t = re.sub(r"\s*\([^()]*(?:[¥฿]|บาท|เยน)[^()]*\)", "", s(t))
+    return " · ".join(x.strip() for x in re.split(r"\s·\s", t) if x.strip() and not MONEY.search(x))
+
+
+assert nomoney("Modan-yaki, Buta-tama (¥800)") == "Modan-yaki, Buta-tama"
+assert nomoney("JR ~50 นาที · ¥840 · ขบวนถี่") == "JR ~50 นาที · ขบวนถี่"
 
 
 def link(cell):
@@ -203,11 +217,10 @@ def parse_daily(ws):
         n = int(m.group(1)) - 18
         out.setdefault(n, []).append({
             "time": scrub(ws.cell(r, 2).value),
-            "title": scrub(ws.cell(r, 3).value),
+            "title": nomoney(scrub(ws.cell(r, 3).value)),
             "place": scrub(ws.cell(r, 4).value),
-            "detail": scrub(ws.cell(r, 5).value),
-            "fee": scrub(ws.cell(r, 6).value),
-            "food": scrub(ws.cell(r, 7).value),
+            "detail": nomoney(scrub(ws.cell(r, 5).value)),
+            "food": nomoney(scrub(ws.cell(r, 7).value)),
             "map": link(ws.cell(r, 9)),
         })
     return out
@@ -259,7 +272,7 @@ def parse_checklist(ws):
         if v[0] and not any(v[1:]):
             continue
         if v[3] == "☐":
-            rows.append({"item": scrub(v[0]), "due": scrub(v[1]), "note": scrub(v[2])})
+            rows.append({"item": nomoney(scrub(v[0])), "due": scrub(v[1]), "note": nomoney(scrub(v[2]))})
     return rows
 
 
@@ -289,7 +302,10 @@ def main():
             "iso": f"2026-12-{18 + n:02d}",
             "dateLabel": o.get("date", ""),
             "title": dm.get("title") or o.get("theme", sd["heading"]),
+            "goTitle": o.get("theme", sd["heading"]),
             "intro": dm.get("intro", ""),
+            "depart": dm.get("depart", ""),
+            "places": dm.get("places", []),
             "highlight": o.get("highlight", ""),
             "hotel": o.get("hotel", ""),
             "routeUrl": o.get("routeUrl", ""),
@@ -318,20 +334,24 @@ def main():
         "flights": flights,
         "hotels": hotels,
         "days": days,
-        "tips": sections,
         "guide": parse_guide(wb[S_GUIDE]),
         "checklist": parse_checklist(wb[S_CHECK]),
-        "food": parse_sectioned(wb[S_FOOD], ["name", "jp", "type", "menu", "price", "note", "near", "_status"]),
-        "cafe": parse_sectioned(wb[S_CAFE], ["name", "jp", "menu", "vibe", "price", "note", "near", "_status"]),
+        "food": parse_sectioned(wb[S_FOOD], ["name", "jp", "type", "menu", "_price", "note", "near", "_status"]),
+        "cafe": parse_sectioned(wb[S_CAFE], ["name", "jp", "menu", "vibe", "_price", "note", "near", "_status"]),
         "shop": parse_sectioned(wb[S_SHOP], ["name", "jp", "type", "highlight", "fit", "note", "near", "_status"]),
-        "more": parse_sectioned(wb[S_MORE], ["name", "jp", "why", "time", "fee", "near", "_status"]),
-        "dataFrom": "Excel v7 · 2 ธ.ค. 2026",
+        "more": parse_sectioned(wb[S_MORE], ["name", "jp", "why", "time", "_price", "near", "_status"]),
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     }
+    # Customer lists never carry prices: drop price columns, strip money from the rest.
     for k in ("food", "cafe", "shop", "more"):
         for it in trip[k]:
-            it.pop("_status", None)
-    for key in ("tagline", "overview"):
+            for f in ("_status", "_price"):
+                it.pop(f, None)
+            for f in it:
+                if f not in ("map", "area"):
+                    it[f] = nomoney(it[f])
+    # Hand-written customer content (tips cards, shopping areas) lives in source/day_meta.json.
+    for key in ("tagline", "overview", "tipCards", "shopAreas"):
         if key in meta:
             trip[key] = meta[key]
     OUT.parent.mkdir(parents=True, exist_ok=True)

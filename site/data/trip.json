@@ -45,8 +45,15 @@
    "date": "19 ธ.ค. 2026",
    "iso": "2026-12-19",
    "dateLabel": "เสาร์ 19 ธ.ค.",
-   "title": "ถึง Osaka",
+   "title": "สวัสดีโอซาก้า",
+   "goTitle": "ถึง Osaka",
    "intro": "ถึง Kansai Airport แล้วนั่ง Limousine Bus ตรงถึงหน้าโรงแรม Hankyu RESPIRE ที่ Umeda เก็บของ พักผ่อน แล้วเดินไปทาน Tsukemono ที่ Hankyu Umeda Station",
+   "depart": "ถึง 18:15",
+   "places": [
+    "สนามบินคันไซ",
+    "Umeda",
+    "ราเมนสึเกะเมน Menya Takei"
+   ],
    "highlight": "KIX T1 → 🚌 Limousine Bus หน้าโรงแรม RESPIRE (รอบ ≤19:30 · สำรอง: ลง Hankyu Sanbangai) → เช็กอิน → ค่ำ Tsukemen Menya Takei (สำรอง LINKS UMEDA 8F)",
    "hotel": "Hotel Hankyu RESPIRE OSAKA",
    "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Kansai%20International%20Airport%20Terminal%201&destination=Hotel%20Hankyu%20RESPIRE%20OSAKA",
@@ -78,7 +85,6 @@
      "title": "บิน XJ610 DMK → KIX",
      "place": "Kansai International Airport T1 (関西国際空港 第1ターミナル)",
      "detail": "ผ่าน ตม. + ศุลกากร (กรอก Visit Japan Web ก่อนบิน) · รับกระเป๋า",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Kansai%20International%20Airport%20Terminal%201"
     },
@@ -87,7 +93,6 @@
      "title": "ซื้อตั๋ว Limousine Bus",
      "place": "KIX T1 ชั้น 1 ขาเข้า — เคาน์เตอร์/ตู้ขายตั๋วหน้าป้ายรถบัส (リムジンバス乗り場)",
      "detail": "ออกจากประตูขาเข้าชั้น 1 ตรงไปป้ายรถบัสด้านหน้าอาคาร · ซื้อตั๋วไป 'Osaka Sta. (Umeda)' (大阪駅（梅田）) · เคาน์เตอร์รับบัตรเครดิต · ป้ายสาย Umeda = ป้าย 5 (ตามเว็บ KATE — ดูป้ายหน้างานอีกครั้ง)",
-     "fee": "¥1,800/ผู้ใหญ่ · ไม่มีจองที่นั่ง",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Kansai%20International%20Airport%20Terminal%201"
     },
@@ -95,8 +100,7 @@
      "time": "เป้าหมาย 19:15 (สำรอง 19:30)",
      "title": "🚌 Airport Limousine Bus → หน้าโรงแรม RESPIRE",
      "place": "ป้าย Hotel Hankyu RESPIRE OSAKA (Yodobashi Umeda Tower) — UM9",
-     "detail": "⚠️ เฉพาะรอบออกจาก T1 ตั้งแต่ 18:45 ถึง 19:30 ที่จอดหน้า RESPIRE (ถึง ~20:15/20:30) · รอบ 19:45 เป็นต้นไปจอด Hankyu Sanbangai (阪急三番街) แทน → เดินต่อ ~5 นาที · ~60 นาที · ใส่กระเป๋าใต้ท้องรถได้คนละ 2 ใบ · 🎯 เครื่องลง 18:15 + ตม./รับกระเป๋า 7 ท่าน ~45–60 นาที → เป้าหมายรอบ 19:15 · 🆘 แผนสำรอง: ถ้าออกจากด่านไม่ทัน 19:30 ให้ขึ้นรอบ 19:45 / 20:00 / 20:10 / 20:20 … ลงป้าย Hankyu Sanbangai (UM1) แล้วเดินตามป้าย Yodobashi Umeda ~5 นาทีถึงโรงแรม (ดู sheet 3 leg 3) · ถ้ากระเป๋าเยอะ/ผู้สูงอายุเหนื่อย: Taxi 2 คันจาก Hankyu Sanbangai",
-     "fee": "รอบ T1 ที่จอด RESPIRE (UM9): 18:45 / 19:00 / 19:15 / 19:30 → ถึง 19:45 / 20:00 / 20:15 / 20:30 · รอบ 19:45 เป็นต้นไปจอด Hankyu Sanbangai (ถึง 20:43 เป็นต้นไป) · ¥1,800",
+     "detail": "⚠️ เฉพาะรอบออกจาก T1 ตั้งแต่ 18:45 ถึง 19:30 ที่จอดหน้า RESPIRE (ถึง ~20:15/20:30) · รอบ 19:45 เป็นต้นไปจอด Hankyu Sanbangai (阪急三番街) แทน → เดินต่อ ~5 นาที · ~60 นาที · ใส่กระเป๋าใต้ท้องรถได้คนละ 2 ใบ · 🎯 เครื่องลง 18:15 + ตม./รับกระเป๋า 7 ท่าน ~45–60 นาที → เป้าหมายรอบ 19:15 · 🆘 แผนสำรอง: ถ้าออกจากด่านไม่ทัน 19:30 ให้ขึ้นรอบ 19:45 / 20:00 / 20:10 / 20:20 … ลงป้าย Hankyu Sanbangai (UM1) แล้วเดินตามป้าย Yodobashi Umeda ~5 นาทีถึงโรงแรม · ถ้ากระเป๋าเยอะ/ผู้สูงอายุเหนื่อย: Taxi 2 คันจาก Hankyu Sanbangai",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Hotel%20Hankyu%20RESPIRE%20OSAKA"
     },
@@ -105,7 +109,6 @@
      "title": "เช็กอิน",
      "place": "Hotel Hankyu RESPIRE OSAKA (ホテル阪急レスパイア大阪)",
      "detail": "ลงรถหน้าตึก Yodobashi Umeda Tower · ถ้าลงที่ Hankyu Sanbangai: เดิน ~5 นาทีตามป้าย Yodobashi Umeda",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Hotel%20Hankyu%20RESPIRE%20OSAKA"
     },
@@ -113,8 +116,7 @@
      "time": "~20:45–21:45",
      "title": "มื้อค่ำ: Tsukemen ที่ Menya Takei",
      "place": "Kyoto Menya Takei Hankyu Umeda (京都 麺屋たけ井 阪急梅田店) — ในเขตตรวจตั๋ว Hankyu Umeda ชั้น 2 (ข้างบันไดสาย Kobe ประตูกลาง)",
-     "detail": "เช็กอินแล้วเดินไป Hankyu Umeda ~5–7 นาที (ℹ️) · ร้านอยู่ในเขตตรวจตั๋ว ต้องซื้อบัตรเข้าสถานี 入場券 ¥170 · เคาน์เตอร์ 20 ที่ ไม่รับจอง 7 คนอาจแยกนั่ง · เปิดถึง 22:30 (LO 22:00) แต่ซุป/เส้นหมดแล้วปิดเร็วได้ → ไปให้ถึงก่อน ~21:00 · ร้านสำรอง: LINKS UMEDA 8F ในตึกโรงแรม (11:00–23:00, LO 22:30)",
-     "fee": "เมนู Tokusei Tsukemen · งบ ~¥2,500/คน (ตามโพย · รวมบัตรเข้าสถานี ¥170) · จ.–ศ. 11:00–22:30 / ส.–อา. 10:00–22:30",
+     "detail": "เช็กอินแล้วเดินไป Hankyu Umeda ~5–7 นาที (ℹ️) · เคาน์เตอร์ 20 ที่ ไม่รับจอง 7 คนอาจแยกนั่ง · เปิดถึง 22:30 (LO 22:00) แต่ซุป/เส้นหมดแล้วปิดเร็วได้ → ไปให้ถึงก่อน ~21:00 · ร้านสำรอง: LINKS UMEDA 8F ในตึกโรงแรม (11:00–23:00, LO 22:30)",
      "food": "🍜 ค่ำ: Menya Takei (สำรอง LINKS UMEDA 8F)",
      "map": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%20%E9%BA%BA%E5%B1%8B%E3%81%9F%E3%81%91%E4%BA%95%20%E9%98%AA%E6%80%A5%E6%A2%85%E7%94%B0%E5%BA%97"
     }
@@ -250,8 +252,19 @@
    "date": "20 ธ.ค. 2026",
    "iso": "2026-12-20",
    "dateLabel": "อาทิตย์ 20 ธ.ค.",
-   "title": "Nara ครึ่งวัน + Umeda",
+   "title": "กวางนาระ และพระอาทิตย์ตกที่ Umeda Sky",
+   "goTitle": "Nara ครึ่งวัน + Umeda",
    "intro": "ออกแต่เช้าไป Nara ให้อาหารกวางและชม Todai-ji ก่อนกลับ Umeda ช้อป Uniqlo, Nintendo/Pokémon และขึ้น Umeda Sky ชมพระอาทิตย์ตก",
+   "depart": "ออก 08:00",
+   "places": [
+    "Nara Park",
+    "Todai-ji",
+    "Higashimuki",
+    "UNIQLO Umeda",
+    "Nintendo & Pokémon Center",
+    "Umeda Sky Building",
+    "Christmas Market"
+   ],
    "highlight": "ออก 08:00 · Nara Park กวาง · Todai-ji (ถึง 09:30) · เที่ยง Tonkatsu Ganko (ร้านเปิด 11:00) · กลับถึง Umeda ~13:20 · 🧥 Uniqlo (ตึกโรงแรม) · Nintendo & Pokémon · Umeda Sky ชม sunset 16:50 + 🎄 Christmas Market · ค่ำซูชิสายพาน Kantaro 18:00",
    "hotel": "Hotel Hankyu RESPIRE OSAKA",
    "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka%20Station&destination=Grand%20Front%20Osaka&waypoints=JR%20Nara%20Station%7CTodaiji%20Nara%7CTonkatsu%20Ganko%20Nara%7CLINKS%20UMEDA%7CUmeda%20Sky%20Building%7CDaimaru%20Umeda",
@@ -295,7 +308,6 @@
      "title": "อาหารเช้า + ออกจากโรงแรม 08:00",
      "place": "โรงแรม (อาหารเช้ารวมในห้องพัก) / ร้านสะดวกซื้อใกล้ JR Osaka",
      "detail": "ออกจากโรงแรม 08:00 · เวลาเปิดห้องอาหารเช้าของโรงแรมยังไม่ได้ verify → ถ้าไม่ทัน ซื้อจาก konbini แล้วกินบนรถไฟ (LINKS MARCHE 1F เปิด 9:30 ไม่ทัน) · ออกเช้าเพื่อเลี่ยงคนที่ Nara และได้เข้า Ganko ตอนร้านเปิด",
-     "fee": "",
      "food": "🍽 เช้า",
      "map": ""
     },
@@ -303,8 +315,7 @@
      "time": "08:15–09:05",
      "title": "JR Yamatoji Rapid → Nara",
      "place": "JR Osaka (大阪駅) ชานชาลา 1 → JR Nara (JR奈良駅)",
-     "detail": "🎫 ก่อนขึ้นรถ: ซื้อ/เติม ICOCA คนละ ~¥3,000–5,000 ที่เครื่องขายตั๋ว JR Osaka (ใช้เงินสด ~5 นาที) · ขึ้น Yamatoji Rapid (大和路快速) ปลายทาง Nara/Kamo บน Osaka Loop Line ชานชาลา 1 · ~50 นาที · ¥840 · ขบวนถี่ประมาณทุก 15 นาที (ℹ️ ตรวจเวลาจริงใน Google Maps/Navitime หน้างาน)",
-     "fee": "",
+     "detail": "ขึ้น Yamatoji Rapid (大和路快速) ปลายทาง Nara/Kamo บน Osaka Loop Line ชานชาลา 1 · ~50 นาที · ขบวนถี่ประมาณทุก 15 นาที (ℹ️ ตรวจเวลาจริงใน Google Maps/Navitime หน้างาน)",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=JR%20Nara%20Station"
     },
@@ -312,8 +323,7 @@
      "time": "09:10",
      "title": "รถบัสไป Todai-ji",
      "place": "JR Nara East Exit ป้ายรถบัส 2 → ป้าย Todaiji Daibutsuden Kasugataisha-mae (東大寺大仏殿・春日大社前)",
-     "detail": "รถบัสวงกลม Nara City Loop (市内循環) · ¥250 แตะ ICOCA · ขึ้นประตูหน้า ลงประตูหลัง · ลงแล้วเดิน 5 นาที (ถ้าเดินจากสถานีทั้งหมด ~40–45 นาที) · ถึง Todai-ji ~09:25",
-     "fee": "¥250",
+     "detail": "รถบัสวงกลม Nara City Loop (市内循環) · ขึ้นประตูหน้า ลงประตูหลัง · ลงแล้วเดิน 5 นาที (ถ้าเดินจากสถานีทั้งหมด ~40–45 นาที) · ถึง Todai-ji ~09:25",
      "food": "",
      "map": ""
     },
@@ -321,8 +331,7 @@
      "time": "09:30–10:45",
      "title": "Nara Park ให้อาหารกวาง + Todai-ji",
      "place": "Nara Park (奈良公園) · Todai-ji Nandaimon (南大門) · Daibutsuden (大仏殿)",
-     "detail": "Daibutsuden เปิด 8:00 ช่วงเช้ายังเงียบก่อนทัวร์กรุ๊ปมา · ซื้อ shika senbei ขนมกวาง ~¥200 · กวางชอบโค้งคำนับ แต่ระวังกัด/ดึงถุง · ถ่ายรูป Nandaimon + พระใหญ่ Daibutsu · เวลาหลักอยู่ที่ Daibutsuden ~40 นาที + ให้อาหารกวางระหว่างเดินไป Ganko",
-     "fee": "Daibutsuden ¥800 · พ.ย.–มี.ค. 8:00–17:00 (✅ ตรวจซ้ำ 2 ธ.ค.)",
+     "detail": "Daibutsuden เปิด 8:00 ช่วงเช้ายังเงียบก่อนทัวร์กรุ๊ปมา · กวางชอบโค้งคำนับ แต่ระวังกัด/ดึงถุง · ถ่ายรูป Nandaimon + พระใหญ่ Daibutsu · เวลาหลักอยู่ที่ Daibutsuden ~40 นาที + ให้อาหารกวางระหว่างเดินไป Ganko",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Todaiji%20Daibutsuden"
     },
@@ -331,7 +340,6 @@
      "title": "เดินผ่าน Nara Park → มื้อเที่ยง Tonkatsu Ganko (ร้านเปิด 11:00)",
      "place": "Tonkatsu Ganko Nara (とんかつ がんこ 奈良店) — 19 Higashimuki Nakamachi (ถนน Higashimuki 東向商店街)",
      "detail": "เดินจาก Todai-ji ~20 นาที ถึง ~11:05 ซึ่งร้านเพิ่งเปิด คิวสั้น · อยู่บนทางเดินกลับสถานี (ระหว่างทางเห็นเจดีย์ 5 ชั้น Kofuku-ji) · ไม่รับจอง รีวิวว่าคิว ~10–15 นาที กลุ่มใหญ่อาจแยกไปนั่งอีกอาคาร · เมนู Pork loin cutlet + shrimp · 🍱 ของขึ้นชื่อ Nara (ซื้อเป็นของฝาก/ชิม): Kakinoha-zushi (柿の葉寿司) · Nara-zuke (奈良漬) · Yomogi mochi ที่ Nakatanidou (中谷堂) ถนนเดียวกัน",
-     "fee": "11:00–21:15 (LO 20:45) · ¥2,500/คน (ตามโพย) · ไม่มีวันหยุดนอกช่วง 30 ธ.ค.–5 ม.ค.",
      "food": "🍽 เที่ยง: Tonkatsu Ganko Nara",
      "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4%20%E3%81%8C%E3%82%93%E3%81%93%20%E5%A5%88%E8%89%AF%E5%BA%97"
     },
@@ -340,7 +348,6 @@
      "title": "เดินไป JR Nara",
      "place": "Higashimuki → Sanjo-dori (三条通り) → JR Nara (JR奈良駅)",
      "detail": "เดินตรงตามถนน Sanjo-dori ~15 นาที · ถ้ามีเวลาเหลือแวะ Nakatanidou mochi ก่อนขึ้นรถไฟ · ✅ เลือกแล้ว: Uniqlo > Sunset > Nintendo (ลำดับความสำคัญยังเหมือนเดิม)",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Higashimuki%20Shopping%20Street%20Nara&destination=JR%20Nara%20Station&travelmode=walking"
     },
@@ -348,8 +355,7 @@
      "time": "12:30–13:25",
      "title": "JR กลับ Osaka",
      "place": "JR Nara → JR Osaka",
-     "detail": "Yamatoji Rapid ขาเข้า Osaka (大阪方面) ~50 นาที ¥840 · ถึง JR Osaka ~13:20",
-     "fee": "¥840",
+     "detail": "ถึง JR Osaka ~13:20",
      "food": "",
      "map": ""
     },
@@ -358,7 +364,6 @@
      "title": "🧥 ช้อป Uniqlo (ชุดกันหนาว)",
      "place": "UNIQLO Umeda global flagship — LINKS UMEDA 1F (ผู้หญิง) · 2F (ผู้ชาย + RE.UNIQLO STUDIO)",
      "detail": "อยู่ตึกเดียวกับโรงแรม RESPIRE → ซื้อเสร็จเอาของขึ้นไปเก็บในห้องก่อนไปต่อ · Tax-free ใช้ passport · ร้านเดียวกันยังมี Ishii Sports (รองเท้าเดินป่า) ชั้น 6 เปิด 10:00–21:00 · เริ่มก่อนบ่ายคนน้อยกว่าเดิม",
-     "fee": "เวลาเปิด Uniqlo ยังไม่ได้ verify",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=UNIQLO%20LINKS%20UMEDA"
     },
@@ -367,7 +372,6 @@
      "title": "เดินไป Daimaru Umeda → Nintendo OSAKA + Pokémon Center OSAKA",
      "place": "Daimaru Umeda 13F: Nintendo OSAKA + Pokémon Center OSAKA (大丸梅田店13F) · LUCUA (ルクア) · Grand Front Osaka (グランフロント大阪)",
      "detail": "ย้ายมาก่อน Umeda Sky · เดินจาก LINKS UMEDA ผ่านสถานี JR Osaka ไปฝั่งใต้ ~10 นาที (ℹ️) · Daimaru Umeda 13F ปิด 20:00 · คนที่ไม่สนใจแยกไปช้อปได้: mont-bell ที่ ALBi Osaka (ข้าง JR Osaka) · รองเท้า On ที่ Kojitsusanso, Grand Front Osaka Knowledge Capital 5F · นัดรวมเวลา 15:55 เพื่อเดินไป Umeda Sky",
-     "fee": "10:00–20:00",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Daimaru%20Umeda"
     },
@@ -376,7 +380,6 @@
      "title": "เดินไป Umeda Sky Building",
      "place": "Daimaru Umeda → ทางลอดใต้รางรถไฟ → Umeda Sky Building",
      "detail": "เดิน ~13 นาที (863 ม. ✅ Google 28 พ.ย.) · ต้องถึงก่อน ~16:15 เพราะลิฟต์ขึ้นจุดชมวิวอาจต่อคิว",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=LINKS%20UMEDA&destination=Umeda%20Sky%20Building&travelmode=walking"
     },
@@ -385,7 +388,6 @@
      "title": "Umeda Sky Building ชมพระอาทิตย์ตก",
      "place": "Umeda Sky Building Kuchu Teien Observatory (梅田スカイビル 空中庭園展望台)",
      "detail": "เดินจาก Grand Front ~10 นาที (ทางลอด JR) · พระอาทิตย์ตกช่วงกลาง-ปลาย ธ.ค. ประมาณ 16:50 · ดาดฟ้าเปิดโล่ง ลมแรงหนาว ใส่เสื้อกันลม · 🌇 พระอาทิตย์ตก 20 ธ.ค. = 16:50 (NAOJ ตาราง ธ.ค. 2026)",
-     "fee": "¥2,000 · 9:30–22:30 (✅ ตรวจซ้ำ 2 ธ.ค. · หน้าแรกเว็บแสดง 9:30–19:00 อาจเป็นประกาศวันพิเศษ → เช็กวัน 20 ธ.ค. อีกครั้ง)",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Umeda%20Sky%20Building"
     },
@@ -394,7 +396,6 @@
      "title": "🎄 Christmas Market ที่ Umeda Sky Building",
      "place": "UMEDA SKY BUILDING Christmas 2026 (Wonder Square 1F) — ต้นคริสต์มาส 25 ม. + Christmas Market",
      "detail": "อยู่ใต้ตึกที่เพิ่งลงจากจุดชมวิว ไม่ต้องเดินทางเพิ่ม · ร้านอาหาร/เครื่องดื่มอุ่นๆ + ของที่ระลึก (แก้วที่ระลึก) · แวะ 20–25 นาทีแล้วไปต่อ",
-     "fee": "ฟรี (ค่าอาหาร/เครื่องดื่มตามจริง) · Market 12:00–22:00 (LO 21:30) · 13 พ.ย.–25 ธ.ค. 2026",
      "food": "🎄 ของว่าง: Christmas Market",
      "map": "https://www.google.com/maps/search/?api=1&query=Umeda%20Sky%20Building"
     },
@@ -402,8 +403,7 @@
      "time": "17:45–19:15",
      "title": "มื้อค่ำ: ซูชิสายพาน Hakodate Kantaro",
      "place": "Hakodate Kantaro (函太郎) — Grand Front Osaka South Bldg 7F",
-     "detail": "เดินจาก Umeda Sky ไป Grand Front ~13–15 นาที (ℹ️) → ถึง ~17:55 ลงชื่อรอคิว ~18:00 · 73 ที่นั่งแบบเคาน์เตอร์ ตามโพยเป็น walk-in 7 คนอาจแยกนั่ง",
-     "fee": "11:00–23:00 · งบ ¥5,000/คน · Tabelog เฉลี่ย ¥3,000–3,999",
+     "detail": "เดินจาก Umeda Sky ไป Grand Front ~13–15 นาที (ℹ️) → ถึง ~17:55 ลงชื่อรอคิว ~18:00",
      "food": "🍣 ค่ำ: Hakodate Kantaro",
      "map": "https://www.google.com/maps/search/?api=1&query=%E5%87%BD%E5%A4%AA%E9%83%8E%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E5%A4%A7%E9%98%AA"
     },
@@ -412,7 +412,6 @@
      "title": "เดินกลับโรงแรม (+ Yodobashi Umeda)",
      "place": "Grand Front → Yodobashi Umeda / LINKS UMEDA (ตึกโรงแรม)",
      "detail": "เดิน ~5–7 นาที · ทางผ่าน Yodobashi Umeda: ของเล่น/โมเดล/กล้อง (ชั้นและเวลาปิดยังไม่ได้ verify) · มีเวลาเพิ่มจากการออกมื้อเร็วขึ้น ~45 นาที",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Yodobashi%20Umeda"
     }
@@ -711,11 +710,20 @@
    "date": "21 ธ.ค. 2026",
    "iso": "2026-12-21",
    "dateLabel": "จันทร์ 21 ธ.ค.",
-   "title": "ย้ายโรงแรม + Osaka Castle + Dotonbori",
+   "title": "ปราสาทโอซาก้า และแสงไฟ Dotonbori",
+   "goTitle": "ย้ายโรงแรม + Osaka Castle + Dotonbori",
    "intro": "ย้ายโรงแรมไป Namba ฝากกระเป๋า แล้วเที่ยว Osaka Castle ช่วงเช้า มื้อเที่ยง Kinno Buta เดินเล่น Shinsaibashi-suji และ Dotonbori ปิดวันที่ Ichiran",
+   "depart": "ออก 08:30",
+   "places": [
+    "Osaka Castle",
+    "Shinsaibashi-suji",
+    "Dotonbori",
+    "Hozenji Yokocho",
+    "Ichiran Ramen"
+   ],
    "highlight": "ออก 08:30 ย้ายไป Namba ฝากกระเป๋า · Osaka Castle ช่วงเช้า · เที่ยง Kinno Buta PREMIUM (จอง · นั่งก่อน ~14:00) · Shinsaibashi-suji/Dotonbori + ช้อป · เช็กอิน 15:30 · ค่ำ Ichiran Dotonbori South Building (walk-in) · ⚠️ Glico sign ปิดปรับปรุง (กลับมาฤดูใบไม้ผลิ 2027) · 🦀 ป้ายปูยักษ์ Kani Doraku เป็นทางผ่านที่ Dotonbori",
    "hotel": "Hotel Monterey Grasmere Osaka",
-   "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Hankyu%20RESPIRE%20OSAKA&destination=Glico%20Sign%20Dotonbori&waypoints=Hotel%20Monterey%20Grasmere%20Osaka%7COsaka%20Castle%20Main%20Tower%7CShinsaibashi%20Station",
+   "routeUrl": "https://www.google.com/maps/dir/Hotel+Hankyu+RESPIRE+OSAKA,+1-1+Ofukacho,+Kita+Ward,+Osaka,+530-0011,+Japan/Hotel+Monterey+Grasmere+Osaka,+1+Chome-2-3+Minatomachi,+Naniwa+Ward,+Osaka,+556-0017,+Japan/Osaka+Castle+Museum,+1-1+Osakajo,+Chuo+Ward,+Osaka,+540-0002,+Japan/Shinsaibashi+Station,+3-ch%C5%8Dme-12+Minamisenba,+Chuo+Ward,+Osaka,+542-0081,+Japan/Kinnobuta+Premium+Shinsaibashi,+%E7%BE%8E%E9%A3%9F%E3%81%AE%E5%9B%9E%E5%BB%8A+OM%E3%83%9B%E3%83%86%E3%83%AB%E6%97%A5%E8%88%AA%E3%83%93%E3%83%AB+B2F+1+Chome-3-3+Nishishinsaibashi,+Chuo+Ward,+Osaka,+542-0086,+Japan/Glico+Sign+Dotonbori,+1+Chome-10-3+Dotonbori,+Chuo+Ward,+Osaka,+542-0071,+Japan/ICHIRAN+Dotonbori+-South+Building-,+1+Chome-4-16+Dotonbori,+Chuo+Ward,+Osaka,+542-0071,+Japan/Hotel+Monterey+Grasmere+Osaka,+1+Chome-2-3+Minatomachi,+Naniwa+Ward,+Osaka,+556-0017,+Japan/@34.6702569,135.4991389,16.27z/data=!3m1!5s0x6000e7139b8b74d3:0x42a04ce9737754be!4m50!4m49!1m5!1m1!1s0x6000e7612e199f2b:0x3f1fd005ba7a2fce!2m2!1d135.4961473!2d34.7047014!1m5!1m1!1s0x6000e70d12beff23:0xa3c84a44ea62f572!2m2!1d135.4961758!2d34.6667155!1m5!1m1!1s0x6000e0d2ba19f027:0x430e3c2bcd818ac1!2m2!1d135.5258605!2d34.6872962!1m5!1m1!1s0x6000e71a7502e511:0xf52ebb1984ed4516!2m2!1d135.5003772!2d34.6750572!1m5!1m1!1s0x6000e710857cbf43:0xa6be4e01e02fc18d!2m2!1d135.4996782!2d34.6740851!1m5!1m1!1s0x6000e71493ce71e9:0x5b59203ed8fd29bf!2m2!1d135.5010687!2d34.6689189!1m5!1m1!1s0x6000e714e9cbb42b:0x5338ae23699f2862!2m2!1d135.5032242!2d34.6684219!1m5!1m1!1s0x6000e70d12beff23:0xa3c84a44ea62f572!2m2!1d135.4961758!2d34.6667155!3e0?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
    "travel": "~1 ชม.",
    "fare": "~¥720 (Metro 3 เที่ยว)",
    "photos": [
@@ -756,7 +764,6 @@
      "title": "เช็กเอาต์ + ย้ายไป Namba",
      "place": "RESPIRE → Midosuji Line Umeda (梅田) → Namba (なんば)",
      "detail": "เดินไป Midosuji Umeda ~5 นาที · 4 สถานี ~8 นาที · ลากกระเป๋าใหญ่ได้ (ชั่วโมงเร่งด่วนถึง ~9:15 คนแน่น ขึ้นตู้หัว/ท้ายขบวน)",
-     "fee": "~¥240/คน",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Namba%20Station%20Midosuji"
     },
@@ -765,7 +772,6 @@
      "title": "ฝากกระเป๋าที่โรงแรม",
      "place": "Hotel Monterey Grasmere Osaka Lobby ชั้น 22",
      "detail": "จาก Midosuji Namba เดินใต้ดินตามป้าย JR難波 / OCAT ~7 นาที · 📝 ตาม PDF: ฝากกระเป๋าไว้ก่อน เพื่อไปเที่ยว/กินกลางวันได้คล่องตัว · ถ้าห้องพร้อมขอ early check-in ได้ (ไม่การันตี — เช็กอินปกติ 15:00)",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Hotel%20Monterey%20Grasmere%20Osaka"
     },
@@ -774,7 +780,6 @@
      "title": "ไป Osaka Castle",
      "place": "Namba → Hommachi (本町) เปลี่ยน Chuo Line (中央線) → Tanimachi 4-chome (谷町四丁目)",
      "detail": "ออก Exit 9 เดิน ~15 นาทีเข้าทาง Otemon (大手門)",
-     "fee": "~¥240",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Otemon%20Gate%20Osaka%20Castle"
     },
@@ -783,7 +788,6 @@
      "title": "Osaka Castle",
      "place": "Osaka Castle Main Tower (大阪城天守閣) · Honmaru (本丸)",
      "detail": "Nishinomaru Garden (西の丸庭園) ปิดทุกวันจันทร์ · ทางเลือก: ล่องเรือทอง Gozabune (大阪城御座船) ~20 นาที จุดขึ้นฝั่งเหนือใกล้ Gokurakubashi · ไปช่วงเช้าก่อนทัวร์กรุ๊ปมา (เปิด 9:00)",
-     "fee": "Tower ¥1,200 · 9:00–18:00 (เข้าได้ถึง 17:30) · Gozabune ¥1,800 · 10:00–16:30",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Osaka%20Castle%20Main%20Tower"
     },
@@ -792,7 +796,6 @@
      "title": "ไป Shinsaibashi",
      "place": "Tanimachi 4-chome (谷町四丁目) → Chuo Line (中央線) → Hommachi (本町) เปลี่ยน Midosuji Line (御堂筋線) → Shinsaibashi (心斎橋)",
      "detail": "Hommachi → Shinsaibashi 1 สถานี · รวม ~20 นาที (ถ้าออกฝั่ง JR Osakajo-koen ให้เดินกลับไป Tanimachi 4-chome)",
-     "fee": "~¥240",
      "food": "",
      "map": ""
     },
@@ -800,8 +803,7 @@
      "time": "12:00–13:30",
      "title": "มื้อเที่ยง: Kinno Buta PREMIUM (shabu buffet)",
      "place": "きんのぶた PREMIUM 心斎橋 — OM Hotel Nikko Bldg B2F (ต่อตรงจาก Shinsaibashi Exit 8)",
-     "detail": "⚠️ วันจันทร์มื้อเที่ยง 11:00–15:00 (LO 14:30) → ต้องนั่งก่อน ~14:00 · ถ้า Osaka Castle ช้า ให้ตัดเวลาที่ปราสาท · แนะนำจอง 7 ท่าน (โทร 06-6282-4129) · เมนู Wato Mochibuta ¥5,500 หรือ Premium Wagyu ¥8,250 (ราคาตามโพยร้าน ยังไม่ verify)",
-     "fee": "จันทร์: 11:00–15:00 LO 14:30 · เย็น 17:00–23:00",
+     "detail": "⚠️ วันจันทร์มื้อเที่ยง 11:00–15:00 (LO 14:30) → ต้องนั่งก่อน ~14:00 · ถ้า Osaka Castle ช้า ให้ตัดเวลาที่ปราสาท · แนะนำจอง 7 ท่าน (โทร 06-6282-4129)",
      "food": "🍲 เที่ยง: Kinno Buta shabu buffet",
      "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%8D%E3%82%93%E3%81%AE%E3%81%B6%E3%81%9F%20PREMIUM%20%E5%BF%83%E6%96%8E%E6%A9%8B"
     },
@@ -810,7 +812,6 @@
      "title": "เดินเล่น Shinsaibashi-suji → Dotonbori + ช้อป",
      "place": "Shinsaibashi-suji (心斎橋筋商店街) → Ebisubashi / Glico Sign (戎橋・グリコサイン) → Hotel Monterey Grasmere",
      "detail": "ถนนช้อปปิ้งในร่ม เดินลงใต้ถึง Dotonbori ~10 นาที แล้วเดินต่อโรงแรม ~12 นาที · ⚠️ ป้าย Glico Running Man ปิดปรับปรุงแล้ว (ดับไฟเที่ยงคืน 30 พ.ย. คลุมแผ่นป้าย กลับมาใหม่ฤดูใบไม้ผลิ 2027) → ไม่ต้องรอถ่ายตอนไฟเปิด · 🦀 ป้ายปูยักษ์ Kani Doraku (1-6-18 Dotonbori) อยู่บนถนนริมคลอง Dotonbori ไม่ไกลจาก Ebisubashi เป็นทางผ่านอยู่แล้วเมื่อเดินลงไปทาง Dotonbori · ร้าน drugstore/เครื่องสำอางตลอด Shinsaibashi-suji (ℹ️) · ช่วงนี้ว่าง แวะ Hands Shinsaibashi (PARCO 9–11F) / drugstore / เครื่องสำอางได้",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Shinsaibashi-suji%20Shopping%20Street"
     },
@@ -819,7 +820,6 @@
      "title": "เช็กอิน + พักผ่อน",
      "place": "Hotel Monterey Grasmere Osaka",
      "detail": "เช็กอินได้ตั้งแต่ 15:00 (กระเป๋าฝากไว้แล้วตั้งแต่เช้า)",
-     "fee": "",
      "food": "",
      "map": ""
     },
@@ -828,7 +828,6 @@
      "title": "เดินเล่น Dotonbori",
      "place": "Glico Sign / Ebisubashi (グリコサイン / 戎橋) · Tombori River Walk (とんぼりリバーウォーク) · Hozenji Yokocho (法善寺横丁)",
      "detail": "เดินจากโรงแรม ~12 นาที · ⚠️ ป้าย Glico ปิดปรับปรุง (ไม่มีไฟ) ถึงฤดูใบไม้ผลิ 2027 → ถ่ายภาพกับ Ebisubashi/คลอง Dotonbori แทน · 🦀 ป้ายปูยักษ์ Kani Doraku (เคลื่อนไหวได้ ไฟสวยตอนกลางคืน) อยู่ริมถนน Dotonbori เดียวกับ Ichiran South Building (1-4-16) และ Kani Doraku (1-6-18) จึงเป็นทางผ่าน · ไหว้ Mizukake Fudo ที่ Hozenji (ราดน้ำบนพระที่มีตะไคร่)",
-     "fee": "",
      "food": "🐙 ของว่าง: Takoyaki Kukuru / Wanaka",
      "map": "https://www.google.com/maps/search/?api=1&query=Glico%20Sign%20Dotonbori"
     },
@@ -837,7 +836,6 @@
      "title": "มื้อค่ำ: Ichiran Ramen (Dotonbori South Building)",
      "place": "一蘭 道頓堀店 南館 (ICHIRAN Dotonbori -South Building-) — 1-4-16 Dotonbori, Chuo-ku · เดินจากโรงแรม ~10 นาที",
      "detail": "สาขาใหญ่หลายชั้น เปิด 24 ชม. เหมาะกับกลุ่ม 7 คนที่สุดในย่าน Dotonbori (ที่นั่งคอกเดี่ยวเรียงยาว ขอนั่งติดกันได้ถ้ามีที่ว่าง) · ไม่รับจอง · ค่ำวันจันทร์คิวไม่ยาวเท่าเสาร์-อาทิตย์ · ⚠️ สาขา Dotonbori Main ปิดถาวรแล้ว · สาขาสำรอง: Namba Midosuji (ปิด 22:00) / Shinsaibashi (เล็กกว่า)",
-     "fee": "เปิด 24 ชม. · ~¥2,000/คน (ตามโพย)",
      "food": "🍜 ค่ำ: Ichiran Dotonbori South Building",
      "map": "https://www.google.com/maps/search/?api=1&query=ICHIRAN%20Dotonbori%20South%20Building%20Osaka"
     }
@@ -1135,8 +1133,19 @@
    "date": "22 ธ.ค. 2026",
    "iso": "2026-12-22",
    "dateLabel": "อังคาร 22 ธ.ค.",
-   "title": "แยก 2 กลุ่ม: เด็ก 3 คน USJ / ผู้ใหญ่ 4 คน Kobe",
+   "title": "USJ สำหรับเด็ก · Kobe สำหรับผู้ใหญ่",
+   "goTitle": "แยก 2 กลุ่ม: เด็ก 3 คน USJ / ผู้ใหญ่ 4 คน Kobe",
    "intro": "แยกเป็น 2 กลุ่ม เด็กๆ ลุย Universal Studios Japan ส่วนผู้ใหญ่ไปเที่ยว Kobe: Kitano Ijinkan, Nankinmachi และ Meriken Park แล้วไปเจอกันที่ CityWalk",
+   "depart": "ออก 08:00",
+   "places": [
+    "Universal Studios Japan",
+    "Kitano Ijinkan",
+    "เนื้อโกเบ",
+    "Nankinmachi",
+    "Meriken Park",
+    "Harborland",
+    "Universal CityWalk"
+   ],
    "highlight": "ออก 08:00 ส่งเด็กที่ USJ (เปิด 9:00) → ผู้ใหญ่ไป Kobe: Kitano Ijinkan · เที่ยง Kobe beef · Nankinmachi · Harborland → ค่ำ CityWalk → 21:00 รับเด็กกลับพร้อมกัน",
    "hotel": "Hotel Monterey Grasmere Osaka",
    "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka%20Namba%20Station&destination=Universal%20Studios%20Japan&waypoints=Universal%20City%20Station%7CKitano%20Ijinkan%20Kobe%7CNankinmachi%20Kobe%7CKobe%20Harborland",
@@ -1180,7 +1189,6 @@
      "title": "ออกจากโรงแรมไป USJ (ทั้ง 7 คน)",
      "place": "Osaka-Namba (大阪難波) → Hanshin Namba Line (阪神なんば線) → Nishikujo (西九条) → JR Yumesaki Line (JRゆめ咲線) → Universal City (ユニバーサルシティ)",
      "detail": "เดินไป Osaka-Namba ~5 นาที · Hanshin Namba Line → Nishikujo เปลี่ยน JR Yumesaki → Universal City รวม ~30–35 นาที · ✅ USJ 22 ธ.ค. เปิด 9:00–21:00 (wdwnt ต.ค. 2026 / usj.co.jp)",
-     "fee": "¥400",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Universal%20City%20Station"
     },
@@ -1188,8 +1196,7 @@
      "time": "08:35–08:50",
      "title": "🎢 ส่งเด็ก 3 คนเข้า USJ",
      "place": "Universal Studios Japan (ユニバーサル・スタジオ・ジャパン) — หน้าประตูทางเข้า",
-     "detail": "สวนเปิด 9:00 ปิด 21:00 (happyell.co.jp ระบุเป็นเวลาทางการ แต่ยังยืนยันจากเว็บ USJ ไม่ได้) · มักเปิดประตูก่อน ~8:00–8:30 (ประมาณการ) · เด็กลงทะเบียนบัตร 3 ใบในแอป USJ แล้วกดรับ Area Timed Entry Super Nintendo World ทันทีที่เข้า · Express Pass ให้เด็กตัดสินใจ (กล่อง 🎢 sheet 1) · ตกลงจุดนัดรับ + เปิดแชร์ location",
-     "fee": "Studio Pass ผู้ใหญ่ ¥8,400–11,900 ตามวัน (×3 ใบ)",
+     "detail": "สวนเปิด 9:00 ปิด 21:00 (happyell.co.jp ระบุเป็นเวลาทางการ แต่ยังยืนยันจากเว็บ USJ ไม่ได้) · มักเปิดประตูก่อน ~8:00–8:30 (ประมาณการ) · เด็กลงทะเบียนบัตร 3 ใบในแอป USJ แล้วกดรับ Area Timed Entry Super Nintendo World ทันทีที่เข้า · Express Pass ให้เด็กตัดสินใจ · ตกลงจุดนัดรับ + เปิดแชร์ location",
      "food": "🍽 เด็ก: อิสระในสวนสนุก (Kinopio's Cafe · Three Broomsticks)",
      "map": "https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Japan"
     },
@@ -1197,8 +1204,7 @@
      "time": "08:50–09:50",
      "title": "👨‍👩 ผู้ใหญ่ 4 คน → Kobe",
      "place": "Universal City → JR Yumesaki Line → Nishikujo (西九条) → Hanshin Namba Line (阪神なんば線) ทิศ Kobe-Sannomiya → Kobe-Sannomiya (神戸三宮)",
-     "detail": "ขบวน 快速急行 วิ่งตรงถึง Kobe-Sannomiya ผ่าน Amagasaki · ช่วง Kujo → Kobe-Sannomiya ~36 นาที ¥410 (ekitan) · รวมจาก USJ ~50 นาที (ประมาณการ)",
-     "fee": "~¥600/คน (ประมาณการ)",
+     "detail": "ขบวน 快速急行 วิ่งตรงถึง Kobe-Sannomiya ผ่าน Amagasaki · รวมจาก USJ ~50 นาที (ประมาณการ)",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Universal%20City%20Station&destination=Kobe-Sannomiya%20Station&travelmode=transit"
     },
@@ -1207,7 +1213,6 @@
      "title": "Kitano Ijinkan (บ้านฝรั่งเก่า)",
      "place": "Kitano Ijinkan-gai (北野異人館街) · Weathercock House (風見鶏の館)",
      "detail": "เดินขึ้นเนินจาก Sannomiya ~15 นาที · ย่านบ้านพักชาวต่างชาติยุคเปิดเมืองท่า ถนนเนินสวย ถ่ายรูป · ค่าเข้าแยกรายหลัง เลือกเข้า 1–2 หลังพอ",
-     "fee": "ค่าเข้า/เวลาเปิดยังไม่ได้ตรวจ",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Kitano%20Ijinkan%20Kobe"
     },
@@ -1216,7 +1221,6 @@
      "title": "มื้อเที่ยง Kobe beef (4 ท่าน)",
      "place": "ย่าน Sannomiya (三宮) — ร้านรอสรุป",
      "detail": "มื้อเที่ยงคอร์ส Kobe beef / teppanyaki มักถูกกว่ามื้อค่ำ (ℹ️) · จองโต๊ะ 4 ท่านล่วงหน้า · ได้กิน Kobe beef แทนที่ตัดออกจาก D6",
-     "fee": "~¥6,000/คน (ประมาณการ)",
      "food": "🥩 เที่ยง: Kobe beef (ผู้ใหญ่ 4)",
      "map": "https://www.google.com/maps/search/?api=1&query=Kobe%20beef%20lunch%20Sannomiya"
     },
@@ -1225,7 +1229,6 @@
      "title": "Nankinmachi (ไชน่าทาวน์ Kobe)",
      "place": "Nankinmachi (南京町) — ใกล้สถานี Motomachi",
      "detail": "เดินจาก Sannomiya ~10 นาที · ของกินเล่นริมทาง เช่น ซาลาเปา Roushouki (老祥記) (ℹ️)",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Nankinmachi%20Kobe"
     },
@@ -1234,7 +1237,6 @@
      "title": "Meriken Park + Harborland",
      "place": "Meriken Park (メリケンパーク) · Kobe Port Tower · Harborland umie / MOSAIC (ハーバーランド)",
      "detail": "เดินเลียบท่าเรือ ถ่ายรูปป้าย BE KOBE · ช้อป umie / MOSAIC · ช่วงพลบค่ำวิวท่าเรือเปิดไฟสวย",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Kobe%20Harborland%20umie%20MOSAIC"
     },
@@ -1243,7 +1245,6 @@
      "title": "ผู้ใหญ่กลับ Universal City",
      "place": "Kobe (Kosoku-Kobe / Motomachi ฝั่ง Hanshin) → Hanshin → Nishikujo → JR Yumesaki → Universal City",
      "detail": "~50–60 นาที (ประมาณการ) · กลับเร็วเพื่อกินค่ำที่ CityWalk ระหว่างรอเด็ก (ไม่ต้องเข้าสวน)",
-     "fee": "~¥600/คน (ประมาณการ)",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Kobe%20Harborland&destination=Universal%20City%20Station&travelmode=transit"
     },
@@ -1252,7 +1253,6 @@
      "title": "มื้อค่ำ Universal CityWalk (ผู้ใหญ่ 4) + รอรับเด็ก",
      "place": "Universal CityWalk Osaka (ユニバーサル・シティウォーク大阪) — หน้าสถานี Universal City",
      "detail": "ร้านหลายแบบ (ramen / okonomiyaki / takoyaki / food court) · นั่งพักรอได้ · นัดเด็กที่หน้าสถานี Universal City หลังสวนปิด 21:00",
-     "fee": "~¥3,000/คน (ประมาณการ)",
      "food": "🍽 ค่ำ: CityWalk (ผู้ใหญ่ 4) · เด็กกินในสวน",
      "map": "https://www.google.com/maps/search/?api=1&query=Universal%20CityWalk%20Osaka"
     },
@@ -1261,7 +1261,6 @@
      "title": "รับเด็ก → กลับโรงแรมพร้อมกัน",
      "place": "Universal City → Nishikujo → Hanshin Namba Line → Osaka-Namba",
      "detail": "~25 นาที · หลังสวนปิดสถานีแน่นมาก ถ้าคนเยอะรอสัก 15–20 นาทีหรือแวะ CityWalk ก่อน · ถ้าเด็กหิว: Osaka Takoyaki Museum ใน CityWalk",
-     "fee": "¥400",
      "food": "🍽 ค่ำเด็ก: CityWalk / Namba",
      "map": "https://www.google.com/maps/search/?api=1&query=Universal%20CityWalk%20Osaka"
     }
@@ -2082,13 +2081,25 @@
    "date": "23 ธ.ค. 2026",
    "iso": "2026-12-23",
    "dateLabel": "พุธ 23 ธ.ค.",
-   "title": "Kyoto: Kiyomizu-dera → Higashiyama → Nishiki → Takashimaya → Gion (ไม่ใช้ Taxi)",
+   "title": "เกียวโตเมืองเก่า จากวัดบนเนินสู่กิออนยามพลบ",
+   "goTitle": "Kyoto: Kiyomizu-dera → Higashiyama → Nishiki → Takashimaya → Gion (ไม่ใช้ Taxi)",
    "intro": "วันเต็มที่ Kyoto: Kiyomizu-dera ตั้งแต่เช้า เดินลงเนิน Higashiyama ผ่าน Sannenzaka–Ninenzaka เที่ยง Nishiki Market บ่าย Takashimaya และ Gion ยามเย็น",
+   "depart": "ออก 08:00",
+   "places": [
+    "Kiyomizu-dera",
+    "Sannenzaka · Ninenzaka",
+    "Yasaka Pagoda",
+    "Yasaka Shrine",
+    "Nishiki Market",
+    "Takashimaya Kyoto",
+    "Hanamikoji",
+    "Tatsumi-bashi"
+   ],
    "highlight": "ออก 08:00 · Hankyu → Kawaramachi → Keihan 1 สถานี → เดินขึ้น Kiyomizu-dera · เที่ยง Otowa Saryo (วิวเมือง) · Sannenzaka / Ninenzaka (MACCHA HOUSE มัทฉะ + ☕ Starbucks Ninenzaka) / Yasaka Pagoda · Yasaka Shrine → Nishiki Market ช่วงบ่าย · Takashimaya (ON / Tsukigase) · Hanamikoji → Tatsumi-bashi ยามพลบ · ค่ำ Nikuju Hokusai 18:15 (จองโต๊ะ 2F) · Hankyu กลับ Umeda ถึงโรงแรม ~21:00",
    "hotel": "Hotel Monterey Grasmere Osaka",
    "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Monterey%20Grasmere%20Osaka&destination=Nikuju%20Hokusai%20Kyoto&travelmode=driving&waypoints=Kyoto-kawaramachi%20Station%7CNishiki%20Market%7CKiyomizu-dera%7COtowa%20Saryo%20Kiyomizu%7CYasaka%20Shrine%7CHanamikoji%20Street%20Kyoto",
    "travel": "รถไฟ ~2 ชม. · เดิน ~10.2 กม. (ทั้งวัน · ℹ️ ประมาณ)",
-   "fare": "¥1,480 (5 เที่ยว ดู sheet 3)",
+   "fare": "¥1,480",
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg/960px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg",
@@ -2127,7 +2138,6 @@
      "title": "Namba → Umeda → Hankyu → Kyoto-kawaramachi",
      "place": "Hotel → Midosuji Line Namba (なんば) → Umeda (梅田) → Hankyu Kyoto Line 特急 → Kyoto-kawaramachi (京都河原町)",
      "detail": "ออก 08:00 · Midosuji เช้าวันพุธแน่น (ชั่วโมงเร่งด่วนถึง ~9:15) → ยืนรวมกลุ่มใกล้ประตู ขึ้นตู้หัว/ท้ายขบวน · Hankyu ห้ามขึ้นตู้ที่ 4 ของ 特急 (PRiVACE ที่นั่งจองเสียเงินเพิ่ม) · นั่งตรงไม่ต้องเปลี่ยนขบวน ~50 นาที · ไม่ใช้ Taxi · ถึง Kawaramachi ~09:20",
-     "fee": "Midosuji ¥240 + Hankyu ¥410",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Namba%20Station%20Osaka&destination=Kyoto-kawaramachi%20Station&travelmode=transit"
     },
@@ -2136,7 +2146,6 @@
      "title": "เดินข้ามสะพาน Shijo → Keihan Gion-Shijo → Kiyomizu-Gojo → เดินขึ้นเนิน Gojozaka",
      "place": "Kyoto-kawaramachi → Shijo-ohashi (四条大橋) → Keihan Gion-Shijo (祇園四条) → 普通 1 สถานี → Kiyomizu-Gojo (清水五条) Exit 4 → Gojozaka (五条坂) → Chawanzaka (茶わん坂)",
      "detail": "เดินจาก Hankyu Kawaramachi ไป Keihan Gion-Shijo ~650 ม. ~10 นาที (ℹ️ ประมาณ) · ต้องขึ้น 普通 (Local) เท่านั้น 特急 ไม่จอด Kiyomizu-Gojo · เดินขึ้นเนินรวม ~1.4 กม. ~30 นาที ผ่านถนนร้านเซรามิก Kiyomizu-yaki (Chawanzaka) ถ่ายรูปได้ · ผู้ใหญ่ 45–50 ควรเดินช้าและพักระหว่างทาง",
-     "fee": "Keihan ¥180",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Kyoto-kawaramachi%20Station&destination=Kiyomizu-dera&travelmode=transit"
     },
@@ -2145,7 +2154,6 @@
      "title": "Kiyomizu-dera",
      "place": "Kiyomizu-dera (清水寺) — Kiyomizu Stage · Otowa waterfall · Jishu Shrine · Koyasu Pagoda",
      "detail": "ไปถึง ~10:20 ก่อนคนแน่นช่วงสาย–บ่าย · ระเบียงไม้ Kiyomizu Stage วิวเมือง Kyoto · น้ำตก Otowa (ต่อคิวดื่มน้ำ 3 สาย) · Jishu Shrine (ศาลเจ้าความรัก) · ถ่ายรูปเจดีย์ Koyasu จากมุมสูง · ปิด 18:00 (เรามาก่อนเยอะ ไม่กระทบ)",
-     "fee": "¥500 · 6:00–18:00 ทุกวันตลอดเดือน ธ.ค. (✅ ตรวจซ้ำ 2 ธ.ค.)",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera%20Kyoto"
     },
@@ -2153,8 +2161,7 @@
      "time": "11:35–12:50",
      "title": "🍽 มื้อเที่ยง: Otowa Saryo — Bantai Soba Set (วิวเมือง Kyoto)",
      "place": "音羽茶寮 (Otowa Saryo) — 287-1 Kiyomizu 1-chome, Higashiyama-ku · เดินจาก Kiyomizu-dera ~5 นาที",
-     "detail": "ย้ายมากินเที่ยงเร็วขึ้น → ไปถึง ~11:35 ก่อนคิวช่วงเที่ยงจัด · ที่นั่งริมหน้าต่าง/ระเบียงเห็น Kyoto Tower · ❌ ไม่รับจอง (มาก่อนได้ก่อน) → ส่ง 1–2 คนไปลงคิวก่อนที่เหลือเดินตาม · มีเมนู vegetarian / halal · เมนูในร้าน: soba, Otowa bento, unagi bowl, Omi beef sukiyaki set · ⚠️ ราคา ¥4,000 ตามโพย แต่เมนูที่เห็นจริง: soba set ¥1,350–1,650 (Yahoo!マップ) · 舞台蕎麦 ¥2,420 (GO-KYOTO) → ถ้าไม่สั่ง sukiyaki คาดจ่ายต่ำกว่า ¥4,000 (ℹ️ ตรวจเมนู/ราคาที่ร้านวันจริง) · ถ้าคิวเกิน ~40 นาที ให้เดินลง Sannenzaka หาร้านแทน",
-     "fee": "10:00–17:00 (LO 16:30) · มื้อเที่ยง 11:00–15:30 · เปิดทุกวัน · บัตรเครดิต/PayPay ได้ · ¥4,000/คน (ตามโพย · เมนู soba จริง ~¥1,350–2,420 ℹ️)",
+     "detail": "ย้ายมากินเที่ยงเร็วขึ้น → ไปถึง ~11:35 ก่อนคิวช่วงเที่ยงจัด · ที่นั่งริมหน้าต่าง/ระเบียงเห็น Kyoto Tower · ❌ ไม่รับจอง (มาก่อนได้ก่อน) → ส่ง 1–2 คนไปลงคิวก่อนที่เหลือเดินตาม · มีเมนู vegetarian / halal · เมนูในร้าน: soba, Otowa bento, unagi bowl, Omi beef sukiyaki set · ถ้าคิวเกิน ~40 นาที ให้เดินลง Sannenzaka หาร้านแทน",
      "food": "🍜 เที่ยง: Otowa Saryo",
      "map": "https://www.google.com/maps/search/?api=1&query=Otowa%20Saryo%20Kiyomizu%20Kyoto"
     },
@@ -2163,7 +2170,6 @@
      "title": "Kiyomizu-zaka → Sannenzaka → Ninenzaka (แวะมัทฉะ MACCHA HOUSE)",
      "place": "Kiyomizu-zaka (清水坂) · Sannenzaka (産寧坂) · Ninenzaka (二年坂) · MACCHA HOUSE Maccha Kan Kyoto Sanneizaka",
      "detail": "ลงเนินช้าๆ ถนนหินเก่า บ้านไม้ · 🍵 จุดแวะมัทฉะหลัก: MACCHA HOUSE Maccha Kan Kyoto Sanneizaka (Kiyomizu 3-337 · อยู่บนทางลง Sannenzaka · รีวิว Tabelog 3.43 / 193 รีวิว · ไม่รับจอง · ถ้าคิวยาว ใช้ Itoh Kyuemon Sannenzaka แทน) · ซื้อขนมกินหน้าร้าน ไม่เดินกิน · ร้านเล็กหลายแห่งปิด 17:00–18:00",
-     "fee": "ฟรี",
      "food": "🍵 MACCHA HOUSE Sanneizaka (10:00–18:00 ✅)",
      "map": "https://www.google.com/maps/search/?api=1&query=Sannenzaka%20Ninenzaka%20Kyoto"
     },
@@ -2172,7 +2178,6 @@
      "title": "☕ Starbucks Ninenzaka Yasaka Chaya (บ้านไม้เก่า นั่งเสื่อทาทามิ)",
      "place": "スターバックス 京都二寧坂ヤサカ茶屋店 — 349 Masugaya-cho, Higashiyama-ku (บน Ninenzaka ใกล้ Yasaka Pagoda)",
      "detail": "ร้านอยู่ในเรือนไม้ machiya อายุราว 100 ปี มีโซนนั่งเสื่อทาทามิ (เปิดปี 2017) · คนมักต่อคิว + ที่นั่งจำกัด 7 คนอาจแยกโต๊ะ → ให้ 1–2 คนสั่งเครื่องดื่มก่อน · ถ้าคิวเกิน ~20 นาที ข้ามได้ ไม่กระทบแผนอื่น · ใช้เป็นจุดพักขาหลังเดินลงเนิน",
-     "fee": "เปิด 08:00–20:00 · ราคาเมนู Starbucks ปกติ (ℹ️ ประมาณ ¥600–900/แก้ว)",
      "food": "☕ Starbucks Ninenzaka Yasaka Chaya",
      "map": "https://www.google.com/maps/search/?api=1&query=Starbucks%20Coffee%20Kyoto%20Ninenzaka%20Yasaka%20Chaya"
     },
@@ -2181,7 +2186,6 @@
      "title": "Yasaka Pagoda → Yasaka Shrine (+ Maruyama Park ถ้ามีเวลา)",
      "place": "Yasaka Pagoda (八坂の塔) · Yasaka-dori (八坂通) · Yasaka Shrine (八坂神社) · Maruyama Park (円山公園)",
      "detail": "ถ่ายรูป Yasaka Pagoda จากถนน Yasaka-dori (มุมคลาสสิก) → เดินต่อลงเนินไป Yasaka Shrine (เข้าได้ตลอด ฟรี) → ออกประตูตะวันตกฝั่งถนน Shijo-dori ซึ่งเป็นทางต่อไป Kawaramachi/Nishiki · Maruyama Park ถ้าเวลาเหลือ (ข้ามได้)",
-     "fee": "ฟรี (Yasaka Shrine เข้าได้ตลอด)",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Yasaka%20Pagoda%20Kyoto&destination=Yasaka%20Shrine%20Kyoto&travelmode=walking"
     },
@@ -2190,7 +2194,6 @@
      "title": "เดินข้าม Shijo-ohashi ไป Nishiki Tenmangu",
      "place": "Yasaka Shrine (ประตูตะวันตก) → Shijo-dori → Shijo-ohashi (四条大橋) → Shinkyogoku → Nishiki Tenmangu (錦天満宮)",
      "detail": "เดินตามถนน Shijo ไปทางตะวันตก ข้ามแม่น้ำ Kamo ~1.15 กม. ~16 นาที (ℹ️ ประมาณ) · ถนน Shijo ทางเท้าแคบและคนแน่น → นัดจุดรวมที่ Nishiki Tenmangu · แวะห้องน้ำ/ซื้อน้ำก่อน",
-     "fee": "ฟรี",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Yasaka%20Shrine%20Kyoto&destination=Nishiki%20Tenmangu%20Kyoto&travelmode=walking"
     },
@@ -2199,7 +2202,6 @@
      "title": "Nishiki Market ชิมของกิน (ช่วงบ่าย)",
      "place": "Nishiki Market (錦市場) — Nishiki Tenmangu → Teramachi → Takakura (เดินตะวันออก→ตะวันตก)",
      "detail": "ช่วงบ่ายเบากว่าเที่ยง · ร้านส่วนใหญ่ปิด ~17:00 (บางร้านถึง 17:30–18:00) จึงควรเข้าก่อน 16:00 · กินหน้าร้านหรือยืนกินที่ร้านที่ซื้อ ห้ามกินขณะเดิน · เบาๆ เพราะมื้อเที่ยงกินที่ Otowa Saryo แล้ว",
-     "fee": "ฟรี (ซื้อกินตามชอบ)",
      "food": "🍢 Miki Keiran dashimaki · Konna Monja โดนัทน้ำเต้าหู้ · Tako tamago",
      "map": "https://www.google.com/maps/search/?api=1&query=Nishiki%20Market%20Kyoto"
     },
@@ -2207,8 +2209,7 @@
      "time": "16:00–17:00",
      "title": "🛍 Kyoto Takashimaya S.C. — รองเท้า ON + ขนม Tsukigase",
      "place": "京都髙島屋S.C. — Shijo-Kawaramachi (เดินจากปลายตะวันตกของ Nishiki ~9 นาที) · ON: 2F Shoe World / 5F Sports · Tsukigase (月ヶ瀬) 5F",
-     "detail": "ON: หน้า dealer ของ On ระบุสโตร์อยู่ชั้น 5 (Sports) ส่วนโพสต์ของ Takashimaya Kyoto วางสินค้า ON ที่ 2F Shoe World → ถามพนักงานชั้น 2 ก่อน · Tsukigase ชั้น 5 มีที่นั่งกินขนม (LO 19:00) → จุดพักขาก่อนเดินไป Gion · ร้านเปิดถึง 20:00 ไม่รีบ · Tax-free ใช้ passport ยอด ≥ ¥5,000 (ไม่รวมภาษี)",
-     "fee": "ห้าง 10:30–20:00 · Tsukigase 10:30–20:00 (LO 19:00) ไม่มีวันหยุด · ราคา ON ตามสินค้า",
+     "detail": "ON: หน้า dealer ของ On ระบุสโตร์อยู่ชั้น 5 (Sports) ส่วนโพสต์ของ Takashimaya Kyoto วางสินค้า ON ที่ 2F Shoe World → ถามพนักงานชั้น 2 ก่อน · Tsukigase ชั้น 5 มีที่นั่งกินขนม (LO 19:00) → จุดพักขาก่อนเดินไป Gion · ร้านเปิดถึง 20:00 ไม่รีบ",
      "food": "🍡 Tsukigase 5F (月ヶ瀬)",
      "map": "https://www.google.com/maps/search/?api=1&query=Kyoto%20Takashimaya%20S.C.%20Shijo%20Kawaramachi"
     },
@@ -2217,7 +2218,6 @@
      "title": "Hanamikoji → Tatsumi-bashi (Gion ยามพลบ)",
      "place": "Takashimaya → Shijo-ohashi (四条大橋) → Hanamikoji (花見小路) → Shirakawa / Tatsumi-bashi (白川・巽橋)",
      "detail": "ข้ามสะพาน Shijo กลับฝั่ง Gion ตอนพลบค่ำ (พระอาทิตย์ตก ~16:55 ℹ️) · Hanamikoji ถนนหินร้านน้ำชา ochaya ไฟสลัว ถ่ายรูปสวย · Tatsumi-bashi / Shirakawa ริมคลองต้นหลิว · ⚠️ Gion เป็นย่านที่คนอาศัยอยู่ → ไม่เข้าซอยส่วนบุคคล และไม่ถ่าย maiko/geiko ในระยะประชิด (ℹ️ ข้อแนะนำทั่วไป) · Kennin-ji ปิดรับผู้เข้าชมแล้ว (ตัดออก)",
-     "fee": "ฟรี",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Shijo-ohashi%20Kyoto&destination=Tatsumi%20Bridge%20Kyoto&travelmode=walking&waypoints=Hanamikoji%20Street%20Kyoto"
     },
@@ -2226,7 +2226,6 @@
      "title": "เดินข้าม Shijo Bridge ไป Kawaramachi",
      "place": "Tatsumi-bashi → Shijo-ohashi (四条大橋) → Shijo-Kawaramachi → Rokkaku-dori",
      "detail": "เดินข้ามสะพาน Shijo ~1.1 กม. ~16 นาที (ℹ️) · Shijo ช่วงเย็นคนแน่น กลุ่ม 7 คนเดินใกล้กัน · ถึงร้านก่อน 18:15 (เวลาจอง)",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Tatsumi%20Bridge%20Kyoto&destination=Nikuju%20Hokusai%20Kyoto&travelmode=walking"
     },
@@ -2234,8 +2233,7 @@
      "time": "18:15–19:30",
      "title": "🍖 มื้อค่ำ: Nikuju Hokusai (ข้าวหน้าเนื้อวากิว / หมู)",
      "place": "肉重北斎 (Nikuju Hokusai) — 234-5 Yamazakicho, Nakagyo-ku (ถนน Kawaramachi เลี้ยวซ้ายที่ Rokkaku)",
-     "detail": "เลื่อนเวลาจองจาก 17:45 เป็น 18:15 · ร้านมี 28 ที่ (1F เคาน์เตอร์ 6 · 2F โต๊ะ 2 ที่ ×4 + เคาน์เตอร์ 14) → จองล่วงหน้า ขอโต๊ะ 2F ทั้ง 4 ตัว · Signature Wagyu Yakiniku Rice Bowl ¥2,563 · Special Pork Chuck Eye Roll ¥1,463 (สำหรับคนไม่ทานเนื้อ) · เป็นมื้อเบา ถ้าหิวเพิ่ม side/เครื่องดื่ม ~¥500–1,000/คน",
-     "fee": "11:30–22:00 ทุกวัน (LO 21:30) · ¥1,463–2,563/คน (ตามโพย)",
+     "detail": "เลื่อนเวลาจองจาก 17:45 เป็น 18:15 · ร้านมี 28 ที่ (1F เคาน์เตอร์ 6 · 2F โต๊ะ 2 ที่ ×4 + เคาน์เตอร์ 14) → จองล่วงหน้า ขอโต๊ะ 2F ทั้ง 4 ตัว",
      "food": "🍖 ค่ำ: Nikuju Hokusai",
      "map": "https://www.google.com/maps/search/?api=1&query=Nikuju%20Hokusai%20Kyoto"
     },
@@ -2243,8 +2241,7 @@
      "time": "19:40–20:30",
      "title": "Hankyu Kyoto-kawaramachi → Osaka-umeda",
      "place": "Kyoto-kawaramachi (京都河原町) → Hankyu Kyoto Line 特急 → Osaka-umeda (大阪梅田)",
-     "detail": "ขบวน 特急 ตรงไม่ต้องเปลี่ยน ~50 นาที ¥410 · ห้ามขึ้นตู้ PRiVACE (ที่นั่งจอง ¥500) · ขบวนวิ่งถี่ ไม่ต้องรีบ",
-     "fee": "¥410",
+     "detail": "ห้ามขึ้นตู้ PRiVACE · ขบวนวิ่งถี่ ไม่ต้องรีบ",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Kyoto-kawaramachi%20Station&destination=Osaka-umeda%20Station%20Hankyu&travelmode=transit"
     },
@@ -2252,8 +2249,7 @@
      "time": "20:30–21:00",
      "title": "Umeda → Namba → โรงแรม",
      "place": "Hankyu Osaka-umeda → Midosuji Line Umeda → Namba → Hotel Monterey Grasmere (OCAT ชั้น 22)",
-     "detail": "เดินจาก Hankyu ไป Midosuji ~8 นาที · Midosuji ¥240 ~9 นาที · ถึงโรงแรม ~21:00",
-     "fee": "¥240",
+     "detail": "เดินจาก Hankyu ไป Midosuji ~8 นาที · ถึงโรงแรม ~21:00",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Umeda%20Station%20Osaka&destination=Hotel%20Monterey%20Grasmere%20Osaka&travelmode=transit"
     }
@@ -2536,7 +2532,7 @@
          "min": 6,
          "yen": 0,
          "group": "ทุกคน",
-         "tip": "ร้านส่วนใหญ่ปิด ~17:00 · ห้ามกินขณะเดิน · ชิม ~45 นาที (sheet 2: 15:10–16:00)",
+         "tip": "ร้านส่วนใหญ่ปิด ~17:00 · ห้ามกินขณะเดิน · ชิม ~45 นาที",
          "map": "https://www.google.com/maps/dir/?api=1&origin=Nishiki%20Tenmangu%20Kyoto&destination=Nishiki%20Market%20Takakura%20Kyoto&travelmode=walking"
         }
        ]
@@ -2743,8 +2739,18 @@
    "date": "24 ธ.ค. 2026",
    "iso": "2026-12-24",
    "dateLabel": "พฤหัส 24 ธ.ค.",
-   "title": "Uji → Fushimi Inari → Christmas Eve",
+   "title": "มัทฉะอุจิ ประตูแดงฟุชิมิ และคืนคริสต์มาสอีฟ",
+   "goTitle": "Uji → Fushimi Inari → Christmas Eve",
    "intro": "เช้าที่ Uji ชม Byodo-in และชิมชาเขียว บ่ายไป Fushimi Inari Taisha เดินใต้ torii สีแดง ค่ำกลับ Osaka ชมไฟ Hikari Renaissance และ Midosuji Illumination",
+   "depart": "ออก 08:00",
+   "places": [
+    "Byodo-in",
+    "Byodo-in Omotesando",
+    "Fushimi Inari Taisha",
+    "Hikari Renaissance Nakanoshima",
+    "ไฟถนน Midosuji",
+    "Genroku Sushi"
+   ],
    "highlight": "ออก 08:00 · Byodo-in ช่วงเช้า · เที่ยง Ramen Tanaka Kyu Shoten · 🍵 Byodo-in Omotesando (Masuda Chaho soft serve + ร้านชา/ของฝาก) · JR → Fushimi Inari ช่วงบ่าย · 🎄 Hikari Renaissance (Nakanoshima) · ไฟ Midosuji · ค่ำ Genroku Sushi Sennichimae (walk-in)",
    "hotel": "Hotel Monterey Grasmere Osaka",
    "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Monterey%20Grasmere%20Osaka&destination=Shinsaibashi%20Station&waypoints=Byodo-in%7CFushimi%20Inari%20Taisha%7COsaka%20City%20Central%20Public%20Hall&travelmode=transit",
@@ -2788,7 +2794,6 @@
      "title": "Namba → Yodoyabashi",
      "place": "Midosuji Line Namba → Yodoyabashi (淀屋橋)",
      "detail": "3 สถานี ~7 นาที · เดินใต้ดินไป Keihan Yodoyabashi",
-     "fee": "~¥240",
      "food": "",
      "map": ""
     },
@@ -2797,16 +2802,14 @@
      "title": "Keihan → Chushojima → Uji",
      "place": "Keihan Yodoyabashi (淀屋橋) → 特急 → Chushojima (中書島) เปลี่ยน Uji Line (宇治線) → Keihan Uji (京阪宇治)",
      "detail": "เปลี่ยนที่ Chushojima · รวม ~1 ชม. 10 นาที · ลงแล้วข้าม Uji Bridge (宇治橋) เดินไป Byodo-in ~10 นาที",
-     "fee": "~¥600 (ประมาณการ)",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Yodoyabashi%20Station&destination=Keihan%20Uji%20Station&travelmode=transit"
     },
     {
      "time": "09:30–11:00",
-     "title": "Byodo-in (วิหารหงส์บนเหรียญ 10 เยน)",
+     "title": "Byodo-in",
      "place": "Byodo-in (平等院) · Phoenix Hall (鳳凰堂)",
-     "detail": "ชมภายใน Phoenix Hall ต้องซื้อบัตรเพิ่ม ¥300 รอบทุก 20 นาที (9:30–16:10) จำกัด 50 คน/รอบ · ไปช่วงเช้าคนยังน้อย (สวนเปิด 8:45)",
-     "fee": "¥700 · สวน 8:45–17:30 (เข้าได้ถึง 17:15) · Museum 9:00–17:00",
+     "detail": "ไปช่วงเช้าคนยังน้อย (สวนเปิด 8:45)",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Byodoin"
     },
@@ -2815,7 +2818,6 @@
      "title": "มื้อเที่ยง: Ramen Tanaka Kyu Shoten (สาขา Byodo-in)",
      "place": "ラーメン 田中九商店 平等院店 — 9-1 Uji Renge, Uji-shi (เดินจาก Keihan Uji ~5 นาที / ติด Byodo-in)",
      "detail": "ร้านเล็ก: เคาน์เตอร์ 9 ที่ + โต๊ะ 2 ที่ ×5 (ต่อโต๊ะได้) → 7 คนอาจต้องแยกนั่ง · ❌ ไม่รับจอง · ไปให้ถึง ~11:00 ก่อนคิว · ⚠️ ร้านปิดวันพุธ (24 ธ.ค. = พฤหัส เปิด)",
-     "fee": "10:30–17:30 · ปิดพุธ · ~¥2,500/คน (ตามโพย · ราเมนปกติถูกกว่านี้มาก)",
      "food": "🍜 เที่ยง: Ramen Tanaka Kyu Shoten",
      "map": "https://www.google.com/maps/search/?api=1&query=Ramen%20Tanaka%20Kyu%20Shoten%20Byodoin%20Uji"
     },
@@ -2824,7 +2826,6 @@
      "title": "🍵 Byodo-in Omotesando (ถนนร้านชาหน้า Byodo-in) — ชิม/ช้อปของฝาก + ซอฟต์ครีมมัทฉะ",
      "place": "平等院表参道 (Byodo-in Omotesando) — ถนนหน้าประตู Byodo-in · ร้านเด่น: ますだ茶舗 Masuda Chaho (21-3 Uji Renge) · 中村藤吉 平等院店 Nakamura Tokichi Byodo-in Store · Itoh Kyuemon (ข้าง JR Uji)",
      "detail": "เพิ่ม Omotesando เป็นจุดแวะของตัวเอง · ใช้เวลา ~50 นาที: ① Masuda Chaho ซอฟต์ครีมชาเขียวเข้มข้น (หมดแล้วหยุดขาย) ② Nakamura Tokichi Byodo-in Store: ร้านชา + คาเฟ่ ต้องเผื่อคิวถ้าจะนั่งกินพาร์เฟต์ ③ ซื้อชา/มัทฉะ/ขนมของฝากตลอดสองข้างถนน · ร้านส่วนใหญ่เปิด ~10:00 ปิด ~17:00 · ร้านเล็กบางแห่งรับเงินสดเท่านั้น (ℹ️) · Itoh Kyuemon ข้าง JR Uji ใช้เป็นตัวสำรองถ้าคิวยาว",
-     "fee": "ฟรี (ซื้อตามชอบ) · Masuda ซอฟต์ครีม ~¥400–600 (ℹ️) · Nakamura Tokichi Byodo-in: ร้านชา 10:00–17:00 / คาเฟ่ 10:00–17:00 (LO 16:30) หยุดไม่ประจำ",
      "food": "🍦 Masuda Chaho soft serve · 🍵 Nakamura Tokichi Byodo-in Store",
      "map": "https://www.google.com/maps/search/?api=1&query=Byodoin%20Omotesando%20Uji"
     },
@@ -2833,7 +2834,6 @@
      "title": "เดินไป JR Uji",
      "place": "Byodo-in Omotesando → ถนนหน้าสถานี → JR Uji (JR宇治駅)",
      "detail": "เดิน ~10–15 นาที · ซื้อน้ำ/ของฝากเพิ่มก่อนขึ้นรถ · ข้างสถานีมี Itoh Kyuemon (พาร์เฟต์) ถ้าต้องการแวะ · แล้วขึ้นขบวน 普通 ไป Inari (แถวถัดไป)",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Byodoin%20Omotesando%20Uji&destination=JR%20Uji%20Station&travelmode=walking"
     },
@@ -2842,7 +2842,6 @@
      "title": "JR Uji → JR Inari",
      "place": "JR Uji (宇治) → JR Nara Line ทิศ Kyoto (京都方面) → JR Inari (稲荷)",
      "detail": "⚠️ ขึ้นขบวน 普通 (Local) เท่านั้น — みやこ路快速 ไม่จอด Inari · ~20 นาที · ลงแล้วประตูศาลเจ้าอยู่หน้าสถานี",
-     "fee": "~¥240 (ประมาณการ)",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=JR%20Uji%20Station&destination=JR%20Inari%20Station&travelmode=transit"
     },
@@ -2851,7 +2850,6 @@
      "title": "Fushimi Inari Taisha",
      "place": "Fushimi Inari Taisha (伏見稲荷大社) · Senbon Torii (千本鳥居)",
      "detail": "เดินจากสถานี 5 นาที · เปิด 24 ชม. ฟรี · ขึ้นถึงจุดชมวิว Yotsutsuji (四ツ辻) ไป-กลับ ~1.5 ชม. · ถ้าไม่อยากเดินไกล ถ่ายรูปช่วง Senbon Torii แล้วกลับ · บ่ายคนเยอะกว่าเช้า เดินขึ้นเลย Senbon Torii ไปคนจะบางลง",
-     "fee": "ฟรี",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Fushimi%20Inari%20Taisha"
     },
@@ -2860,7 +2858,6 @@
      "title": "ของว่างหน้าศาลเจ้า",
      "place": "Nezameya (祢ざめ家) · Vermillion espresso bar",
      "detail": "Inari sushi (ข้าวห่อเต้าหู้ทอด ของขึ้นชื่อศาลเจ้าจิ้งจอก) · จ่ายเงินสดเท่านั้น",
-     "fee": "Nezameya 10:00–16:30",
      "food": "🍣 Nezameya — Inari sushi",
      "map": "https://www.google.com/maps/search/?api=1&query=Nezameya%20Fushimi%20Inari"
     },
@@ -2869,7 +2866,6 @@
      "title": "Keihan → Yodoyabashi",
      "place": "Keihan Fushimi-Inari (伏見稲荷) → 普通 → Tambabashi (丹波橋) เปลี่ยน 特急 → Yodoyabashi (淀屋橋)",
      "detail": "เดินจากศาลเจ้าไปสถานี Keihan ~5 นาที · ~47–51 นาที",
-     "fee": "¥480",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Fushimi-Inari%20Station&destination=Yodoyabashi%20Station&travelmode=transit"
     },
@@ -2878,7 +2874,6 @@
      "title": "🎄 OSAKA Hikari Renaissance (ไฟประดับ Nakanoshima)",
      "place": "Nakanoshima (中之島) · Osaka City Central Public Hall (大阪市中央公会堂) · Osaka City Hall (大阪市役所)",
      "detail": "ออกจาก Yodoyabashi ข้ามสะพานไป Nakanoshima ~3–5 นาที · Projection mapping ที่ Public Hall 17:30–21:30 · ไฟถนน 17:00–25:00 · ฟรี",
-     "fee": "ฟรี · 11–25 ธ.ค. 2026",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E4%BC%9A%E5%A0%82"
     },
@@ -2886,8 +2881,7 @@
      "time": "18:15–18:45",
      "title": "🎄 Midosuji → Shinsaibashi + ชมไฟ Midosuji",
      "place": "Yodoyabashi → Midosuji Line → Shinsaibashi (心斎橋) · ถนน Midosuji (御堂筋)",
-     "detail": "Yodoyabashi → Midosuji Line → Shinsaibashi (¥190) → เดินเลียบถนน Midosuji/Dotonbori ชมไฟ Christmas Eve ไป Sennichimae ~1.4 กม. (ℹ️)",
-     "fee": "~¥240",
+     "detail": "Yodoyabashi → Midosuji Line → Shinsaibashi → เดินเลียบถนน Midosuji/Dotonbori ชมไฟ Christmas Eve ไป Sennichimae ~1.4 กม. (ℹ️)",
      "food": "",
      "map": "https://www.google.com/maps/dir/?api=1&origin=Yodoyabashi%20Station&destination=Shinsaibashi%20Station&travelmode=transit"
     },
@@ -2895,8 +2889,7 @@
      "time": "19:00–20:45",
      "title": "🎄 Christmas Eve: Genroku Sushi Sennichimae (ซูชิสายพาน)",
      "place": "元祖廻る元禄寿司 千日前店 (Genroku Sushi Sennichimae) — 2-11-4 Sennichimae, Chuo-ku · Namba Station Exit 11 เดิน ~4 นาที",
-     "detail": "❌ ไม่รับจอง (walk-in) · คืน Christmas Eve คิวยาว → ไปถึงก่อน 18:45 / ลงชื่อรอ · 7 คนอาจแยกนั่งเป็น 2 โต๊ะ · ถ้ารอเกิน ~45 นาที ใช้ร้านสำรอง Isomaru Suisan Dotonbori (เปิด 24 ชม. ✅ 25 พ.ย. 2026) · ¥5,000/คน ตามโพยเผื่อเหลือมาก (Tabelog เฉลี่ย ¥1,000–1,999) · ⚠️ ย้ายมาแทน Rikimaru (ซึ่งย้ายไป 21 ธ.ค. ค่ำ)",
-     "fee": "จ.–ศ. 11:00–22:30 · ส.–อา. 10:30–22:45 · ~¥5,000/คน (ตามโพย)",
+     "detail": "❌ ไม่รับจอง (walk-in) · คืน Christmas Eve คิวยาว → ไปถึงก่อน 18:45 / ลงชื่อรอ · 7 คนอาจแยกนั่งเป็น 2 โต๊ะ · ถ้ารอเกิน ~45 นาที ใช้ร้านสำรอง Isomaru Suisan Dotonbori (เปิด 24 ชม. ✅ 25 พ.ย. 2026) · ⚠️ ย้ายมาแทน Rikimaru (ซึ่งย้ายไป 21 ธ.ค. ค่ำ)",
      "food": "🍣 ค่ำ: Genroku Sushi Sennichimae",
      "map": "https://www.google.com/maps/search/?api=1&query=Genroku%20Sushi%20Sennichimae%20Osaka"
     }
@@ -3016,7 +3009,7 @@
          "min": 5,
          "yen": 0,
          "group": "ทุกคน",
-         "tip": "แวะซื้อซอฟต์ครีม/ชา/ขนมตลอด Omotesando (sheet 2: 11:45–12:35) · ร้านส่วนใหญ่ ~10:00–17:00",
+         "tip": "แวะซื้อซอฟต์ครีม/ชา/ขนมตลอด Omotesando · ร้านส่วนใหญ่ ~10:00–17:00",
          "map": "https://www.google.com/maps/dir/?api=1&origin=Byodoin%20Uji&destination=Byodoin%20Omotesando%20Uji&travelmode=walking"
         }
        ]
@@ -3242,8 +3235,19 @@
    "date": "25 ธ.ค. 2026",
    "iso": "2026-12-25",
    "dateLabel": "ศุกร์ 25 ธ.ค.",
-   "title": "Osaka อิสระ + Christmas Night",
+   "title": "โอซาก้าตามใจ และคืนคริสต์มาส",
+   "goTitle": "Osaka อิสระ + Christmas Night",
    "intro": "วันอิสระใน Osaka: Namba Yasaka Shrine, Kuromon Market, จากนั้นเลือกทางเลือก A (Shinsekai/Tsutenkaku) หรือ B (Den Den Town) ค่ำฉลองคริสต์มาสที่ Shinsaibashi และเดินชมไฟ Dotonbori",
+   "depart": "ออก 08:30",
+   "places": [
+    "Namba Yasaka Shrine",
+    "Kuromon Market",
+    "Shinsekai · Tsutenkaku",
+    "Den Den Town",
+    "Shinsaibashi",
+    "Yakiniku Rikimaru",
+    "ไฟคริสต์มาส Namba Parks"
+   ],
    "highlight": "ออก 08:30 · Namba Yasaka Shrine · Kuromon brunch · A: Shinsekai / Tsutenkaku (สายผู้ใหญ่) หรือ B: Den Den Town (สายวัยรุ่น) · Shinsaibashi + Hands · ค่ำ Yakiniku Rikimaru (บุฟเฟต์ 90 นาที · จอง 18:00) · เดินชมไฟคริสต์มาส",
    "hotel": "Hotel Monterey Grasmere Osaka",
    "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Monterey%20Grasmere%20Osaka&destination=Kani%20Doraku%20Dotonbori%20Honten&waypoints=Kuromon%20Market%7CTsutenkaku%7CShinsaibashi-suji%20Shopping%20Street",
@@ -3287,7 +3291,6 @@
      "title": "⛩ Namba Yasaka Shrine (ศาลเจ้าหัวสิงโต)",
      "place": "Namba Yasaka Shrine (難波八阪神社)",
      "detail": "เดินจากโรงแรม ~10 นาที · เวทีหัวสิงโตยักษ์ ถ่ายรูป 15–20 นาที แล้วเดินต่อไป Kuromon ~10 นาที",
-     "fee": "ฟรี",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=%E9%9B%A3%E6%B3%A2%E5%85%AB%E9%98%AA%E7%A5%9E%E7%A4%BE"
     },
@@ -3296,7 +3299,6 @@
      "title": "Kuromon Market (brunch)",
      "place": "Kuromon Market (黒門市場)",
      "detail": "เดินจากโรงแรม ~15 นาที หรือ Nippombashi (日本橋) Exit 10 ~2 นาที",
-     "fee": "ร้านส่วนใหญ่ ~8:00–18:00",
      "food": "🦪 Brunch: ชิมใน Kuromon (อิสระ)",
      "map": "https://www.google.com/maps/search/?api=1&query=Kuromon%20Market"
     },
@@ -3305,7 +3307,6 @@
      "title": "ทางเลือก A: Shinsekai + Tsutenkaku (สายผู้ใหญ่) / B: Den Den Town (สายวัยรุ่น)",
      "place": "Shinsekai (新世界) · Tsutenkaku (通天閣) · Jan-Jan Yokocho (ジャンジャン横丁) / Den Den Town (でんでんタウン)",
      "detail": "Nippombashi → Sakaisuji Line (堺筋線) → Ebisucho (恵美須町) 1 สถานี · Den Den Town เดินจาก Kuromon ~5 นาที (ร้านอนิเมะ/เกม/ฟิกเกอร์) · ทาง A กลับ: เดินไป Dobutsuen-mae 512 ม. → Midosuji ไป Shinsaibashi",
-     "fee": "ฟรี (Tsutenkaku ขึ้นตึกเสียเงินแยก ถ้าอยากขึ้น ℹ️)",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Tsutenkaku"
     },
@@ -3314,7 +3315,6 @@
      "title": "ช้อป Shinsaibashi + คาเฟ่",
      "place": "Shinsaibashi-suji (心斎橋筋商店街) · Hands Shinsaibashi (心斎橋PARCO 9–11F) · LiLo Coffee Kissa",
      "detail": "Hands Umeda ปิดไปแล้ว (พ.ย. 2025) → ใช้สาขา Shinsaibashi PARCO (10:00–20:00 ข้อมูลปี 2024 ตรวจอีกครั้ง) · drugstore/เครื่องสำอางตลอด Shinsaibashi-suji (ℹ️) · Arc'teryx Shinsaibashi · LiLo เปิดวันศุกร์ 13:00–21:30 · specialty coffee คั่วเอง 24 ที่นั่ง (7 คนอาจแยกโต๊ะ) · 📝 PDF: แวะคาเฟ่สไตล์ Osaka ตามอัธยาศัย",
-     "fee": "",
      "food": "☕ LiLo Coffee Kissa",
      "map": "https://www.google.com/maps/search/?api=1&query=LiLo%20Coffee%20Kissa"
     },
@@ -3323,7 +3323,6 @@
      "title": "พักคาเฟ่ / ช้อปต่อที่ Shinsaibashi (ไม่ต้องกลับโรงแรม)",
      "place": "",
      "detail": "เดินจาก Shinsaibashi ไป Rikimaru แค่ ~3 นาที จึงไม่ต้องกลับโรงแรมก่อนมื้อค่ำ",
-     "fee": "",
      "food": "",
      "map": ""
     },
@@ -3331,8 +3330,7 @@
      "time": "18:00–20:00",
      "title": "🎄 Christmas Night: Yakiniku Rikimaru (บุฟเฟต์ปิ้งย่าง 90 นาที)",
      "place": "焼肉力丸 心斎橋店 (Yakiniku Rikimaru Shinsaibashi) — Shinsaibashisuji 2-1-32 IS Bldg 4F · เดินจาก Shinsaibashi 3 นาที",
-     "detail": "ที่นั่งทั้งร้าน 110 ที่ · จองล่วงหน้า 7 ท่าน เวลา 18:00 (ออนไลน์ hitosara / โทร 06-6211-7719) · ใช้เวลา 90 นาที · คอร์ส Standard ¥3,718 / Premium ¥4,378 (gnavi) · ¥6,556 ตามโพย = Premium + เครื่องดื่ม/เพิ่มเติม (ℹ️ ตรวจที่ร้าน) · ⚠️ ถ้าเคยจอง Rikimaru วันที่ 24 ธ.ค. ไว้แล้ว ต้องย้ายมาวันที่ 25 ธ.ค. · Kani Doraku ย้ายไป 26 ธ.ค. เที่ยง",
-     "fee": "16:00–24:00 (LO 23:30) · ไม่มีวันหยุด · ~¥6,556/คน (ตามโพย)",
+     "detail": "ที่นั่งทั้งร้าน 110 ที่ · จองล่วงหน้า 7 ท่าน เวลา 18:00 (ออนไลน์ hitosara / โทร 06-6211-7719) · ใช้เวลา 90 นาที · ⚠️ ถ้าเคยจอง Rikimaru วันที่ 24 ธ.ค. ไว้แล้ว ต้องย้ายมาวันที่ 25 ธ.ค. · Kani Doraku ย้ายไป 26 ธ.ค. เที่ยง",
      "food": "🥩 ค่ำ: Rikimaru yakiniku",
      "map": "https://www.google.com/maps/search/?api=1&query=Yakiniku%20Rikimaru%20Shinsaibashi%20Osaka"
     },
@@ -3341,7 +3339,6 @@
      "title": "🎄 เดินชมบรรยากาศคริสต์มาส",
      "place": "Dotonbori · Namba Parks (なんばパークス) · Midosuji (御堂筋)",
      "detail": "เดินกลับโรงแรมผ่าน Dotonbori ชมไฟคริสต์มาส (~1.5 กม. ~21 นาที) · Namba Parks / Midosuji",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Namba%20Parks"
     }
@@ -3592,8 +3589,17 @@
    "date": "26 ธ.ค. 2026",
    "iso": "2026-12-26",
    "dateLabel": "เสาร์ 26 ธ.ค.",
-   "title": "ของฝาก + กลับบ้าน",
+   "title": "ของฝากชิ้นสุดท้าย แล้วบินกลับบ้าน",
+   "goTitle": "ของฝาก + กลับบ้าน",
    "intro": "เก็บของฝากที่ 551 Horai และ Rikuro Ojisan ช้อปที่ Takashimaya/Namba Parks ทานปูที่ Kani Doraku แล้วนั่ง Limousine Bus จาก OCAT ไป Kansai Airport",
+   "depart": "ออก 09:00",
+   "places": [
+    "551 Horai",
+    "Rikuro Ojisan",
+    "Takashimaya Osaka",
+    "Kani Doraku Dotonbori",
+    "สนามบินคันไซ"
+   ],
    "highlight": "551 Horai · Rikuro · Takashimaya / Shinsaibashi · เที่ยง Kani Doraku Set Hiyori · 14:40 🚌 Limousine Bus จาก OCAT (ตึกโรงแรม) → KIX T1",
    "hotel": "—",
    "routeUrl": "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Monterey%20Grasmere%20Osaka&destination=Kansai%20International%20Airport%20Terminal%201&waypoints=551%20Horai%20Honten%7CDaimaru%20Shinsaibashi%7COsaka%20City%20Air%20Terminal%20OCAT",
@@ -3625,7 +3631,6 @@
      "title": "ซื้อของฝาก Namba",
      "place": "551 Horai Honten (551蓬莱 本店) · Rikuro Ojisan Namba Honten (りくろーおじさんの店 なんば本店)",
      "detail": "551: ซาลาเปาหมู (豚まん) ของฝากอันดับ 1 Osaka (ปิดวันอังคาร) · Rikuro: ชีสเค้กอบใหม่ (9:00–20:00) · ทั้งคู่เดินจาก Namba ~1–3 นาที",
-     "fee": "",
      "food": "🥟 551 Butaman · 🧀 Rikuro cheesecake",
      "map": "https://www.google.com/maps/search/?api=1&query=551%20Horai%20Honten"
     },
@@ -3634,7 +3639,6 @@
      "title": "เช็กเอาต์ (ภายใน 11:00) ฝากกระเป๋า",
      "place": "Hotel Monterey Grasmere Osaka",
      "detail": "",
-     "fee": "",
      "food": "",
      "map": ""
     },
@@ -3643,7 +3647,6 @@
      "title": "ช้อปรอบสุดท้าย",
      "place": "Takashimaya Osaka (高島屋大阪店) · Namba Parks (なんばパークス) · Daimaru Shinsaibashi 9F Pokémon Center DX (ポケモンセンターオーサカDX)",
      "detail": "Pokémon Café ต้องจองล่วงหน้า 31 วัน เวลา 18:00 JST · วัยรุ่นแยกไป Den Den Town ได้",
-     "fee": "10:00–20:00",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Takashimaya%20Osaka"
     },
@@ -3651,8 +3654,7 @@
      "time": "12:15–13:45",
      "title": "มื้อเที่ยง: Kani Doraku Dotonbori Honten — Set Hiyori",
      "place": "かに道楽 道頓堀本店 (Kani Doraku Dotonbori Honten) — 1-6-18 Dotonbori, Chuo-ku",
-     "detail": "เซ็ตกลางวัน お昼のかに御膳 ひより ¥5,500 (gnavi) · จองออนไลน์ (ebica / hotpepper) 12:15 สำหรับ 7 ท่าน · เมนูกลางวันสั่งได้ 11:00–16:00 · ต้องออกจากร้านก่อน ~13:45 เพื่อรับกระเป๋า 14:15 ทัน Limousine Bus 14:40 · ⚠️ ย้ายมาจาก 25 ธ.ค. ค่ำ",
-     "fee": "11:00–23:00 (เข้าร้านสุดท้าย 22:00) · ¥5,500/คน (ตามโพย)",
+     "detail": "จองออนไลน์ (ebica / hotpepper) 12:15 สำหรับ 7 ท่าน · เมนูกลางวันสั่งได้ 11:00–16:00 · ต้องออกจากร้านก่อน ~13:45 เพื่อรับกระเป๋า 14:15 ทัน Limousine Bus 14:40 · ⚠️ ย้ายมาจาก 25 ธ.ค. ค่ำ",
      "food": "🦀 เที่ยง: Kani Doraku Set Hiyori",
      "map": "https://www.google.com/maps/search/?api=1&query=Kani%20Doraku%20Dotonbori%20Honten"
     },
@@ -3661,7 +3663,6 @@
      "title": "รับกระเป๋า → ลงไปป้ายรถบัส OCAT",
      "place": "OCAT ชั้น 2 Bus Terminal ชานชาลา 9 (OCAT 2F バスターミナル 9番のりば)",
      "detail": "ลงลิฟต์จาก Lobby ชั้น 22 ในตึกเดียวกัน · ซื้อตั๋วที่ตู้ (เงินสดเท่านั้น) หรือเคาน์เตอร์ (เงินสด/บัตรเครดิต) หรือแตะ ICOCA/บัตร contactless บนรถ · ไปก่อนเวลารถ ~15–20 นาทีเพื่อต่อคิว (ไม่มีจองที่นั่ง)",
-     "fee": "",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Osaka%20City%20Air%20Terminal%20OCAT"
     },
@@ -3669,8 +3670,7 @@
      "time": "14:40–~15:30",
      "title": "🚌 Airport Limousine Bus → KIX Terminal 1",
      "place": "Namba (OCAT) → Kansai Airport T1 ชั้น 4 ขาออกระหว่างประเทศ",
-     "detail": "~48 นาที (รถจอด T1 ก่อน T2) · ลงชั้น 4 หน้าเคาน์เตอร์เช็กอิน · ออกเร็วกว่าแผนเดิม 20 นาทีเผื่อรถติดวันเสาร์ปลายปี · รอบสำรอง 15:10 · แผนสำรองถ้ารถติดหนัก/มีกระเป๋าเกินคนละ 2 ใบ: Nankai Rapi:t จาก Nankai Namba (¥1,520 e-ticket, 34–37 นาที)",
-     "fee": "¥1,400/ผู้ใหญ่ · รอบบ่าย: 14:00, 14:20, 14:40, 15:10, 15:40, 15:55",
+     "detail": "~48 นาที (รถจอด T1 ก่อน T2) · ลงชั้น 4 หน้าเคาน์เตอร์เช็กอิน · ออกเร็วกว่าแผนเดิม 20 นาทีเผื่อรถติดวันเสาร์ปลายปี · รอบสำรอง 15:10 · แผนสำรองถ้ารถติดหนัก/มีกระเป๋าเกินคนละ 2 ใบ: Nankai Rapi:t จาก Nankai Namba",
      "food": "",
      "map": "https://www.google.com/maps/search/?api=1&query=Kansai%20International%20Airport%20Terminal%201"
     },
@@ -3679,7 +3679,6 @@
      "title": "เช็กอิน XJ611 → บินกลับ DMK",
      "place": "KIX Terminal 1",
      "detail": "เคาน์เตอร์มักเปิด ~3 ชม. ก่อนบิน (~16:45) · ระหว่างรอ: ร้านอาหาร/ช้อป ชั้น 3 · Tax-free ได้ที่ร้านในสนามบินหลังตรวจ · XJ611 19:45 → DMK 00:15 (+1)",
-     "fee": "",
      "food": "",
      "map": ""
     }
@@ -3840,45 +3839,13 @@
    ]
   }
  ],
- "tips": [
-  {
-   "title": "💡 เคล็ดลับการเดินทาง",
-   "items": [
-    "• ICOCA: บัตรเดียวใช้ได้ทั้ง JR, Metro, Keihan, Hanshin, Nankai, รถบัส Kyoto/Nara และร้านสะดวกซื้อ · แตะเข้า-แตะออกทุกครั้ง · เติมเงินที่เครื่องในสถานี (チャージ) ใช้เงินสดเยน",
-    "• สนามบิน ↔ โรงแรม ใช้ Airport Limousine Bus ทั้งขาไปและขากลับ: ไม่ต้องจองล่วงหน้า (มาก่อนได้ก่อน) · กระเป๋าใต้ท้องรถคนละไม่เกิน 2 ใบ · ขาไปขึ้นรอบที่ออกจาก T1 ไม่เกิน 19:30 จึงจอดหน้า RESPIRE · ขากลับขึ้นที่ OCAT ในตึกโรงแรม · ตารางรถอาจเปลี่ยนตามฤดู ให้เช็ก kate.co.jp อีกครั้งต้น ธ.ค.",
-    "• ดูชื่อสถานีปลายทางบนจอ (行 = ไป) และประเภทขบวน: 普通 Local จอดทุกสถานี · 快速 Rapid · 新快速 Special Rapid · 特急 Limited Express (Keihan ไม่ต้องจ่ายเพิ่ม ยกเว้น Premium Car)",
-    "• ในเมือง: ยืนชิดซ้ายบนบันไดเลื่อนที่ Kyoto แต่ชิดขวาที่ Osaka · ห้ามคุยโทรศัพท์บนรถไฟ · ไม่กินขณะเดินในตลาด Nishiki/Kuromon",
-    "• กลุ่ม 7 คน: ตกลงจุดนัดพบและเวลา ก่อนแยกช้อปทุกครั้ง · ทริปนี้ใช้รถไฟ/รถบัส/เดินเท่านั้น (ไม่ใช้ Taxi) · ออกจากโรงแรม 08:00–08:30 ทุกวัน",
-    "• เงินสด: ร้านเก่า/แผงตลาด/ศาลเจ้า บางแห่งรับเงินสดเท่านั้น (เช่น Nezameya, Jiyuken) · Tax-free ต้องแสดง passport ยอด ≥ ¥5,000 (ไม่รวมภาษี)"
-   ]
-  },
-  {
-   "title": "🎢 USJ Express Pass — ข้อมูลให้ลูกค้าตัดสินใจ (ไม่รวมในราคาโปรแกรม)",
-   "items": [
-    "• ตามโปรแกรมรวม USJ Studio Pass 1 วันสำหรับเด็ก 3 คนแล้ว · Express Pass ไม่รวม — เด็กเลือกซื้อเพิ่มเป็นรายคนได้ (ผู้ใหญ่ 4 คนไป Kobe)",
-    "• ถ้าไม่ซื้อ Express: เข้า Super Nintendo World ด้วย \"Area Timed Entry\" ฟรีผ่านแอป USJ หลังเข้าสวน (จองล่วงหน้าไม่ได้ · ถ้ารอบเต็มอาจมีให้ลุ้นแบบ lottery · ไม่การันตี) · เครื่องเล่นอื่นเข้าคิวปกติ ซึ่งช่วงใกล้คริสต์มาสมักคิวยาว",
-    "• ถ้าซื้อ Express: ข้ามคิวเครื่องเล่นตามที่ระบุในบัตร · แบบที่มีข้อความ \"スーパー・ニンテンドー・ワールド エリア入場確約券付き\" = การันตีเข้า Super Nintendo World (Express 7 มีทุกแบบ)",
-    "• ราคาเริ่มต้นต่อคน (ราคาเดียวทุกวัย รวมภาษี): Express 4 จาก ¥14,800–16,800 · Express 5 จาก ¥18,900 · Express 7 จาก ¥21,800 ≈ ฿3,200–4,700 ขึ้นไป (1 ¥ ≈ ฿0.21) · ราคาวันจริงขึ้นตาม demand และวันยอดนิยมขายหมด",
-    "• ถ้าจะซื้อควรตัดสินใจเร็ว: เปิดขายราว 2 เดือนก่อนวันเข้า (22 ธ.ค. ขายอยู่แล้ว) · ซื้อที่ usj.co.jp แล้วลงทะเบียนในแอป",
-    "• แหล่ง: japanecho.com/guides/usj-express-pass (ตรวจ 23 พ.ย. 2026) · watabi.org USJ Express & Nintendo World guide (อัปเดต พ.ย. 2026) · เข้าถึง 25 พ.ย. 2026 — แหล่งรอง ไม่ใช่เว็บทางการ"
-   ]
-  },
-  {
-   "title": "🛍 แผนช้อปปิ้ง (รองเท้าเดินป่า · On · เครื่องสำอาง · โมเดล)",
-   "items": [
-    "• Umeda (ใกล้โรงแรม · D1 กลางคืน / D2 บ่าย-ค่ำ): 🧥 UNIQLO flagship LINKS UMEDA 1–2F (ตึกโรงแรม) · 🥾 Ishii Sports LINKS UMEDA 6F (10:00–21:00) · mont-bell ที่ ALBi Osaka ข้าง JR Osaka (10:00–21:00 · ชั้นยังไม่ได้ verify) · 👟 On ที่ Kojitsusanso Grand Front Knowledge Capital 5F · 🤖 โมเดล/ของเล่น Yodobashi Umeda (ตึกโรงแรม)",
-    "• Shinsaibashi / Namba (D3 บ่าย / D7 บ่าย): 💄 drugstore/เครื่องสำอางตลอด Shinsaibashi-suji · 🛠 Hands Shinsaibashi PARCO 9–11F (Hands Umeda ปิดแล้ว พ.ย. 2025) · Alpen Outdoors / A&F Country ที่ Namba Parks · Den Den Town (โมเดล/ฟิกเกอร์) D7",
-    "• แหล่ง: Impress Watch (5 ก.ย. 2025) · BE-PAL (21 มี.ค. 2026) · info.hands.net (26 ส.ค. 2025) · livejapan / mystore411 · เข้าถึง 25 พ.ย. 2026 — เวลาเปิดร้านส่วนใหญ่ควรตรวจอีกครั้ง"
-   ]
-  }
- ],
  "guide": [
   {
    "title": "💳 ICOCA (บัตรเดียวใช้ทั้งทริป)",
    "rows": [
     {
      "k": "ใช้กับอะไรได้บ้าง",
-     "v": "JR · Osaka Metro · Hankyu · Hanshin · Keihan · รถเมล์ Kyoto/Nara · ร้านสะดวกซื้อ/ตู้กดน้ำ · ทุกขาใน sheet 3 แตะ ICOCA ได้ ยกเว้น Airport Limousine Bus (ซื้อตั๋วที่ตู้/เคาน์เตอร์)",
+     "v": "JR · Osaka Metro · Hankyu · Hanshin · Keihan · รถเมล์ Kyoto/Nara · ร้านสะดวกซื้อ/ตู้กดน้ำ",
      "when": "ทุกวัน"
     },
     {
@@ -3888,7 +3855,7 @@
     },
     {
      "k": "เติมเงินเท่าไร",
-     "v": "ค่ารถทั้งทริป ~¥11,600/คน (ผู้ใหญ่) ดู sheet 3 แถวรวม → เติมครั้งแรก ¥3,000–5,000 แล้วเติมเพิ่มที่ตู้ในสถานี (チャージ) · เติมด้วยเงินสดเท่านั้น (ℹ️)",
+     "v": "เติมด้วยเงินสดเท่านั้น (ℹ️)",
      "when": "ทุกวัน"
     },
     {
@@ -4008,7 +3975,7 @@
     },
     {
      "k": "จังหวะเดิน",
-     "v": "ผู้ใหญ่ 45–50 ปี: เวลาเดินใน sheet 3 เผื่อขึ้นเนินแล้ว (Gojozaka, Kitano-zaka) · ใส่รองเท้าผ้าใบนุ่ม · D5 เดินรวม ~10.2 กม.",
+     "v": "ใส่รองเท้าผ้าใบนุ่ม · D5 เดินรวม ~10.2 กม.",
      "when": "D4, D5"
     }
    ]
@@ -4018,7 +3985,7 @@
    "rows": [
     {
      "k": "Google Maps",
-     "v": "เส้นทางรถไฟ + ชานชาลา + เวลาจริง · กดลิงก์ 🗺 ใน sheet 3 ได้เลย",
+     "v": "เส้นทางรถไฟ + ชานชาลา + เวลาจริง",
      "when": "ทุกวัน"
     },
     {
@@ -4058,7 +4025,7 @@
    "rows": [
     {
      "k": "จองร้านล่วงหน้า",
-     "v": "21 ธ.ค. เที่ยง Kinno Buta · 25 ธ.ค. ค่ำ Rikimaru · 26 ธ.ค. เที่ยง Kani Doraku ควรจองทันที (ดู sheet 8) · 23 ธ.ค. ค่ำ Nikuju Hokusai จองโต๊ะ 2F · Otowa Saryo / Ramen Tanaka / Genroku Sushi ไม่รับจอง (walk-in)",
+     "v": "21 ธ.ค. เที่ยง Kinno Buta · 25 ธ.ค. ค่ำ Rikimaru · 26 ธ.ค. เที่ยง Kani Doraku ควรจองทันที · 23 ธ.ค. ค่ำ Nikuju Hokusai จองโต๊ะ 2F · Otowa Saryo / Ramen Tanaka / Genroku Sushi ไม่รับจอง (walk-in)",
      "when": "D3, D5, D7, D8"
     },
     {
@@ -4133,12 +4100,12 @@
   {
    "item": "USJ Studio Pass ×3 (เด็ก · 22 ธ.ค.) · Express Pass ให้เด็กตัดสินใจ",
    "due": "ทันที",
-   "note": "ผู้ใหญ่ราคาเดียวกัน ¥8,400–11,900 ตามวัน ขึ้นตาม demand · ซื้อที่ usj.co.jp"
+   "note": "ซื้อที่ usj.co.jp"
   },
   {
    "item": "Yakiniku Rikimaru Shinsaibashi — ค่ำ 25 ธ.ค. 18:00 · 7 ท่าน (จองออนไลน์ hitosara / โทร 06-6211-7719)",
    "due": "ทันที",
-   "note": "เปิด 16:00–24:00 ไม่มีวันหยุด (ไม่เปิดมื้อกลางวัน) · ใช้เวลา 90 นาที · ถ้าเคยจอง 24 ธ.ค. ไว้แล้วให้ย้ายเป็น 25 ธ.ค. · คืน Christmas เต็มเร็ว · ยืนยันราคา ¥6,556/คน"
+   "note": "เปิด 16:00–24:00 ไม่มีวันหยุด (ไม่เปิดมื้อกลางวัน) · ใช้เวลา 90 นาที · ถ้าเคยจอง 24 ธ.ค. ไว้แล้วให้ย้ายเป็น 25 ธ.ค. · คืน Christmas เต็มเร็ว"
   },
   {
    "item": "Nikuju Hokusai — ค่ำ 23 ธ.ค. 18:15 · 7 ท่าน (จอง tabelog/เว็บร้าน) · ❌ Otowa Saryo เที่ยง 23 ธ.ค. ไม่รับจอง",
@@ -4148,10 +4115,10 @@
   {
    "item": "Kinno Buta PREMIUM Shinsaibashi — เที่ยง 21 ธ.ค. 12:00 · 7 ท่าน (โทร 06-6282-4129)",
    "due": "ทันที",
-   "note": "วันจันทร์เที่ยง 11:00–15:00 (LO 14:30) → นั่งก่อน ~14:00 · ยืนยันราคาบุฟเฟต์ Wato Mochibuta ¥5,500 / Premium Wagyu ¥8,250 · ค่ำ 21 ธ.ค. Ichiran ไม่ต้องจอง"
+   "note": "วันจันทร์เที่ยง 11:00–15:00 (LO 14:30) → นั่งก่อน ~14:00 · ค่ำ 21 ธ.ค. Ichiran ไม่ต้องจอง"
   },
   {
-   "item": "Kani Doraku Dotonbori Honten — เที่ยง 26 ธ.ค. 12:15 · Set Hiyori ¥5,500 · 7 ท่าน",
+   "item": "Kani Doraku Dotonbori Honten — เที่ยง 26 ธ.ค. 12:15 · 7 ท่าน",
    "due": "ทันที",
    "note": "จองออนไลน์ (ebica / hotpepper) · เมนูกลางวันสั่งได้ 11:00–16:00 · ออกจากร้านก่อน 13:45 (รับกระเป๋า 14:15 · Limousine Bus 14:40)"
   },
@@ -4163,7 +4130,7 @@
   {
    "item": "Airport Limousine Bus 19 ธ.ค. (KIX→RESPIRE) + 26 ธ.ค. (OCAT→KIX) — ไม่ต้องจอง",
    "due": "เช็กตารางต้น ธ.ค.",
-   "note": "¥1,800 + ¥1,400/คน · รอบ T1 18:45–19:30 จอด RESPIRE (ตรวจ 25 พ.ย. 2026)"
+   "note": "รอบ T1 18:45–19:30 จอด RESPIRE (ตรวจ 25 พ.ย. 2026)"
   },
   {
    "item": "eSIM/Pocket WiFi ×7 · Visit Japan Web · ตรวจ e-ticket XJ610/XJ611",
@@ -4177,8 +4144,7 @@
    "name": "Okonomiyaki Kiji (Umeda Sky)",
    "jp": "お好み焼 きじ 梅田スカイビル店",
    "type": "Okonomiyaki",
-   "menu": "Modan-yaki, Buta-tama (¥800)",
-   "price": "¥1,500–2,500",
+   "menu": "Modan-yaki, Buta-tama",
    "note": "11:30–21:30 · ปิดพฤหัส/วันหยุดนักขัตฤกษ์ · ร้านเล็ก",
    "near": "D2 ค่ำ (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Okonomiyaki%20Kiji%20Umeda%20Sky%20Building"
@@ -4189,7 +4155,6 @@
    "jp": "春駒 本店",
    "type": "Sushi ราคาเป็นมิตร",
    "menu": "Toro, Anago ย่าง, Uni — ชิ้นใหญ่",
-   "price": "¥2,000–3,500",
    "note": "คิวยาวช่วงค่ำ · ไม่รับจอง",
    "near": "Tenjinbashisuji 5-chome",
    "map": "https://www.google.com/maps/search/?api=1&query=Harukoma%20Sushi%20Honten%20Osaka"
@@ -4200,7 +4165,6 @@
    "jp": "阪神名物いか焼き",
    "type": "Street food ในห้าง",
    "menu": "Ika-yaki แป้งปลาหมึกแบน (ของขึ้นชื่อ Osaka)",
-   "price": "~¥200",
    "note": "ชั้น B1 ห้าง Hanshin Umeda",
    "near": "เดินจาก RESPIRE 5 นาที",
    "map": "https://www.google.com/maps/search/?api=1&query=Hanshin%20Umeda%20Main%20Store"
@@ -4210,8 +4174,7 @@
    "name": "Kushikatsu Matsuba (Sohonten)",
    "jp": "串かつ 松葉 総本店",
    "type": "Kushikatsu ยืนกิน",
-   "menu": "Kushikatsu หมู/กุ้ง/เนื้อ ไม้ละ ~¥100–200",
-   "price": "¥1,500–2,500",
+   "menu": "",
    "note": "ร้านยืนดั้งเดิมใต้สถานี Umeda",
    "near": "Umeda",
    "map": "https://www.google.com/maps/search/?api=1&query=Kushikatsu%20Matsuba%20Sohonten%20Umeda"
@@ -4222,7 +4185,6 @@
    "jp": "とんかつ和幸 リンクス梅田店",
    "type": "Tonkatsu",
    "menu": "Rosu katsu set ข้าว/กะหล่ำ/ซุปเติมได้",
-   "price": "~¥1,500–2,000",
    "note": "ตึกเดียวกับ RESPIRE ชั้น 8 (11:00–23:00)",
    "near": "D1 ค่ำ (ตัวเลือก)",
    "map": "https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Wako%20LINKS%20UMEDA"
@@ -4232,8 +4194,7 @@
    "name": "Chibo Dotonbori Bldg",
    "jp": "千房 道頓堀ビル店",
    "type": "Okonomiyaki",
-   "menu": "Dotonbori-yaki ¥2,200 · Chibo-yaki (กุ้งทั้งตัว) ¥2,500",
-   "price": "¥1,500–2,500",
+   "menu": "",
    "note": "11:00–22:00 · รับจอง",
    "near": "D3 ค่ำ (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Chibo%20Dotonbori%20Building"
@@ -4243,10 +4204,9 @@
    "name": "Kani Doraku Dotonbori Honten",
    "jp": "かに道楽 道頓堀本店",
    "type": "Crab kaiseki",
-   "menu": "คอร์ส Hanairo ¥5,940 · Hanakago ¥6,930 · Kani shabu",
-   "price": "¥5,500–9,000",
+   "menu": "Kani shabu",
    "note": "11:00–23:00 (เข้าร้านสุดท้าย 22:00) · ห้องส่วนตัว · จองออนไลน์ได้ · เมนูกลางวันสั่งได้ 11:00–16:00",
-   "near": "D8 เที่ยง · Set Hiyori ¥5,500",
+   "near": "D8 เที่ยง",
    "map": "https://www.google.com/maps/search/?api=1&query=Kani%20Doraku%20Dotonbori%20Honten"
   },
   {
@@ -4254,8 +4214,7 @@
    "name": "Kobe Beef Wa no Miya (Namba Oriental Hotel)",
    "jp": "神戸牛 和ノ宮 なんばオリエンタルホテル店",
    "type": "Teppanyaki",
-   "menu": "Kobe beef course + อาหารทะเล (abalone, Ise lobster) · Lunch course ¥5,500–6,500",
-   "price": "ค่ำ ¥8,000–10,000+",
+   "menu": "Kobe beef course + อาหารทะเล (abalone, Ise lobster)",
    "note": "11:30–22:30 · ห้องส่วนตัว 2–8 ท่าน · รับกลุ่มถึง 20",
    "near": "D6 ค่ำ Christmas Eve (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kobe%20Beef%20Wanomiya%20Namba%20Oriental%20Hotel"
@@ -4266,7 +4225,6 @@
    "jp": "自由軒 難波本店",
    "type": "Yoshoku (อาหารตะวันตกสไตล์ญี่ปุ่น)",
    "menu": "Meibutsu Curry แกงคลุกข้าว+ไข่ดิบ",
-   "price": "จาก ¥750",
    "note": "ปิดวันจันทร์ · เงินสด",
    "near": "D8 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Jiyuken%20Namba%20Honten"
@@ -4277,7 +4235,6 @@
    "jp": "美津の",
    "type": "Okonomiyaki (Michelin Bib Gourmand)",
    "menu": "Yamaimo-yaki (ใช้มันยามะอิโมะแทนแป้ง)",
-   "price": "¥1,500–2,500",
    "note": "คิวยาว ไปก่อนเปิด",
    "near": "Dotonbori",
    "map": "https://www.google.com/maps/search/?api=1&query=Mizuno%20Okonomiyaki%20Dotonbori"
@@ -4288,7 +4245,6 @@
    "jp": "金龍ラーメン 道頓堀店",
    "type": "Ramen",
    "menu": "Tonkotsu ramen + kimchi/กระเทียมฟรี · ร้านมังกรยักษ์",
-   "price": "~¥800–1,000",
    "note": "เปิด 24 ชม. (บางสาขา) · ยืน/นั่งเสื่อ",
    "near": "Dotonbori",
    "map": "https://www.google.com/maps/search/?api=1&query=Kinryu%20Ramen%20Dotonbori"
@@ -4299,7 +4255,6 @@
    "jp": "しゃぶしゃぶ温野菜 道頓堀店",
    "type": "Shabu-shabu AYCE",
    "menu": "หมู Iberico, ไก่ Sakura-hime, Wagyu — เหมาะกลุ่มที่ทาน/ไม่ทานเนื้อ",
-   "price": "จาก ~¥3,718",
    "note": "ค่ำถึงเช้ามืด · 70 ที่นั่ง · จองออนไลน์",
    "near": "D7 ตัวเลือก shabu",
    "map": "https://www.google.com/maps/search/?api=1&query=Shabu%20Shabu%20On-Yasai%20Dotonbori"
@@ -4310,7 +4265,6 @@
    "jp": "ジョー・テラス・オオサカ",
    "type": "Food complex",
    "menu": "ร้านหลากหลาย: udon, burger, cafe, takoyaki",
-   "price": "¥1,000–2,000",
    "note": "ข้าง JR Osakajo-koen",
    "near": "D3 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=JO-TERRACE%20OSAKA"
@@ -4321,7 +4275,6 @@
    "jp": "ミライザ大阪城",
    "type": "Food & souvenir ในอาคารเก่า",
    "menu": "ร้านอาหาร/คาเฟ่ + ของฝาก ชั้นบนวิวปราสาท",
-   "price": "¥1,000–3,000",
    "note": "ติดหอคอยปราสาท",
    "near": "D3 ตัวเลือก",
    "map": "https://www.google.com/maps/search/?api=1&query=MIRAIZA%20OSAKA-JO"
@@ -4332,7 +4285,6 @@
    "jp": "八重勝",
    "type": "Kushikatsu",
    "menu": "Kushikatsu + Doteyaki (เอ็นวัวตุ๋นมิโซะ)",
-   "price": "¥1,500–2,500",
    "note": "Jan-Jan Yokocho · ปิดพฤหัส(ปกติ) · คิวยาว",
    "near": "D7 เที่ยง (ตัวเลือก)",
    "map": "https://www.google.com/maps/search/?api=1&query=Yaekatsu%20Shinsekai"
@@ -4343,7 +4295,6 @@
    "jp": "串かつだるま 新世界総本店",
    "type": "Kushikatsu",
    "menu": "Set kushikatsu · ห้ามจิ้มซอสซ้ำ",
-   "price": "¥1,500–2,500",
    "note": "สาขาแรก ~1929",
    "near": "D7 เที่ยง (ตัวเลือก)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kushikatsu%20Daruma%20Shinsekai%20Sohonten"
@@ -4354,7 +4305,6 @@
    "jp": "黒門市場",
    "type": "Street food ตลาดสด",
    "menu": "หอยเชลล์ย่างเนย, Uni, Otoro, Wagyu เสียบไม้, หอยนางรม, สตรอว์เบอร์รีไดฟุกุ",
-   "price": "¥500–3,000/ชิ้น",
    "note": "~8:00–18:00 บางร้านปิดอาทิตย์/วันหยุด",
    "near": "D7 เช้า (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kuromon%20Market"
@@ -4365,7 +4315,6 @@
    "jp": "まぐろ屋 黒銀",
    "type": "Tuna bar ใน Kuromon",
    "menu": "Maguro-don / Otoro sashimi",
-   "price": "¥1,500–4,000",
    "note": "ร้านเล็ก",
    "near": "D7",
    "map": "https://www.google.com/maps/search/?api=1&query=Maguroya%20Kurogin%20Kuromon"
@@ -4376,7 +4325,6 @@
    "jp": "キノピオ・カフェ",
    "type": "Theme restaurant",
    "menu": "Mario pizza, Super Mushroom soup, Question-block tiramisu",
-   "price": "¥2,000–3,000",
    "note": "มักต้องใช้บัตรคิว (timed entry) ในแอป USJ",
    "near": "D4 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kinopio%27s%20Cafe%20Universal%20Studios%20Japan"
@@ -4387,7 +4335,6 @@
    "jp": "三本の箒",
    "type": "Theme restaurant",
    "menu": "Great Feast platter, Fish & chips + Butterbeer",
-   "price": "¥2,000–3,000",
    "note": "",
    "near": "D4",
    "map": "https://www.google.com/maps/search/?api=1&query=Three%20Broomsticks%20Universal%20Studios%20Japan"
@@ -4398,7 +4345,6 @@
    "jp": "大阪たこ焼ミュージアム",
    "type": "Takoyaki food court",
    "menu": "Takoyaki 5 ร้านดังในที่เดียว เช่น Aizuya",
-   "price": "¥600–1,000",
    "note": "ใน Universal CityWalk",
    "near": "D4 ขากลับ",
    "map": "https://www.google.com/maps/search/?api=1&query=Osaka%20Takoyaki%20Museum%20Universal%20CityWalk"
@@ -4409,7 +4355,6 @@
    "jp": "ゐざさ 東大寺門前夢風ひろば店",
    "type": "Kakinoha sushi",
    "menu": "Kakinoha sushi set (ซูชิห่อใบพลับ) + somen",
-   "price": "~¥1,500",
    "note": "11:00–17:00 · ปิดวันจันทร์",
    "near": "D2 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Izasa%20Todaiji%20Monzen%20Yumekaze%20Hiroba"
@@ -4420,7 +4365,6 @@
    "jp": "志津香 公園店",
    "type": "Kamameshi",
    "menu": "Nara 7-kinds kamameshi ข้าวหม้อดิน",
-   "price": "¥1,500–2,500",
    "note": "คิวยาว ใช้เวลาหุง ~20 นาที",
    "near": "ใกล้ Nara Park",
    "map": "https://www.google.com/maps/search/?api=1&query=Kamameshi%20Shizuka%20Nara"
@@ -4431,7 +4375,6 @@
    "jp": "平宗 奈良店",
    "type": "Kakinoha sushi (ร้านเก่าแก่)",
    "menu": "Kakinoha sushi ปลาแซลมอน/ซาบะ",
-   "price": "¥1,500–3,000",
    "note": "ใกล้ Naramachi",
    "near": "Nara ตัวเลือก",
    "map": "https://www.google.com/maps/search/?api=1&query=Hiraso%20Nara"
@@ -4442,7 +4385,6 @@
    "jp": "西源院",
    "type": "Shojin/Yudofu",
    "menu": "Yudofu เต้าหู้ต้มร้อน + อาหารเจ",
-   "price": "~¥3,000",
    "note": "ในวัด Ryoan-ji",
    "near": "ถ้าไป Ryoan-ji",
    "map": "https://www.google.com/maps/search/?api=1&query=Seigenin%20Ryoanji"
@@ -4453,7 +4395,6 @@
    "jp": "名代とんかつ かつくら 三条本店",
    "type": "Tonkatsu",
    "menu": "Rosu/Hire katsu set · งาบดเองทำซอส",
-   "price": "¥1,500–2,000",
    "note": "11:00–21:00 · ไม่รับจอง · ห้องกลุ่ม 10–20",
    "near": "D5 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Katsukura%20Sanjo%20Honten"
@@ -4464,7 +4405,6 @@
    "jp": "三木鶏卵",
    "type": "Street food",
    "menu": "Dashimaki tamago ไข่ม้วนน้ำซุป",
-   "price": "~¥300–800",
    "note": "ใน Nishiki Market",
    "near": "D5",
    "map": "https://www.google.com/maps/search/?api=1&query=Miki%20Keiran%20Nishiki"
@@ -4475,7 +4415,6 @@
    "jp": "京都勝牛",
    "type": "Gyukatsu (เนื้อชุบทอด)",
    "menu": "Gyukatsu set ย่างต่อบนหินร้อน",
-   "price": "~¥1,800–3,000",
    "note": "หลายสาขาแถว Kawaramachi",
    "near": "D5 ตัวเลือก (สำหรับคนทานเนื้อ)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kyoto%20Katsugyu%20Pontocho"
@@ -4486,7 +4425,6 @@
    "jp": "がんこ 高瀬川二条苑",
    "type": "Kaiseki ในสวนญี่ปุ่นเก่า",
    "menu": "Kaiseki / Sushi set · วิวสวน",
-   "price": "¥3,000–8,000",
    "note": "เหมาะกลุ่ม จองได้",
    "near": "Kiyamachi-Nijo",
    "map": "https://www.google.com/maps/search/?api=1&query=Ganko%20Takasegawa%20Nijoen"
@@ -4497,7 +4435,6 @@
    "jp": "奥丹 清水",
    "type": "Yudofu (ร้านเก่า ~1635)",
    "menu": "Yudofu course + tofu dengaku",
-   "price": "~¥4,400",
    "note": "",
    "near": "ใกล้ Kiyomizu (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Okutan%20Kiyomizu"
@@ -4508,7 +4445,6 @@
    "jp": "ひさご",
    "type": "Oyakodon / Udon",
    "menu": "Oyakodon ไก่ไข่นุ่มสูตรเก่า",
-   "price": "~¥1,200",
    "note": "ใกล้ Kodai-ji",
    "near": "D5 ตัวเลือก",
    "map": "https://www.google.com/maps/search/?api=1&query=Hisago%20Kyoto%20Higashiyama"
@@ -4519,7 +4455,6 @@
    "jp": "いづ重",
    "type": "Kyoto-style sushi",
    "menu": "Saba-zushi (ซูชิปลาซาบะ), Inari",
-   "price": "¥1,500–3,000",
    "note": "ตรงข้าม Yasaka Shrine",
    "near": "D5",
    "map": "https://www.google.com/maps/search/?api=1&query=Izuju%20Gion"
@@ -4530,7 +4465,6 @@
    "jp": "祢ざめ家",
    "type": "Inari sushi / Unagi",
    "menu": "Inari sushi, ปลาไหลย่าง, Udon",
-   "price": "¥1,000–2,000",
    "note": "10:00–16:30 · เงินสด",
    "near": "D6 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Nezameya%20Fushimi%20Inari"
@@ -4541,7 +4475,6 @@
    "jp": "鳥せい 本店",
    "type": "Izakaya ในโรงบ่มสาเก",
    "menu": "Yakitori + สาเกสด Shinsei",
-   "price": "¥2,000–3,500",
    "note": "เดิน 5 นาทีจาก Chushojima",
    "near": "D6 ตัวเลือก",
    "map": "https://www.google.com/maps/search/?api=1&query=Torisei%20Honten%20Fushimi"
@@ -4552,7 +4485,6 @@
    "jp": "伊藤久右衛門 宇治本店・茶房",
    "type": "Matcha cafe & noodles",
    "menu": "Matcha soba, Itoh Kyuemon parfait, Matcha curry udon",
-   "price": "¥1,000–2,000",
    "note": "10:00–18:00 · 62 ที่นั่ง",
    "near": "D6 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Itoh%20Kyuemon%20Uji%20Honten"
@@ -4563,7 +4495,6 @@
    "jp": "中村藤吉本店",
    "type": "Matcha cafe",
    "menu": "Nama-cha jelly (生茶ゼリイ), Matcha parfait",
-   "price": "¥1,200–2,000",
    "note": "ไม่รับจองที่นั่ง คิวยาว",
    "near": "ใกล้ JR Uji",
    "map": "https://www.google.com/maps/search/?api=1&query=Nakamura%20Tokichi%20Honten"
@@ -4574,7 +4505,6 @@
    "jp": "通圓",
    "type": "ร้านชาเก่าแก่ที่สุด (~1160)",
    "menu": "Matcha + wagashi, ชาเขียวเย็น",
-   "price": "¥600–1,500",
    "note": "หัวสะพาน Uji",
    "near": "D6",
    "map": "https://www.google.com/maps/search/?api=1&query=Tsuen%20Tea%20Uji"
@@ -4585,7 +4515,6 @@
    "jp": "嵯峨とうふ 稲",
    "type": "เต้าหู้ / ยูบะ (ไม่มีเนื้อ)",
    "menu": "Yudofu set · Yuba don",
-   "price": "~¥1,500–3,000 (ℹ️)",
    "note": "11:00–18:00 · ไม่รับจอง ✅",
    "near": "ใกล้ Togetsukyo / ถนนหลัก",
    "map": "https://www.google.com/maps/search/?api=1&query=Saga%20Tofu%20Ine%20Arashiyama"
@@ -4596,7 +4525,6 @@
    "jp": "嵐山よしむら",
    "type": "โซบะ (ไม่มีเนื้อ)",
    "menu": "Soba set วิวแม่น้ำ/สะพาน Togetsukyo",
-   "price": "~¥1,500–2,500",
    "note": "ℹ️ เวลาเปิดตรวจก่อนไป",
    "near": "หัวสะพาน Togetsukyo",
    "map": "https://www.google.com/maps/search/?api=1&query=Arashiyama%20Yoshimura"
@@ -4607,7 +4535,6 @@
    "jp": "嵐山 食べ歩き",
    "type": "ของว่าง",
    "menu": "korokke · dango · มัทฉะซอฟต์ครีม (ซื้อแล้วยืนกินหน้าร้าน)",
-   "price": "~¥300–600",
    "note": "ร้านส่วนใหญ่เปิด ~10:00 (ℹ️)",
    "near": "ทางเดินกลับสถานี",
    "map": "https://www.google.com/maps/search/?api=1&query=Arashiyama%20Main%20Street"
@@ -4617,8 +4544,7 @@
    "name": "Otowa Saryo",
    "jp": "音羽茶寮",
    "type": "ร้านชา/โซบะ วิวเมือง",
-   "menu": "Bantai Soba Set (ตามโพย ¥4,000) · มีเมนู vegetarian/halal",
-   "price": "¥4,000 (ตามโพย)",
+   "menu": "Bantai Soba Set · มีเมนู vegetarian/halal",
    "note": "10:00–17:00 (LO 16:30) · มื้อเที่ยง 11:00–15:30 · เปิดทุกวัน · ไม่รับจอง",
    "near": "D5 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Otowa%20Saryo%20Kiyomizu%20Kyoto"
@@ -4628,8 +4554,7 @@
    "name": "Nikuju Hokusai (Kyoto)",
    "jp": "肉重北斎 京都",
    "type": "ข้าวหน้าเนื้อ (nikuju)",
-   "menu": "Signature Wagyu ¥2,563 · Special Pork Chuck Eye Roll ¥1,463",
-   "price": "¥1,463–2,563",
+   "menu": "",
    "note": "11:30–22:00 ทุกวัน · 28 ที่นั่ง · รับจอง",
    "near": "D5 ค่ำ (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Nikuju%20Hokusai%20Kyoto"
@@ -4640,7 +4565,6 @@
    "jp": "元祖廻る元禄寿司 千日前店",
    "type": "ซูชิสายพาน",
    "menu": "เซ็ตนิกิริทั่วไป · เมนูตามถาด",
-   "price": "¥1,000–2,000 (Tabelog) · โพย ¥5,000",
    "note": "จ.–ศ. 11:00–22:30 · ส.–อา. 10:30–22:45 · ไม่รับจอง",
    "near": "D6 ค่ำ Christmas Eve (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Genroku%20Sushi%20Sennichimae%20Osaka"
@@ -4651,7 +4575,6 @@
    "jp": "ラーメン 田中九商店 平等院店",
    "type": "ราเมน",
    "menu": "ราเมนมาตรฐานของร้าน",
-   "price": "~¥1,000 · โพย ¥2,500",
    "note": "10:30–17:30 · ปิดพุธ · ไม่รับจอง · 9 ที่เคาน์เตอร์ + 5 โต๊ะ",
    "near": "D6 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Ramen%20Tanaka%20Kyu%20Shoten%20Byodoin%20Uji"
@@ -4661,8 +4584,7 @@
    "name": "Yakiniku Rikimaru Shinsaibashi",
    "jp": "焼肉力丸 心斎橋店",
    "type": "ปิ้งย่างบุฟเฟต์ 90 นาที",
-   "menu": "Standard ¥3,718 / Premium ¥4,378 (gnavi)",
-   "price": "¥6,556 (ตามโพย)",
+   "menu": "",
    "note": "16:00–24:00 (LO 23:30) · ไม่มีวันหยุด · 110 ที่นั่ง · จองได้",
    "near": "D7 ค่ำ Christmas (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Yakiniku%20Rikimaru%20Shinsaibashi%20Osaka"
@@ -4672,8 +4594,7 @@
    "name": "Kinno Buta PREMIUM Shinsaibashi",
    "jp": "きんのぶた PREMIUM 心斎橋",
    "type": "ชาบูหมูบุฟเฟต์",
-   "menu": "Wato Mochibuta ¥5,500 · Premium Wagyu ¥8,250 (โพย)",
-   "price": "¥5,500–8,250",
+   "menu": "",
    "note": "จ.–ศ. 11–15 / 17–23 (LO 22:30) · ส.–อา. 11–23",
    "near": "D3 เที่ยง (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kinno%20Buta%20PREMIUM%20Shinsaibashi"
@@ -4684,7 +4605,6 @@
    "jp": "一蘭 道頓堀店 南館",
    "type": "ราเมน (booth ส่วนตัว)",
    "menu": "Tonkotsu ramen ปรับความเข้มได้",
-   "price": "~¥1,000–1,500 · โพย ¥2,000",
    "note": "เปิด 24 ชม. · สาขาใหญ่หลายชั้น · Dotonbori Main ปิดถาวร",
    "near": "D3 ค่ำ (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=ICHIRAN%20Dotonbori%20South%20Building%20Osaka"
@@ -4697,7 +4617,6 @@
    "jp": "北浜レトロ",
    "menu": "Afternoon tea set, Scones",
    "vibe": "อาคารอังกฤษเก่าปี 1912 ริมแม่น้ำ น่ารักมาก",
-   "price": "¥1,500–3,000",
    "note": "คิวช่วงสุดสัปดาห์",
    "near": "Kitahama/Yodoyabashi",
    "map": "https://www.google.com/maps/search/?api=1&query=Kitahama%20Retro"
@@ -4708,7 +4627,6 @@
    "jp": "阪急うめだ本店 B1",
    "menu": "ขนมแบรนด์ดัง ของฝากกล่องสวย",
    "vibe": "Food hall ห้างหรู",
-   "price": "¥500–3,000",
    "note": "10:00–20:00 (ประมาณ)",
    "near": "D2",
    "map": "https://www.google.com/maps/search/?api=1&query=Hankyu%20Umeda%20Main%20Store"
@@ -4719,7 +4637,6 @@
    "jp": "りくろーおじさんの店",
    "menu": "ชีสเค้กอบใหม่",
    "vibe": "",
-   "price": "~¥1,000/ก้อน",
    "note": "มีสาขาใน Umeda",
    "near": "D1–D2",
    "map": "https://www.google.com/maps/search/?api=1&query=Rikuro%20Ojisan%20Umeda"
@@ -4730,7 +4647,6 @@
    "jp": "リロ珈琲喫茶",
    "menu": "Specialty coffee คั่วเอง (เลือกเมล็ด 3 แบบ วิธีชง 5 แบบ)",
    "vibe": "คาเฟ่ย้อนยุคชั้น 2",
-   "price": "¥600–1,200",
    "note": "ศุกร์ 13:00–21:30 · เสาร์-อาทิตย์ 11:00–21:30",
    "near": "D7 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=LiLo%20Coffee%20Kissa"
@@ -4741,7 +4657,6 @@
    "jp": "りくろーおじさんの店 なんば本店",
    "menu": "ชีสเค้กเด้งดึ๋ง (ตีระฆังตอนออกจากเตา), พุดดิ้ง",
    "vibe": "คาเฟ่ชั้น 2 (ถึง 17:30)",
-   "price": "~¥1,000/ก้อน",
    "note": "9:00–20:00",
    "near": "D8 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Rikuro%20Ojisan%20Namba%20Honten"
@@ -4752,7 +4667,6 @@
    "jp": "グラム 心斎橋店",
    "menu": "Premium pancake ฟูสูง (จำกัดรอบ/วัน)",
    "vibe": "น่ารักถ่ายรูปดี",
-   "price": "~¥1,200",
    "note": "ต้องรับบัตรคิวตามรอบ",
    "near": "Shinsaibashi",
    "map": "https://www.google.com/maps/search/?api=1&query=Gram%20Cafe%20Shinsaibashi"
@@ -4763,7 +4677,6 @@
    "jp": "メルコーヒーロースターズ",
    "menu": "Filter coffee, Latte",
    "vibe": "ร้านเล็กมินิมอล",
-   "price": "~¥500–800",
    "note": "",
    "near": "Minami-Horie",
    "map": "https://www.google.com/maps/search/?api=1&query=Mel%20Coffee%20Roasters%20Osaka"
@@ -4774,7 +4687,6 @@
    "jp": "夫婦善哉",
    "menu": "Zenzai ซุปถั่วแดงโมจิ เสิร์ฟ 2 ถ้วย (คู่รัก)",
    "vibe": "ร้านเก่าใน Hozenji Yokocho",
-   "price": "~¥800",
    "note": "",
    "near": "D3/D8",
    "map": "https://www.google.com/maps/search/?api=1&query=Meoto%20Zenzai%20Hozenji"
@@ -4785,7 +4697,6 @@
    "jp": "ジョー・テラス / ミライザ",
    "menu": "กาแฟ/ขนมระหว่างเดินปราสาท",
    "vibe": "วิวสวน/ปราสาท",
-   "price": "¥500–1,200",
    "note": "",
    "near": "D3",
    "map": "https://www.google.com/maps/search/?api=1&query=JO-TERRACE%20OSAKA"
@@ -4796,7 +4707,6 @@
    "jp": "黒門市場 フルーツ",
    "menu": "สตรอว์เบอร์รีญี่ปุ่น, ichigo daifuku, ผลไม้เสียบไม้",
    "vibe": "",
-   "price": "¥500–1,500",
    "note": "",
    "near": "D7",
    "map": "https://www.google.com/maps/search/?api=1&query=Kuromon%20strawberry%20%26%20fruit%20stalls"
@@ -4807,7 +4717,6 @@
    "jp": "ハルカス300 カフェ",
    "menu": "เครื่องดื่มบนชั้น 58 วิวเมือง",
    "vibe": "วิว 360°",
-   "price": "~¥600–1,000 (+ค่าขึ้น)",
    "note": "",
    "near": "Tennoji",
    "map": "https://www.google.com/maps/search/?api=1&query=Abeno%20Harukas%20300"
@@ -4818,7 +4727,6 @@
    "jp": "バタービール",
    "menu": "Butterbeer เย็น/ร้อน + แก้วที่ระลึก",
    "vibe": "Wizarding World",
-   "price": "~¥900–1,800",
    "note": "",
    "near": "D4",
    "map": "https://www.google.com/maps/search/?api=1&query=Wizarding%20World%20of%20Harry%20Potter%20USJ"
@@ -4829,7 +4737,6 @@
    "jp": "ポップコーン",
    "menu": "Popcorn รสต่างๆ + ถังสะสม (Minion, Mario)",
    "vibe": "",
-   "price": "¥600–3,500",
    "note": "",
    "near": "D4",
    "map": "https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Japan"
@@ -4840,7 +4747,6 @@
    "jp": "中谷堂",
    "menu": "Yomogi mochi ร้อนๆ (ดูการตำโมจิความเร็วสูง)",
    "vibe": "โชว์หน้าร้าน",
-   "price": "~¥200/ลูก",
    "note": "",
    "near": "D2 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Nakatanidou%20Nara"
@@ -4851,7 +4757,6 @@
    "jp": "ならまちカフェ",
    "menu": "คาเฟ่ในบ้านไม้เก่า",
    "vibe": "บรรยากาศ machiya",
-   "price": "¥500–1,500",
    "note": "",
    "near": "Naramachi",
    "map": "https://www.google.com/maps/search/?api=1&query=Naramachi%20Nara"
@@ -4862,7 +4767,6 @@
    "jp": "金閣寺 茶所",
    "menu": "Matcha + wagashi ทองคำเปลว (ในวัด)",
    "vibe": "นั่งในสวนวัด",
-   "price": "~¥500–700",
    "note": "",
    "near": "D5",
    "map": "https://www.google.com/maps/search/?api=1&query=Kinkakuji"
@@ -4873,7 +4777,6 @@
    "jp": "イノダコーヒ本店",
    "menu": "กาแฟ Arabia's Pearl (ใส่นม-น้ำตาลให้), Kyoto breakfast",
    "vibe": "ร้านกาแฟตำนาน Kyoto ตั้งแต่ปี 1940",
-   "price": "¥700–1,800",
    "note": "",
    "near": "ใกล้ Nishiki (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Inoda%20Coffee%20Honten%20Kyoto"
@@ -4884,7 +4787,6 @@
    "jp": "こんなもんじゃ",
    "menu": "Soy milk donuts, Soy milk soft cream",
    "vibe": "",
-   "price": "~¥300–500",
    "note": "",
    "near": "D5 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Konna%20Monja%20Nishiki"
@@ -4895,7 +4797,6 @@
    "jp": "アラビカ 京都 東山",
    "menu": "Kyoto Latte / Café latte",
    "vibe": "วิวเจดีย์ Yasaka ถ่ายรูปดัง",
-   "price": "~¥500–800",
    "note": "9:00–18:00",
    "near": "D5 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Arabica%20Kyoto%20Higashiyama"
@@ -4906,7 +4807,6 @@
    "jp": "スターバックス 京都二寧坂ヤサカ茶屋店",
    "menu": "เมนู Starbucks ปกติ แต่นั่งห้องเสื่อทาทามิ",
    "vibe": "บ้าน machiya อายุ 100 ปี",
-   "price": "¥500–800",
    "note": "คิวยาว",
    "near": "D5",
    "map": "https://www.google.com/maps/search/?api=1&query=Starbucks%20Kyoto%20Ninenzaka%20Yasaka%20Chaya"
@@ -4917,7 +4817,6 @@
    "jp": "鍵善良房 四条本店",
    "menu": "Kuzukiri (วุ้นเส้นกับน้ำเชื่อมน้ำตาลดำ)",
    "vibe": "ร้านขนมเก่าแก่",
-   "price": "~¥1,200",
    "note": "",
    "near": "Gion (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kagizen%20Yoshifusa%20Shijo%20Honten"
@@ -4928,7 +4827,6 @@
    "jp": "祇園辻利 本店 / 茶寮都路里",
    "menu": "Matcha parfait, Matcha soft cream",
    "vibe": "",
-   "price": "¥600–1,800",
    "note": "Saryo คิวยาว",
    "near": "Gion Shijo (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Saryo%20Tsujiri%20Gion"
@@ -4939,7 +4837,6 @@
    "jp": "Vermillion",
    "menu": "Latte, Lemon drizzle cake",
    "vibe": "คาเฟ่เล็กใกล้ศาลเจ้า",
-   "price": "~¥500–900",
    "note": "",
    "near": "D6",
    "map": "https://www.google.com/maps/search/?api=1&query=Vermillion%20espresso%20bar%20Fushimi%20Inari"
@@ -4950,7 +4847,6 @@
    "jp": "総本家宝玉堂 いなり煎餅",
    "menu": "ข้าวเกรียบหน้าจิ้งจอก ของฝาก",
    "vibe": "",
-   "price": "~¥500+",
    "note": "",
    "near": "ถนนหน้าศาลเจ้า (D6)",
    "map": "https://www.google.com/maps/search/?api=1&query=Hogyokudo%20Fushimi%20Inari"
@@ -4961,7 +4857,6 @@
    "jp": "伊藤久右衛門 茶房",
    "menu": "Itoh Kyuemon Parfait",
    "vibe": "",
-   "price": "~¥1,300",
    "note": "10:00–18:00",
    "near": "D6 (ในโปรแกรม)",
    "map": "https://www.google.com/maps/search/?api=1&query=Itoh%20Kyuemon%20Uji%20Honten"
@@ -4972,7 +4867,6 @@
    "jp": "中村藤吉 平等院店",
    "menu": "Matcha soft cream, Matcha jelly",
    "vibe": "ริมแม่น้ำ",
-   "price": "¥500–1,500",
    "note": "",
    "near": "D6",
    "map": "https://www.google.com/maps/search/?api=1&query=Nakamura%20Tokichi%20Byodoin"
@@ -4983,7 +4877,6 @@
    "jp": "辻利兵衛本店",
    "menu": "Matcha parfait, Matcha latte",
    "vibe": "บ้านเก่าโรงชา สวยมาก",
-   "price": "¥1,000–2,000",
    "note": "",
    "near": "ใกล้ JR Uji",
    "map": "https://www.google.com/maps/search/?api=1&query=Tsujiri%20Rihei%20Honten%20Uji"
@@ -4994,7 +4887,6 @@
    "jp": "アラビカ 京都 嵐山",
    "menu": "Kyoto Latte",
    "vibe": "ริมแม่น้ำ Katsura วิว Togetsukyo · คิวยาวช่วงสาย",
-   "price": "~¥500–800",
    "note": "ℹ️ เปิดเช้า ~9:00 ตรวจก่อนไป",
    "near": "Arashiyama (ทางเลือกสำรอง)",
    "map": "https://www.google.com/maps/search/?api=1&query=%25Arabica%20Kyoto%20Arashiyama"
@@ -5005,7 +4897,6 @@
    "jp": "キモノフォレスト",
    "menu": "— (จุดถ่ายรูป ฟรี)",
    "vibe": "เสาผ้ากิโมโนเรืองแสง ทางเดินสั้น",
-   "price": "ฟรี",
    "note": "สถานี Randen Arashiyama",
    "near": "ถนนหลัก (ถ้ามีเวลา)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kimono%20Forest%20Arashiyama"
@@ -5016,7 +4907,6 @@
    "jp": "抹茶館 京都産寧坂店",
    "menu": "ขนม/เครื่องดื่มมัทฉะ (soft serve · parfait · ชา)",
    "vibe": "ร้านมัทฉะบนทางลง Sannenzaka · Tabelog 3.43 (193 รีวิว) สูงสุดในกลุ่มที่เทียบ",
-   "price": "¥1,000–1,999 (Tabelog)",
    "note": "10:00–18:00 · ไม่รับจอง · Kiyomizu 3-337",
    "near": "D5 บ่าย ช่วง Sannenzaka (ในโปรแกรม)"
   },
@@ -5024,9 +4914,8 @@
    "area": "A13 · Kyoto — Higashiyama / Gion",
    "name": "Itoh Kyuemon Sannenzaka",
    "jp": "伊藤久右衛門 清水産寧坂店",
-   "menu": "Shimizu Tokusen Yokubari Parfait ¥1,890 · มัทฉะลาเต้",
+   "menu": "มัทฉะลาเต้",
    "vibe": "คาเฟ่ติดสวน Seiryu-en",
-   "price": "¥700–1,890",
    "note": "10:00–18:00 (LO 17:30)",
    "near": "D5 พักช่วง Sannenzaka (ตัวเลือก)"
   },
@@ -5034,9 +4923,8 @@
    "area": "A13 · Kyoto — Higashiyama / Gion",
    "name": "GOKAGO",
    "jp": "GOKAGO",
-   "menu": "Tokunou Matcha Affogato ¥600 (ชงสดทีละแก้ว)",
+   "menu": "",
    "vibe": "ใกล้ Kiyomizu-dera 1–2 นาที มีม้านั่งหลังร้าน",
-   "price": "¥600–750",
    "note": "10:30–18:00 · ไม่แน่นอน",
    "near": "ทางขึ้น Kiyomizu (ตัวเลือก)"
   },
@@ -5046,7 +4934,6 @@
    "jp": "祇園辻利 祇園本店 / 茶寮都路里",
    "menu": "Matcha parfait / soft serve",
    "vibe": "ตั้งอยู่ถนน Shijo ในย่าน Gion",
-   "price": "¥1,000–2,000",
    "note": "ร้านขาย 10:30–21:00 · Saryo 10:30–20:30 (LO 19:30)",
    "near": "D5 ตัวเลือกฝั่ง Gion (เปิดดึก · Saryo อาจมีคิว)"
   }
@@ -5357,7 +5244,6 @@
    "jp": "HEP FIVE 観覧車",
    "why": "ชิงช้าสวรรค์สีแดงบนห้าง วิวเมืองกลางคืน วัยรุ่นชอบ",
    "time": "~30 นาที",
-   "fee": "~¥600",
    "near": "เดิน 5 นาทีจาก RESPIRE (D1–D2)",
    "map": "https://www.google.com/maps/search/?api=1&query=HEP%20FIVE%20Ferris%20Wheel"
   },
@@ -5367,7 +5253,6 @@
    "jp": "天神橋筋商店街",
    "why": "ถนนช้อปปิ้งหลังคายาวที่สุดในญี่ปุ่น (~2.6 กม.) ร้านกินราคาถูก บรรยากาศท้องถิ่น",
    "time": "1–2 ชม.",
-   "fee": "ฟรี",
    "near": "Metro Tenjinbashisuji 6-chome / Ogimachi",
    "map": "https://www.google.com/maps/search/?api=1&query=Tenjinbashisuji%20Shopping%20Street"
   },
@@ -5377,7 +5262,6 @@
    "jp": "大阪天満宮",
    "why": "ศาลเจ้าเทพแห่งการศึกษา อยู่กลางถนน Tenjinbashisuji",
    "time": "30 นาที",
-   "fee": "ฟรี",
    "near": "ต่อจาก Tenjinbashisuji",
    "map": "https://www.google.com/maps/search/?api=1&query=Osaka%20Tenmangu"
   },
@@ -5387,7 +5271,6 @@
    "jp": "中之島・大阪市中央公会堂",
    "why": "อาคารอิฐแดงสไตล์ยุคไทโช ริมแม่น้ำ ถ่ายรูปสวย · ธ.ค. มักมีงานไฟ 'Osaka Hikari-Renaissance' (大阪・光の饗宴) — ตรวจวันที่",
    "time": "1 ชม.",
-   "fee": "ฟรี",
    "near": "Yodoyabashi / Kitahama (D5, D6 ผ่าน)",
    "map": "https://www.google.com/maps/search/?api=1&query=Osaka%20City%20Central%20Public%20Hall"
   },
@@ -5397,7 +5280,6 @@
    "jp": "グラングリーン大阪・うめきた公園",
    "why": "สวนสาธารณะใหม่หน้าสถานี Osaka ข้าง Umekita ช่วงคริสต์มาสมักประดับไฟ",
    "time": "30 นาที",
-   "fee": "ฟรี",
    "near": "ติด JR Osaka Umekita (D1–D2)",
    "map": "https://www.google.com/maps/search/?api=1&query=Umekita%20Park%20Osaka"
   },
@@ -5407,7 +5289,6 @@
    "jp": "難波八阪神社",
    "why": "ศาลเจ้าหัวสิงโตยักษ์ (Lion head stage) ถ่ายรูปแปลกตา",
    "time": "20 นาที",
-   "fee": "ฟรี",
    "near": "เดิน ~8 นาทีจากโรงแรม Monterey",
    "map": "https://www.google.com/maps/search/?api=1&query=Namba%20Yasaka%20Shrine"
   },
@@ -5417,7 +5298,6 @@
    "jp": "法善寺",
    "why": "พระ Mizukake Fudo ปกคลุมด้วยตะไคร่ ราดน้ำขอพร ในซอยหินเก่า",
    "time": "15 นาที",
-   "fee": "ฟรี",
    "near": "ข้าง Dotonbori (D3)",
    "map": "https://www.google.com/maps/search/?api=1&query=Hozenji%20Temple"
   },
@@ -5427,7 +5307,6 @@
    "jp": "とんぼりリバークルーズ",
    "why": "ล่องเรือแม่น้ำ Dotonbori ~20 นาที ผ่านป้าย Glico",
    "time": "20 นาที",
-   "fee": "~¥1,500",
    "near": "ท่าเรือใต้ Don Quijote Dotonbori",
    "map": "https://www.google.com/maps/search/?api=1&query=Tombori%20River%20Cruise"
   },
@@ -5437,7 +5316,6 @@
    "jp": "アメリカ村",
    "why": "ย่านวัยรุ่น เสื้อผ้ามือสอง สตรีท ของแนวๆ",
    "time": "1 ชม.",
-   "fee": "ฟรี",
    "near": "ฝั่งตะวันตกของ Shinsaibashi (D7)",
    "map": "https://www.google.com/maps/search/?api=1&query=Amerikamura"
   },
@@ -5447,7 +5325,6 @@
    "jp": "オレンジストリート（堀江）",
    "why": "ถนนร้านแฟชั่น/เฟอร์นิเจอร์/คาเฟ่ ชิลๆ",
    "time": "1 ชม.",
-   "fee": "ฟรี",
    "near": "เดิน 10 นาทีจาก Monterey",
    "map": "https://www.google.com/maps/search/?api=1&query=Orange%20Street%20Horie%20Osaka"
   },
@@ -5457,7 +5334,6 @@
    "jp": "大阪歴史博物館",
    "why": "พิพิธภัณฑ์ประวัติศาสตร์ Osaka + วิวปราสาทจากชั้นบน",
    "time": "1 ชม.",
-   "fee": "~¥600",
    "near": "ข้าง Tanimachi 4-chome (D3)",
    "map": "https://www.google.com/maps/search/?api=1&query=Osaka%20Museum%20of%20History"
   },
@@ -5467,7 +5343,6 @@
    "jp": "豊國神社",
    "why": "ศาลเจ้า Toyotomi Hideyoshi ผู้สร้างปราสาท ในเขตปราสาท",
    "time": "15 นาที",
-   "fee": "ฟรี",
    "near": "ระหว่างทางไป Honmaru (D3)",
    "map": "https://www.google.com/maps/search/?api=1&query=Hokoku%20Shrine"
   },
@@ -5477,7 +5352,6 @@
    "jp": "大阪城公園・石垣",
    "why": "กำแพงหินยักษ์ Tako-ishi + ค่ายคูเมือง เดินชมฟรี",
    "time": "30 นาที",
-   "fee": "ฟรี",
    "near": "D3",
    "map": "https://www.google.com/maps/search/?api=1&query=Osaka%20Castle%20Park"
   },
@@ -5487,7 +5361,6 @@
    "jp": "通天閣",
    "why": "หอคอยสัญลักษณ์ Shinsekai + เทพ Billiken (ลูบเท้าขอพร) · มี Tower Slider",
    "time": "45 นาที",
-   "fee": "~¥1,000",
    "near": "D7",
    "map": "https://www.google.com/maps/search/?api=1&query=Tsutenkaku%20Tower"
   },
@@ -5497,7 +5370,6 @@
    "jp": "あべのハルカス展望台",
    "why": "ตึกสูงชั้น 60 วิว 360° ของ Osaka",
    "time": "1 ชม.",
-   "fee": "~¥2,000",
    "near": "Tennoji (เดิน 15 นาทีจาก Shinsekai)",
    "map": "https://www.google.com/maps/search/?api=1&query=Abeno%20Harukas%20300"
   },
@@ -5507,7 +5379,6 @@
    "jp": "四天王寺",
    "why": "วัดพุทธเก่าแก่ที่สุดแห่งหนึ่งของญี่ปุ่น (ค.ศ. 593)",
    "time": "45 นาที",
-   "fee": "~¥300 (บางส่วน)",
    "near": "Tennoji",
    "map": "https://www.google.com/maps/search/?api=1&query=Shitennoji%20Temple"
   },
@@ -5517,7 +5388,6 @@
    "jp": "でんでんタウン（日本橋）",
    "why": "ย่านอนิเมะ เกม ฟิกเกอร์ ของสะสม (Akihabara ของ Osaka)",
    "time": "1–2 ชม.",
-   "fee": "ฟรี",
    "near": "เดิน 5 นาทีจาก Kuromon (D7)",
    "map": "https://www.google.com/maps/search/?api=1&query=Den%20Den%20Town"
   },
@@ -5527,7 +5397,6 @@
    "jp": "海遊館",
    "why": "พิพิธภัณฑ์สัตว์น้ำใหญ่ มีฉลามวาฬ",
    "time": "2 ชม.",
-   "fee": "~¥2,700",
    "near": "Osaka Metro Osakako (大阪港)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kaiyukan%20Aquarium"
   },
@@ -5537,7 +5406,6 @@
    "jp": "天保山大観覧車",
    "why": "ชิงช้าสวรรค์ยักษ์ข้าง Kaiyukan มองเห็น USJ",
    "time": "20 นาที",
-   "fee": "~¥900",
    "near": "ข้าง Kaiyukan",
    "map": "https://www.google.com/maps/search/?api=1&query=Tempozan%20Giant%20Ferris%20Wheel"
   },
@@ -5547,7 +5415,6 @@
    "jp": "ユニバーサル・シティウォーク大阪",
    "why": "ถนนร้านค้า/ร้านอาหารหน้า USJ + Osaka Takoyaki Museum",
    "time": "30–60 นาที",
-   "fee": "ฟรี",
    "near": "D4",
    "map": "https://www.google.com/maps/search/?api=1&query=Universal%20CityWalk%20Osaka"
   },
@@ -5557,7 +5424,6 @@
    "jp": "春日大社",
    "why": "ศาลเจ้าโคมไฟหินและโคมทองแดงนับพัน ในป่า",
    "time": "1 ชม.",
-   "fee": "ลานนอกฟรี / ด้านใน ~¥700",
    "near": "เดิน 20 นาทีจาก Todai-ji (D2)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kasuga%20Taisha"
   },
@@ -5567,7 +5433,6 @@
    "jp": "東大寺 二月堂",
    "why": "ศาลาบนเนินใน Todai-ji วิวเมือง Nara ฟรี คนน้อย",
    "time": "30 นาที",
-   "fee": "ฟรี",
    "near": "เดิน 10 นาทีจาก Daibutsuden (D2)",
    "map": "https://www.google.com/maps/search/?api=1&query=Nigatsudo%20Todaiji"
   },
@@ -5577,7 +5442,6 @@
    "jp": "依水園",
    "why": "สวนญี่ปุ่นยืมวิว (shakkei) ประตู Todai-ji เป็นฉาก",
    "time": "45 นาที",
-   "fee": "~¥1,200",
    "near": "ใกล้ Todai-ji (D2)",
    "map": "https://www.google.com/maps/search/?api=1&query=Isuien%20Garden"
   },
@@ -5587,7 +5451,6 @@
    "jp": "ならまち",
    "why": "ย่านบ้านเก่าไม้ ร้านงานฝีมือ คาเฟ่",
    "time": "1 ชม.",
-   "fee": "ฟรี",
    "near": "ใต้ Kofuku-ji เดิน 10 นาที",
    "map": "https://www.google.com/maps/search/?api=1&query=Naramachi"
   },
@@ -5597,7 +5460,6 @@
    "jp": "龍安寺",
    "why": "สวนหินเซน 15 ก้อนที่มีชื่อที่สุด",
    "time": "45 นาที",
-   "fee": "~¥600",
    "near": "เดิน 20 นาที / bus 59 จาก Kinkakuji (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Ryoan-ji%20%28Rock%20Garden%29"
   },
@@ -5607,7 +5469,6 @@
    "jp": "仁和寺",
    "why": "วัดใหญ่ มรดกโลก เจดีย์ 5 ชั้น",
    "time": "45 นาที",
-   "fee": "~¥800",
    "near": "ต่อจาก Ryoan-ji",
    "map": "https://www.google.com/maps/search/?api=1&query=Ninna-ji"
   },
@@ -5617,7 +5478,6 @@
    "jp": "北野天満宮",
    "why": "ศาลเจ้าเทพการศึกษา รูปปั้นวัว · 25 ธ.ค. มีตลาดนัดประจำเดือน 'Shimai-Tenjin' (終い天神) ครั้งสุดท้ายของปี",
    "time": "45 นาที",
-   "fee": "ฟรี",
    "near": "Bus จาก Kinkakuji ~10 นาที",
    "map": "https://www.google.com/maps/search/?api=1&query=Kitano%20Tenmangu"
   },
@@ -5627,7 +5487,6 @@
    "jp": "大徳寺",
    "why": "กลุ่มวัดเซนย่อยหลายวัด สวนหินสวย เงียบ",
    "time": "1 ชม.",
-   "fee": "~¥400–600/วัดย่อย",
    "near": "ใกล้ Kitaoji (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Daitoku-ji"
   },
@@ -5637,7 +5496,6 @@
    "jp": "先斗町",
    "why": "ซอยแคบริมแม่น้ำ Kamo ร้านอาหารโคมไฟ บรรยากาศกลางคืน",
    "time": "30 นาที",
-   "fee": "ฟรี",
    "near": "ข้าง Kawaramachi (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Pontocho%20Alley"
   },
@@ -5647,7 +5505,6 @@
    "jp": "寺町京極・新京極",
    "why": "ถนนช้อปปิ้งหลังคา เชื่อมกับ Nishiki",
    "time": "1 ชม.",
-   "fee": "ฟรี",
    "near": "D5",
    "map": "https://www.google.com/maps/search/?api=1&query=Teramachi%20%26%20Shinkyogoku%20Arcades"
   },
@@ -5657,7 +5514,6 @@
    "jp": "鴨川",
    "why": "เดินริมแม่น้ำ นั่งพักชมวิว",
    "time": "20 นาที",
-   "fee": "ฟรี",
    "near": "ระหว่าง Kawaramachi–Gion (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kamogawa%20River%20Shijo"
   },
@@ -5667,7 +5523,6 @@
    "jp": "二条城",
    "why": "ปราสาทโชกุน พื้นไม้ร้องเป็นเสียงนก (Nightingale floor)",
    "time": "1.5 ชม.",
-   "fee": "~¥1,300",
    "near": "Tozai Line Nijojo-mae",
    "map": "https://www.google.com/maps/search/?api=1&query=Nijo%20Castle"
   },
@@ -5677,7 +5532,6 @@
    "jp": "高台寺",
    "why": "วัดสวนเซน ป่าไผ่เล็ก",
    "time": "45 นาที",
-   "fee": "~¥600",
    "near": "ข้าง Nene-no-michi (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kodai-ji"
   },
@@ -5687,7 +5541,6 @@
    "jp": "安井金比羅宮",
    "why": "ศาลเจ้าตัดเยื่อใยเรื่องไม่ดี ลอดหินกระดาษ",
    "time": "20 นาที",
-   "fee": "ฟรี",
    "near": "ใกล้ Gion (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Yasui%20Konpiragu"
   },
@@ -5697,7 +5550,6 @@
    "jp": "建仁寺",
    "why": "วัดเซนเก่าแก่ที่สุดใน Kyoto ภาพมังกรคู่บนเพดาน",
    "time": "45 นาที",
-   "fee": "~¥800",
    "near": "ปลายถนน Hanamikoji (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Kennin-ji"
   },
@@ -5707,7 +5559,6 @@
    "jp": "知恩院",
    "why": "ประตู Sanmon ไม้ใหญ่ที่สุดในญี่ปุ่น",
    "time": "30 นาที",
-   "fee": "ลานฟรี",
    "near": "ติด Maruyama Park (D5)",
    "map": "https://www.google.com/maps/search/?api=1&query=Chion-in"
   },
@@ -5717,7 +5568,6 @@
    "jp": "銀閣寺・哲学の道",
    "why": "วัดเงิน + ทางเดินริมคลอง (เหมาะวันอื่นถ้ามีเวลา)",
    "time": "2 ชม.",
-   "fee": "~¥500",
    "near": "Bus 203 จาก Gion ~15 นาที (ทริปนี้ไม่ใช้ Taxi)",
    "map": "https://www.google.com/maps/search/?api=1&query=Ginkakuji"
   },
@@ -5727,7 +5577,6 @@
    "jp": "東福寺",
    "why": "วัดสะพานไม้ Tsutenkyo วิวใบไม้แดง (ธ.ค. ใบร่วงแล้ว) สวนเซนหมากรุก",
    "time": "1 ชม.",
-   "fee": "~¥600",
    "near": "Keihan Tofukuji 1 สถานีจาก Fushimi-Inari (D6)",
    "map": "https://www.google.com/maps/search/?api=1&query=Tofuku-ji"
   },
@@ -5737,7 +5586,6 @@
    "jp": "月桂冠大倉記念館",
    "why": "พิพิธภัณฑ์สาเก ชิมสาเก ย่านโรงบ่ม Fushimi เก่า",
    "time": "45 นาที",
-   "fee": "~¥600",
    "near": "เดิน 5 นาทีจาก Chushojima (จุดต่อรถ D6)",
    "map": "https://www.google.com/maps/search/?api=1&query=Gekkeikan%20Okura%20Sake%20Museum"
   },
@@ -5747,7 +5595,6 @@
    "jp": "伏見の酒蔵",
    "why": "ถนนโรงบ่มสาเกอิฐดำ คลองเก่า ถ่ายรูปสวย",
    "time": "45 นาที",
-   "fee": "ฟรี",
    "near": "Chushojima (D6)",
    "map": "https://www.google.com/maps/search/?api=1&query=Fushimi%20Sake%20District"
   },
@@ -5757,7 +5604,6 @@
    "jp": "宇治上神社",
    "why": "ศาลเจ้าเก่าที่สุดในญี่ปุ่น (มรดกโลก)",
    "time": "30 นาที",
-   "fee": "ฟรี",
    "near": "ข้ามแม่น้ำจาก Byodo-in เดิน 10 นาที (D6)",
    "map": "https://www.google.com/maps/search/?api=1&query=Ujigami%20Shrine"
   },
@@ -5767,7 +5613,6 @@
    "jp": "宇治市源氏物語ミュージアム",
    "why": "พิพิธภัณฑ์นิยาย Genji ฉาก Uji",
    "time": "1 ชม.",
-   "fee": "~¥600",
    "near": "ใกล้ Ujigami (D6)",
    "map": "https://www.google.com/maps/search/?api=1&query=The%20Tale%20of%20Genji%20Museum"
   },
@@ -5777,7 +5622,6 @@
    "jp": "対鳳庵",
    "why": "ร้านชาเทศบาล ลองพิธีชงชาแบบง่าย",
    "time": "30 นาที",
-   "fee": "~¥1,000",
    "near": "ริมแม่น้ำใกล้ Byodo-in (D6)",
    "map": "https://www.google.com/maps/search/?api=1&query=Taiho-an%20Tea%20House"
   },
@@ -5787,7 +5631,6 @@
    "jp": "宇治川・橘島",
    "why": "เดินริมแม่น้ำ วิวภูเขา ถ่ายรูปกับรูปปั้น Murasaki Shikibu",
    "time": "30 นาที",
-   "fee": "ฟรี",
    "near": "D6",
    "map": "https://www.google.com/maps/search/?api=1&query=Tachibanajima%20Uji"
   },
@@ -5797,7 +5640,6 @@
    "jp": "天龍寺",
    "why": "สวนมรดกโลก Sogenchi วิวภูเขา Arashiyama · ประตูเหนือออกป่าไผ่",
    "time": "1 ชม.",
-   "fee": "สวน ¥500 · 8:30–17:00",
    "near": "ทางเลือกสำรอง",
    "map": "https://www.google.com/maps/search/?api=1&query=Tenryuji%20Temple"
   },
@@ -5807,7 +5649,6 @@
    "jp": "竹林の小径",
    "why": "ทางเดินป่าไผ่ ถ่ายรูปเช้าตรู่คนน้อย",
    "time": "30 นาที",
-   "fee": "ฟรี · เปิดตลอด",
    "near": "ทางเลือกสำรอง",
    "map": "https://www.google.com/maps/search/?api=1&query=Arashiyama%20Bamboo%20Grove"
   },
@@ -5817,7 +5658,6 @@
    "jp": "渡月橋",
    "why": "สะพานสัญลักษณ์ Arashiyama ริมแม่น้ำ Katsura",
    "time": "15–20 นาที",
-   "fee": "ฟรี",
    "near": "ทางเลือกสำรอง",
    "map": "https://www.google.com/maps/search/?api=1&query=Togetsukyo%20Bridge"
   },
@@ -5827,7 +5667,6 @@
    "jp": "野宮神社",
    "why": "ศาลเจ้าเล็กกลางป่าไผ่ ประตู torii ไม้ดำ",
    "time": "10 นาที",
-   "fee": "ฟรี",
    "near": "ป่าไผ่ (ทางผ่าน)",
    "map": "https://www.google.com/maps/search/?api=1&query=Nonomiya%20Shrine"
   },
@@ -5837,7 +5676,6 @@
    "jp": "大河内山荘",
    "why": "บ้าน+สวนดาราเก่า ปลายป่าไผ่ วิว Kyoto · มีชาเขียวรวมในค่าเข้า",
    "time": "45 นาที",
-   "fee": "~¥1,000 (ℹ️)",
    "near": "ปลายป่าไผ่ (ถ้ามีเวลา)",
    "map": "https://www.google.com/maps/search/?api=1&query=Okochi%20Sanso"
   },
@@ -5847,12 +5685,148 @@
    "jp": "嵐山モンキーパーク",
    "why": "ลิงป่า + วิวเมือง แต่ต้องเดินขึ้นเขา ~20 นาที — ไม่แนะนำวันนี้ (เวลาจำกัด/เหนื่อย)",
    "time": "1–1.5 ชม.",
-   "fee": "~¥800 (ℹ️)",
    "near": "ฝั่งใต้ Togetsukyo",
    "map": "https://www.google.com/maps/search/?api=1&query=Arashiyama%20Monkey%20Park%20Iwatayama"
   }
  ],
- "dataFrom": "Excel v7 · 2 ธ.ค. 2026",
  "generated": "2026-12-08",
- "tagline": "19–26 ธ.ค. 2026 · 8 วัน 7 คืน"
+ "tagline": "19–26 ธ.ค. 2026 · 8 วัน 7 คืน",
+ "tipCards": [
+  {
+   "icon": "card",
+   "title": "ICOCA ใบเดียวจบ",
+   "text": "แตะขึ้นรถไฟ รถใต้ดิน รถเมล์ และจ่ายร้านสะดวกซื้อได้ในใบเดียว แตะเข้าและแตะออกทุกครั้ง เติมเงินด้วยเงินสดที่ตู้ในสถานี"
+  },
+  {
+   "icon": "cash",
+   "title": "พกเงินสดติดตัว",
+   "text": "ร้านเก่า แผงในตลาด และศาลเจ้าหลายแห่งรับแต่เงินสด ของที่ซื้อแบบ Tax-free ให้เก็บไว้ในกระเป๋าที่หยิบโชว์ได้ อย่าแกะก่อนถึงสนามบิน เพราะต้องให้ศุลกากรตรวจก่อนรับภาษีคืน"
+  },
+  {
+   "icon": "train",
+   "title": "มารยาทบนรถไฟ",
+   "text": "คุยเบาๆ งดคุยโทรศัพท์ และไม่กินขณะเดินในตลาด Nishiki หรือ Kuromon ยืนกินหน้าร้านได้"
+  },
+  {
+   "icon": "pin",
+   "title": "นัดจุดรวมก่อนแยก",
+   "text": "ทุกครั้งที่แยกกันช้อป ตกลงจุดนัดและเวลาให้ชัด ถ้าขึ้นรถไม่ทัน คนบนรถลงสถานีถัดไปแล้วรอที่ชานชาลา"
+  },
+  {
+   "icon": "stairs",
+   "title": "บันไดเลื่อนสองเมือง",
+   "text": "ที่ Kyoto ยืนชิดซ้าย ที่ Osaka ยืนชิดขวา ปล่อยอีกฝั่งไว้ให้คนรีบเดิน"
+  },
+  {
+   "icon": "coat",
+   "title": "อากาศปลายธันวา",
+   "text": "กลางวันราว 8–11°C กลางคืนเกือบศูนย์องศา ใส่หลายชั้นเพราะในรถไฟและห้างอุ่น ข้างนอกลมเย็น พระอาทิตย์ตกราว 16:50"
+  }
+ ],
+ "shopAreas": [
+  {
+   "name": "Umeda",
+   "jp": "梅田",
+   "when": "D1 ค่ำ · D2 บ่ายถึงค่ำ",
+   "intro": "ย่านห้างใหญ่ทางเหนือของโอซาก้า เชื่อมกันด้วยทางเดินใต้ดินและสะพานลอย เดินจากโรงแรมคืนแรกได้ทุกห้าง",
+   "spots": [
+    {
+     "name": "LINKS UMEDA",
+     "what": "UNIQLO สาขาใหญ่ และร้านอุปกรณ์เดินป่า Ishii Sports อยู่ในตึกเดียวกับโรงแรม"
+    },
+    {
+     "name": "Yodobashi Umeda",
+     "what": "กล้อง ไอที ของเล่น และโมเดล ครบที่สุดในย่าน"
+    },
+    {
+     "name": "Daimaru Umeda",
+     "what": "Nintendo OSAKA กับ Pokémon Center อยู่ชั้นเดียวกัน"
+    },
+    {
+     "name": "Grand Front Osaka",
+     "what": "ร้านไลฟ์สไตล์และ Kojitsusanso ที่มีรองเท้า On"
+    },
+    {
+     "name": "Hankyu Umeda",
+     "what": "ชั้นใต้ดินขนมและของฝากที่ห่อสวยที่สุดในโอซาก้า"
+    }
+   ]
+  },
+  {
+   "name": "Shinsaibashi · Namba",
+   "jp": "心斎橋・難波",
+   "when": "D3 บ่าย · D7 บ่าย",
+   "intro": "ถนนช้อปปิ้งมีหลังคายาวเกือบหกร้อยเมตร ต่อเนื่องไปถึงแสงไฟริมคลอง Dotonbori ใกล้โรงแรมช่วงหลังของทริป",
+   "spots": [
+    {
+     "name": "Shinsaibashi-suji",
+     "what": "drugstore เครื่องสำอาง UNIQLO GU และร้านรองเท้าเรียงกันตลอดสาย"
+    },
+    {
+     "name": "Shinsaibashi PARCO",
+     "what": "Hands ของใช้ญี่ปุ่นช่างคิด และร้านแฟชั่นวัยรุ่น"
+    },
+    {
+     "name": "Daimaru Shinsaibashi",
+     "what": "Pokémon Center Osaka DX และแบรนด์หรู"
+    },
+    {
+     "name": "Namba Parks",
+     "what": "ร้านเอาต์ดอร์ แฟชั่น และสวนลอยฟ้าบนดาดฟ้า"
+    },
+    {
+     "name": "Den Den Town",
+     "what": "ฟิกเกอร์ การ์ด เกม และตู้กาชาปองนับร้อย"
+    }
+   ]
+  },
+  {
+   "name": "Kyoto",
+   "jp": "京都",
+   "when": "D5 ทั้งวัน",
+   "intro": "ของฝากเกียวโตส่วนใหญ่เป็นงานฝีมือและขนมดั้งเดิม ซื้อได้ตลอดทางเดินจากวัดลงมาถึงย่านห้าง",
+   "spots": [
+    {
+     "name": "Sannenzaka · Ninenzaka",
+     "what": "ยัตสึฮาชิ พัด และเครื่องปั้นคิโยมิซุ บนถนนหินโบราณ"
+    },
+    {
+     "name": "Nishiki Market",
+     "what": "มีด Aritsugu สลักชื่อได้ และของกินเล่นตลอดตลาด"
+    },
+    {
+     "name": "Takashimaya Kyoto",
+     "what": "ขนมเกียวโตกล่องสวย เหมาะซื้อกลับเป็นของฝาก"
+    },
+    {
+     "name": "Yojiya",
+     "what": "กระดาษซับมันโลโก้หน้าหญิงสาวที่เป็นสัญลักษณ์ของเกียวโต"
+    }
+   ]
+  },
+  {
+   "name": "Uji · Fushimi · Nara",
+   "jp": "宇治・伏見・奈良",
+   "when": "D2 · D6",
+   "intro": "ของฝากที่หาไม่ได้ในเมืองใหญ่ ทั้งมัทฉะจากต้นกำเนิด และของที่ระลึกจิ้งจอกกับกวาง",
+   "spots": [
+    {
+     "name": "Byodo-in Omotesando",
+     "what": "ผงมัทฉะและขนมชาเขียวจากร้านชาเก่าแก่ของอุจิ"
+    },
+    {
+     "name": "Itoh Kyuemon",
+     "what": "ช็อกโกแลตและขนมมัทฉะแพ็กสวย น้ำหนักเบา"
+    },
+    {
+     "name": "Fushimi Inari",
+     "what": "หน้ากากจิ้งจอกและแผ่นไม้ Ema รูปจิ้งจอก"
+    },
+    {
+     "name": "Higashimuki, Nara",
+     "what": "ของที่ระลึกกวางและขนมพื้นเมืองนาระ"
+    }
+   ]
+  }
+ ]
 }
