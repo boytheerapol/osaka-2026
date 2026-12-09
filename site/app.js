@@ -82,7 +82,7 @@
     safeUrl(url) ? `<a class="btn ${cls} btn-sm" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>` : "";
 
   const httpsUrl = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u || "") ? u : "");
-  function carousel(photos, label = "รูปไฮไลท์", eager = false) {
+  function carousel(photos, label = "รูปไฮไลต์", eager = false) {
     if (!photos || !photos.length) return "";
     return `<div class="carousel" data-carousel>
       <div class="slides" tabindex="0" aria-label="${esc(label)}">
