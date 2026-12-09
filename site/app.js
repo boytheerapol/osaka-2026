@@ -377,17 +377,11 @@
   }
   const KINDS = { see: "เที่ยว", shop: "ช้อป" };
   // Starts at the first spot, not the viewer's location, so it reads right before the trip too.
-  const mapAll = (items, a) => {
-    const q = items.map((it) => encodeURIComponent(mapQ(it, a))), first = q.shift(), last = q.pop();
-    return `https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${first}&destination=${last}${q.length ? `&waypoints=${q.join("%7C")}` : ""}`;
-  };
-  // Google allows only 3 waypoints (5 spots) in mobile browsers: 6-spot areas get two routes, split in half
-  // or where the area's "split" (source/day_meta.json) says, e.g. Uji spots then Fushimi spots.
-  const routes = (a) => {
-    const n = a.items.length, k = a.split || 3;
-    if (n <= 5) return [[a.items, `ดูทุกจุดของ ${a.name} บนแผนที่`]];
-    if (n === 6) return [[a.items.slice(0, k), `ดูจุดที่ 1–${k} ของ ${a.name} บนแผนที่`], [a.items.slice(k), `ดูจุดที่ ${k + 1}–6 ของ ${a.name} บนแผนที่`]];
-    return [];
+  // Phones open this in the Google Maps app (up to 9 waypoints = 11 spots; areas have at most 8).
+  // shortcut: a phone browser without the app keeps only 3 waypoints; fine while customers have the app.
+  const mapAll = (a) => {
+    const q = a.items.map((it) => encodeURIComponent(mapQ(it, a))), first = q.shift(), last = q.pop();
+    return `https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${first}&destination=${last}${q.length ? `&waypoints=${q.slice(0, 9).join("%7C")}` : ""}`;
   };
   function viewExplore() {
     sheetItems = [];
@@ -401,7 +395,7 @@
         <span class="ph"${bgStyle(it.photos?.[0])}>${pic(it.photos?.[0])}</span>
         <span class="tb"><small class="${esc(it.kind)}">${esc(KINDS[it.kind] || "")}</small><b>${esc(it.name)}</b><span>${esc(it.text)}</span></span></button>
         ${pinLink(it, a)}</div>`).join("")}</div>
-      ${routes(a).map(([items, label]) => `<a class="btn route-btn" href="${esc(mapAll(items, a))}" target="_blank" rel="noopener">${ico("pin")} ${esc(label)}</a>`).join("")}
+      ${a.items.length > 1 ? `<a class="btn route-btn" href="${esc(mapAll(a))}" target="_blank" rel="noopener">${ico("pin")} ดูทุกจุดของ ${esc(a.name)} บนแผนที่</a>` : ""}
     </section>`; }).join("")}
     ${footer()}`;
   }
