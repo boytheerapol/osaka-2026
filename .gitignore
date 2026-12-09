@@ -1,6 +1,10 @@
-# Source workbooks hold booking numbers and real spend — never publish them.
+# Source workbooks and raw reference videos — never publish them.
 source/*.xlsx
+source/*.mp4
 *.xlsx
 *.docx
 __pycache__/
 .DS_Store
+
+# API keys for the video (Google TTS)
+.env
