@@ -131,7 +131,7 @@
     const leaves = Array.from({ length: 16 }, (_, i) =>
       `<g transform="translate(${rnd(40, 680).toFixed(0)},0) scale(${rnd(0.9, 1.6).toFixed(2)})"><path d="M0 -6 L2 -1.5 L6.5 -3 L3.5 1 L5 6 L0 3.5 L-5 6 L-3.5 1 L-6.5 -3 L-2 -1.5Z" fill="${cols[i % 4]}" style="transform-box:fill-box;transform-origin:center;animation:h-leaf ${rnd(9, 15).toFixed(1)}s ease-in-out ${(-rnd(0, 15)).toFixed(1)}s infinite"/></g>`).join("");
     const lantern = (x, y, c, dk, delay) => `<g class="sw" style="animation-delay:${delay}s"><line x1="${x}" y1="${y}" x2="${x}" y2="${y + 8}" style="stroke:var(--h-string)"/><rect x="${x - 8}" y="${y + 8}" width="16" height="22" rx="7" fill="${c}"/><rect x="${x - 8}" y="${y + 16}" width="16" height="2" fill="${dk}"/></g>`;
-    return `<svg viewBox="0 0 680 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="ภาพวาดคืนฤดูหนาวในคันไซ: ปราสาทโอซาก้า ซุ้มโทริอิสีแดง ต้นคริสต์มาส กวางนาระ และรถไฟ ท่ามกลางหิมะและใบเมเปิลที่ร่วงลงมา">
+    return `<svg viewBox="0 0 680 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="ภาพวาดคืนฤดูหนาวในคันไซ: ปราสาทโอซาก้า ซุ้มโทริอิสีแดง ต้นคริสต์มาส กวางนารา และรถไฟ ท่ามกลางหิมะและใบเมเปิลที่ร่วงลงมา">
       <rect width="680" height="440" style="fill:var(--h-sky)"/>
       <g class="sun"><circle cx="520" cy="118" r="82" fill="#f8cfa3" opacity=".22"/><circle cx="520" cy="118" r="60" fill="#f8cfa3" opacity=".4"/><circle cx="520" cy="118" r="38" fill="#ec8a52"/></g>
       <g class="cloud" style="fill:#fffaf1"><g class="drift"><rect x="360" y="62" width="110" height="18" rx="9"/><rect x="384" y="50" width="56" height="20" rx="10"/></g><g class="drift" style="animation-delay:-6s"><rect x="452" y="150" width="130" height="18" rx="9"/><rect x="480" y="138" width="60" height="20" rx="10"/></g><g class="drift" style="animation-delay:-11s"><rect x="40" y="210" width="90" height="14" rx="7"/></g></g>
@@ -293,7 +293,7 @@
   }
   function viewExplore() {
     const areas = T.areas || [];
-    return `<p class="eyebrow">ช้อป & เที่ยวเพิ่ม</p><h1>ย่านที่เราจะได้ไป</h1>
+    return `<p class="eyebrow">ช้อป & เที่ยวเพิ่ม</p><h1>เสน่ห์ของแต่ละย่าน</h1>
     <p class="lede">ร้านน่าช้อปและมุมน่าแวะเพิ่มในแต่ละย่าน เรียงตามวันที่ผ่าน มีเวลาว่างเมื่อไหร่ก็เลือกแวะได้</p>
     ${jumpBar(areas.map((a) => [`area-${a.id}`, a.name]))}
     ${areas.map((a) => `<section id="area-${esc(a.id)}" class="psec">
@@ -303,7 +303,22 @@
     </section>`).join("")}
     ${footer()}`;
   }
+  // One global listener: it does nothing on pages without a jump bar.
+  function spyJump() {
+    const bar = $(".jump");
+    if (!bar) return;
+    const btns = $$("[data-jump]");
+    // 120 = the click offset (118) plus rounding; at page end the last section may never reach the top.
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    const on = atEnd ? btns.at(-1) : btns.filter((b) => document.getElementById(b.dataset.jump).getBoundingClientRect().top <= 120).at(-1) || btns[0];
+    if (on.getAttribute("aria-current")) return;
+    btns.forEach((b) => b.removeAttribute("aria-current"));
+    on.setAttribute("aria-current", "true");
+    bar.scrollTo({ left: on.offsetLeft - (bar.clientWidth - on.offsetWidth) / 2, behavior: "smooth" });
+  }
+  addEventListener("scroll", spyJump, { passive: true });
   function initJump() {
+    spyJump();
     $$("[data-jump]").forEach((b) => b.addEventListener("click", () => {
       const el = document.getElementById(b.dataset.jump);
       if (el) scrollTo({ top: el.getBoundingClientRect().top + scrollY - 118, behavior: "smooth" });
