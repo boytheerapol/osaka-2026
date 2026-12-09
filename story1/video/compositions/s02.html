@@ -1,0 +1,24 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s02-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s02-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <svg id="s02-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s02-sign">ทีมวัยรุ่น 3 · ทีมผู้ใหญ่ 4 · สมุดแสตมป์ 8 ช่อง</div>
+  </div>
+  <script>
+    // Scene 2: แนะนำแก๊ง 7 คน. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s02", 1, tl);
+    // Gag: the party poses for a photo; Shika squeezes into the middle of the frame.
+    // She slides in from the right edge as she fades in (not parked half off-screen before), then the others shuffle aside.
+    tl.fromTo(S.$("shika"), { x: 150 }, { x: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.6)
+      .fromTo(S.$("p1"), { x: 0 }, { x: -14, duration: 0.2, ease: "power2.out" }, 1.0)
+      .fromTo(S.$("p2"), { x: 0 }, { x: 14, duration: 0.2, ease: "power2.out" }, 1.0);
+    window.__timelines["s02"] = tl;
+  </script>
+</template>

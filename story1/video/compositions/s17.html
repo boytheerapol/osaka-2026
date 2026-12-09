@@ -1,0 +1,31 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s17-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s17-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s17" data-width="1080" data-height="1920">
+    <svg id="s17-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s17-sign">OSAKA Hikari Renaissance · Midosuji</div>
+  </div>
+  <script>
+    // Scene 17: คืนคริสต์มาสอีฟ. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s17", 16, tl);
+    const a = S.s.art, T = S.T, d = S.s.d, sh = S.$("shika"), cs = a.shika || [0, 0, 1], F = cs[0] + " " + (cs[1] + 46 * cs[2]);
+    const cf = j => { const [x, y, k] = ART.CAST[a.cast][j]; return x + " " + (y + 30 * k); };
+    const hop = (el, t, h, n) => tl.to(el, { y: -h, duration: 0.14, yoyo: true, repeat: 2 * n - 1, ease: "power2.out" }, t);
+    const pf = j => { const [n, x, y, k] = a.props[j]; return x + " " + (y + 40 * k); };
+    // Snow falls all scene long; Shika tilts her head back to catch flakes on her tongue.
+    const cam = S.$("cam");
+    let snow = "";
+    for (let i = 0; i < 26; i++) snow += '<circle id="s17-f' + i + '" cx="' + Math.round(S.rnd() * 360) + '" cy="0" r="' + (2 + S.rnd() * 2).toFixed(1) + '" fill="#fff" stroke="#2a2622" stroke-width="1"/>';
+    cam.insertAdjacentHTML("beforeend", '<g id="s17-snow">' + snow + "</g>");
+    for (let i = 0; i < 26; i++) { const t = S.rnd() * 3; tl.fromTo(document.getElementById("s17-f" + i), { y: -20 }, { y: 660, duration: Math.max(2.5, d - t), ease: "none" }, t); }
+    tl.to(sh, { rotation: -14, svgOrigin: F, duration: 0.5, yoyo: true, repeat: 5, ease: "sine.inOut" }, T.enter + 1);
+    tl.to(S.$("prop0"), { opacity: 0.6, duration: 0.5, yoyo: true, repeat: 15, ease: "sine.inOut" }, 1);
+    window.__timelines["s17"] = tl;
+  </script>
+</template>

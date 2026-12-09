@@ -1,0 +1,28 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s15-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s15-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s15" data-width="1080" data-height="1920">
+    <svg id="s15-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s15-sign">Uji matcha soft serve</div>
+  </div>
+  <script>
+    // Scene 15: มัทฉะอุจิ. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s15", 14, tl);
+    const a = S.s.art, T = S.T, d = S.s.d, sh = S.$("shika"), cs = a.shika || [0, 0, 1], F = cs[0] + " " + (cs[1] + 46 * cs[2]);
+    const cf = j => { const [x, y, k] = ART.CAST[a.cast][j]; return x + " " + (y + 30 * k); };
+    const hop = (el, t, h, n) => tl.to(el, { y: -h, duration: 0.14, yoyo: true, repeat: 2 * n - 1, ease: "power2.out" }, t);
+    const pf = j => { const [n, x, y, k] = a.props[j]; return x + " " + (y + 40 * k); };
+    // Snack Heist #4: Shika chomps the whole cone in one bite; the softserve shrinks to a stub.
+    const t = T.sfx || 2.6;
+    tl.to(sh, { scaleX: 1.15, scaleY: 0.9, svgOrigin: F, duration: 0.1, yoyo: true, repeat: 5 }, t)
+      .to(S.$("prop0"), { scaleY: 0.3, scaleX: 0.8, svgOrigin: pf(0), duration: 0.5, ease: "power2.in" }, t);
+    hop(S.$("p0"), 1.4, 12, 2);
+    window.__timelines["s15"] = tl;
+  </script>
+</template>

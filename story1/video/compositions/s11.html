@@ -1,0 +1,30 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s11-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s11-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920">
+    <svg id="s11-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s11-sign">Kobe beef · Nankinmachi · Harborland · CityWalk</div>
+  </div>
+  <script>
+    // Scene 11: เนื้อโกเบ แล้วเจอกันตอนค่ำ. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s11", 10, tl);
+    const a = S.s.art, T = S.T, d = S.s.d, sh = S.$("shika"), cs = a.shika || [0, 0, 1], F = cs[0] + " " + (cs[1] + 46 * cs[2]);
+    const cf = j => { const [x, y, k] = ART.CAST[a.cast][j]; return x + " " + (y + 30 * k); };
+    const hop = (el, t, h, n) => tl.to(el, { y: -h, duration: 0.14, yoyo: true, repeat: 2 * n - 1, ease: "power2.out" }, t);
+    const pf = j => { const [n, x, y, k] = a.props[j]; return x + " " + (y + 40 * k); };
+    // Snack Heist #3: Shika sneaks toward the steak, a fork catches her, she freezes and shivers.
+    sh.querySelectorAll("text").forEach(x => x.setAttribute("data-layout-allow-overlap", ""));   // the "!" sits under the opaque photo card on purpose
+    const t = 8.7;   // after the photo cards, so Shika never sits under them
+    tl.to(sh, { x: 76, duration: 0.9, ease: "power2.inOut" }, t)
+      .to(S.$("prop0"), { y: -12, duration: 0.2, yoyo: true, repeat: 1 }, t + 0.9)
+      .to(sh, { rotation: 5, svgOrigin: F, duration: 0.08, yoyo: true, repeat: 9, ease: "none" }, t + 1.1);
+    tl.to(S.$("prop1"), { rotation: 2, svgOrigin: pf(1), duration: 0.9, yoyo: true, repeat: 9, ease: "sine.inOut" }, 1);
+    window.__timelines["s11"] = tl;
+  </script>
+</template>

@@ -1,0 +1,4 @@
+video/renders/
+video/.hyperframes/
+video/.media/
+.env

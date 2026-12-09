@@ -1,0 +1,27 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s16-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s16-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s16" data-width="1080" data-height="1920">
+    <svg id="s16-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s16-sign">Fushimi Inari Taisha</div>
+  </div>
+  <script>
+    // Scene 16: ประตูแดงฟุชิมิอินาริ. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s16", 15, tl);
+    const a = S.s.art, T = S.T, d = S.s.d, sh = S.$("shika"), cs = a.shika || [0, 0, 1], F = cs[0] + " " + (cs[1] + 46 * cs[2]);
+    const cf = j => { const [x, y, k] = ART.CAST[a.cast][j]; return x + " " + (y + 30 * k); };
+    const hop = (el, t, h, n) => tl.to(el, { y: -h, duration: 0.14, yoyo: true, repeat: 2 * n - 1, ease: "power2.out" }, t);
+    const pf = j => { const [n, x, y, k] = a.props[j]; return x + " " + (y + 40 * k); };
+    // Marathon: Shika dashes from the back of the pack to the front, past every runner.
+    tl.fromTo(sh, { x: -95 }, { x: 100, duration: d - 3, ease: "power1.inOut" }, 1.0);
+    tl.to(sh, { y: -10, duration: 0.12, yoyo: true, repeat: 40, ease: "sine.inOut" }, 1.0);
+    for (let j = 0; j < 7; j++) tl.to(S.$("p" + j), { y: -8, duration: 0.14 + j * 0.01, yoyo: true, repeat: 45, ease: "sine.inOut" }, 0.6 + j * 0.05);
+    window.__timelines["s16"] = tl;
+  </script>
+</template>

@@ -1,0 +1,27 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s19-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s19-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s19" data-width="1080" data-height="1920">
+    <svg id="s19-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s19-sign">A: Shinsekai · Tsutenkaku | B: Den Den Town</div>
+  </div>
+  <script>
+    // Scene 19: เลือกสาย ผู้ใหญ่หรือวัยรุ่น. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s19", 18, tl);
+    const a = S.s.art, T = S.T, d = S.s.d, sh = S.$("shika"), cs = a.shika || [0, 0, 1], F = cs[0] + " " + (cs[1] + 46 * cs[2]);
+    const cf = j => { const [x, y, k] = ART.CAST[a.cast][j]; return x + " " + (y + 30 * k); };
+    const hop = (el, t, h, n) => tl.to(el, { y: -h, duration: 0.14, yoyo: true, repeat: 2 * n - 1, ease: "power2.out" }, t);
+    const pf = j => { const [n, x, y, k] = a.props[j]; return x + " " + (y + 40 * k); };
+    // Two signposts, one confused deer: Shika turns on the spot, then spins until she is dizzy.
+    tl.to(sh, { rotation: 720, svgOrigin: F, duration: 1.4, ease: "power2.inOut" }, T.sfx || 3);
+    [0, 1].forEach(j => tl.to(S.$("prop" + j), { scale: 1.08, svgOrigin: pf(j), duration: 0.4, yoyo: true, repeat: 7, ease: "sine.inOut" }, 1 + j * 0.4));
+    for (let j = 0; j < 7; j++) hop(S.$("p" + j), 1.4 + (j % 4) * 0.15, 8, 2);
+    window.__timelines["s19"] = tl;
+  </script>
+</template>
