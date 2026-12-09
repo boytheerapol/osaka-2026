@@ -339,31 +339,71 @@
     </article>`;
   }
   const jumpBar = (links) => `<nav class="jump" aria-label="ไปยังหมวด">${links.map(([id, label]) => `<button type="button" data-jump="${esc(id)}">${esc(label)}</button>`).join("")}</nav>`;
+  // Photo tiles open their full story in a bottom sheet (<dialog>), so list pages stay short.
+  let sheetItems = [];
+  const sheetBtn = (it, eyebrow, extra = "") => `data-sheet="${sheetItems.push({ it, eyebrow, extra }) - 1}"`;
+  function tile(it, eyebrow, badge = "") {
+    const p = it.photos?.[0];
+    return `<button type="button" class="tile" ${sheetBtn(it, eyebrow, it.day ? `<p class="sheet-go"><a class="btn btn-sm" href="#/day/${it.day.n}">ดูในวันที่ ${it.day.n} ${ico("chev")}</a></p>` : "")}${it.day ? ` data-day="${it.day.n}"` : ""}>
+      <span class="ph"${bgStyle(p)}>${pic(p)}${badge ? `<span class="badge2">${esc(badge)}</span>` : ""}</span>
+      <span class="tb"><small>${esc(eyebrow)}</small><b>${esc(it.name)}</b></span></button>`;
+  }
+  const phead = (kick, title, lede) => `<header class="phead"><p class="kicker">${kick}</p><h1>${phrases(title)}</h1><p class="lede">${esc(lede)}</p></header>`;
   function viewEat() {
+    sheetItems = [];
     const meals = T.days.flatMap((d) => (d.stops || []).filter((s) => s.kind === "meal").map((s) => ({ ...s, day: d })));
-    return `<p class="eyebrow">กินอะไรดี</p><h1>ร้านอร่อยของทริปนี้</h1>
-    <p class="lede">มื้อที่จองไว้ในโปรแกรม ร้านแนะนำสำหรับมื้ออิสระ และคาเฟ่ขนมหวานตามเส้นทางที่เราไป</p>
+    const star = meals.find((m) => m.name.includes("Kani Doraku"));
+    const mealDays = [...new Set(meals.map((m) => m.day.n))];
+    const kind = (m) => `D${m.day.n} · ${m.meal || "มื้ออาหาร"}`;
+    return `${phead("กิน · 食", "ร้านอร่อยของทริปนี้", "มื้อที่จองไว้ในโปรแกรม ร้านแนะนำสำหรับมื้ออิสระ และคาเฟ่ขนมหวานตามเส้นทางที่เราไป")}
     ${jumpBar([["eat-plan", "ในโปรแกรม"], ["eat-more", "ร้านแนะนำเพิ่ม"], ["eat-cafe", "คาเฟ่ & ขนม"]])}
     <section id="eat-plan" class="psec"><div class="sec-head"><h2>ร้านในโปรแกรม</h2><span class="muted">${meals.length} มื้อ</span></div>
-      <div class="pgrid">${meals.map((m) => card(m, `D${m.day.n} · ${m.meal || "มื้ออาหาร"}`)).join("")}</div></section>
+      ${star ? `<button type="button" class="feat" ${sheetBtn(star, kind(star), `<p class="sheet-go"><a class="btn btn-sm" href="#/day/${star.day.n}">ดูในวันที่ ${star.day.n} ${ico("chev")}</a></p>`)}>
+        <span class="ph"${bgStyle(star.photos?.[0])}>${pic(star.photos?.[0])}<span class="badge2 xmas">มื้อไฮไลต์ · D${star.day.n}</span></span>
+        <span class="tb"><small>มื้อส่งท้ายทริป · โดทงโบริ</small><b>Kani Doraku</b><span>ร้านปูต้นตำรับใต้ป้ายปูยักษ์ เปิดมาตั้งแต่ปี 1962 ชุดกลางวันรวมเมนูปูหลายแบบไว้ในชุดเดียว</span></span></button>` : ""}
+      <div class="dayfilter" role="group" aria-label="กรองตามวัน"><button type="button" data-day-filter="" aria-pressed="true">ทุกวัน</button>${mealDays.map((n) => `<button type="button" data-day-filter="${n}" aria-pressed="false">D${n}</button>`).join("")}</div>
+      <div class="tiles">${meals.map((m) => tile(m, m.signature || m.meal || "", `D${m.day.n}`)).join("")}</div></section>
     <section id="eat-more" class="psec"><div class="sec-head"><h2>ร้านแนะนำเพิ่ม</h2><span class="muted">สำหรับมื้ออิสระ</span></div>
-      <div class="pgrid">${(T.eatPicks || []).map((it) => card(it, it.area)).join("")}</div></section>
+      <div class="tiles">${(T.eatPicks || []).map((it) => tile(it, it.area)).join("")}</div></section>
     <section id="eat-cafe" class="psec"><div class="sec-head"><h2>คาเฟ่ & ขนม</h2><span class="muted">${(T.cafePicks || []).length} ร้าน</span></div>
-      <div class="pgrid">${(T.cafePicks || []).map((it) => card(it, it.area)).join("")}</div></section>
+      <div class="tiles">${(T.cafePicks || []).map((it) => tile(it, it.area)).join("")}</div></section>
     ${footer()}`;
   }
+  const KINDS = { see: "เที่ยว", shop: "ช้อป" };
   function viewExplore() {
+    sheetItems = [];
     const areas = T.areas || [];
-    return `<p class="eyebrow">ช้อป & เที่ยวเพิ่ม</p><h1>เสน่ห์ของแต่ละย่าน</h1>
-    <p class="lede">ร้านน่าช้อปและมุมน่าแวะเพิ่มในแต่ละย่าน เรียงตามวันที่ผ่าน มีเวลาว่างเมื่อไหร่ก็เลือกแวะได้</p>
-    ${jumpBar(areas.map((a) => [`area-${a.id}`, a.name]))}
-    ${areas.map((a) => `<section id="area-${esc(a.id)}" class="psec">
-      <div class="zone-head"><h2>${esc(a.name)}<small>${esc(a.jp)}</small></h2><span class="chip">${esc(a.when)}</span></div>
+    return `${phead("ช้อป & เที่ยวเพิ่ม", "เสน่ห์ของแต่ละย่าน", "ร้านน่าช้อปและมุมน่าแวะเพิ่มในแต่ละย่าน เรียงตามวันที่ผ่าน มีเวลาว่างเมื่อไหร่ก็เลือกแวะได้")}
+    <nav class="jump areapick" aria-label="ไปยังย่าน">${areas.map((a) => { const p = a.items[0]?.photos?.[0]; return `<button type="button" data-jump="area-${esc(a.id)}"><span class="ph"${bgStyle(p)}>${pic(p)}</span><span><b>${esc(a.name)}</b><small>${esc(a.when)}</small></span></button>`; }).join("")}</nav>
+    ${areas.map((a) => { const p = a.items[0]?.photos?.[0]; return `<section id="area-${esc(a.id)}" class="psec">
+      <div class="abanner"${bgStyle(p)}>${pic(p)}<div class="ab-in"><div><h2>${esc(a.name)}</h2><p>${esc(a.jp)} · ${a.items.length} จุดแนะนำ</p></div><span class="chip">${esc(a.when)}</span></div></div>
       <p class="lede sm">${esc(a.intro)}</p>
-      <div class="pgrid">${a.items.map((it) => card(it, it.kind === "see" ? "เที่ยวเพิ่ม" : "ช้อป")).join("")}</div>
-    </section>`).join("")}
+      <div class="rows">${a.items.map((it) => `<button type="button" class="row-it" ${sheetBtn(it, KINDS[it.kind] || "")}>
+        <span class="ph"${bgStyle(it.photos?.[0])}>${pic(it.photos?.[0])}</span>
+        <span class="tb"><small class="${esc(it.kind)}">${esc(KINDS[it.kind] || "")}</small><b>${esc(it.name)}</b><span>${esc(it.text)}</span></span>${ico("chev")}</button>`).join("")}</div>
+    </section>`; }).join("")}
     ${footer()}`;
   }
+  function initSheets() {
+    $$("[data-sheet]").forEach((b) => b.addEventListener("click", () => openSheet(sheetItems[+b.dataset.sheet], b)));
+    $$("[data-day-filter]").forEach((b) => b.addEventListener("click", () => {
+      const n = b.dataset.dayFilter;
+      $$("[data-day-filter]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      $$("#eat-plan .tile").forEach((t) => { t.hidden = !!n && t.dataset.day !== n; });
+    }));
+  }
+  const sheet = $("#sheet");
+  function openSheet(x, from) {
+    if (!x || !sheet) return;
+    $(".sheet-body", sheet).innerHTML = card(x.it, x.eyebrow, x.extra);
+    sheet._from = from;
+    sheet.showModal();
+    $(".sheet-body", sheet).scrollTop = 0;
+    initCarousels(sheet);
+  }
+  sheet?.addEventListener("click", (e) => { if (e.target === sheet || e.target.closest("[data-close]")) sheet.close(); });
+  sheet?.addEventListener("close", () => sheet._from?.focus?.());
+  sheet?.addEventListener("click", (e) => { if (e.target.closest(".sheet-go a")) sheet.close(); });
   // One global listener: it does nothing on pages without a jump bar.
   function spyJump() {
     const bar = $(".jump");
@@ -396,14 +436,31 @@
     </div></details>`;
   }
 
+  // Guide accordions in three groups; titles come from Excel, so match on keywords.
+  const GUIDE_GROUPS = [["ก่อนเดินทาง", /อากาศ|แอป|เงิน|คริสต์มาส/], ["ระหว่างทริป", /ICOCA|รถไฟ|รถเมล์|rush|กลุ่ม/]];
+  const acc = (g) => `<details class="acc"><summary>${esc(g.title)}</summary><div class="kv">${g.rows.map((r) => `<b>${esc(r.k)}</b><div>${esc(r.v)}${r.when && r.when !== "—" ? `<div class="muted">${esc(r.when)}</div>` : ""}</div>`).join("")}</div></details>`;
+  const tel = (v) => (String(v).match(/\+?\d[\d-]{1,}\d/) || [""])[0];
   function viewGuide() {
-    return `<p class="eyebrow">ก่อนออกเดินทาง</p><h1>คู่มือ & ควรรู้</h1>
+    const guide = T.guide || [];
+    const sos = guide.find((g) => /ฉุกเฉิน/.test(g.title));
+    const rest = guide.filter((g) => g !== sos);
+    const inGroup = (re) => rest.filter((g) => re.test(g.title));
+    const other = rest.filter((g) => !GUIDE_GROUPS.some(([, re]) => re.test(g.title)));
+    const checklist = `<details class="acc"><summary>✅ สิ่งที่ต้องจอง/เตรียม</summary><ul>${T.checklist.map((c) => `<li><strong>${esc(c.item)}</strong>${c.due ? ` <span class="chip">${esc(c.due)}</span>` : ""}<div class="muted">${esc(c.note)}</div></li>`).join("")}</ul></details>`;
+    const big = sos ? sos.rows.filter((r) => /^\d{3}$/.test(tel(r.v))) : [];
+    const small = sos ? sos.rows.filter((r) => !big.includes(r)) : [];
+    return `${phead("ก่อนออกเดินทาง", "คู่มือ & ควรรู้", "เรื่องที่ควรรู้ก่อนบิน และระหว่างเที่ยว เปิดอ่านทีละหัวข้อได้")}
     <div class="tips">${(T.tipCards || []).map((c) => `<div class="tip"><span class="ic">${ico(c.icon)}</span><b>${esc(c.title)}</b><p>${esc(c.text)}</p></div>`).join("")}</div>
-    <div class="sec-head"><h2>รายละเอียดเพิ่มเติม</h2><span class="muted">แตะเพื่อเปิดอ่าน</span></div>
-    ${howtoBlock(T.howto)}
-    ${T.guide.map((g) => `<details class="acc"><summary>${esc(g.title)}</summary><div class="kv">${g.rows.map((r) => `<b>${esc(r.k)}</b><div>${esc(r.v)}${r.when ? `<div class="muted">${esc(r.when)}</div>` : ""}</div>`).join("")}</div></details>`).join("")}
-    <details class="acc"><summary>✅ สิ่งที่ต้องจอง/เตรียม</summary><ul>${T.checklist.map((c) => `<li><strong>${esc(c.item)}</strong>${c.due ? ` <span class="chip">${esc(c.due)}</span>` : ""}<div class="muted">${esc(c.note)}</div></li>`).join("")}</ul></details>
-    <h2>📲 แชร์ให้ทุกคน</h2>
+    <h2 class="gsec">ก่อนเดินทาง</h2>
+    ${inGroup(GUIDE_GROUPS[0][1]).map(acc).join("")}${checklist}
+    <h2 class="gsec">ระหว่างทริป</h2>
+    ${howtoBlock(T.howto)}${inGroup(GUIDE_GROUPS[1][1]).map(acc).join("")}${other.map(acc).join("")}
+    ${sos ? `<h2 class="gsec">ฉุกเฉิน</h2>
+    <div class="sos"><p class="muted">โทรฟรีจากทุกเครื่อง</p>
+      <div class="sos-big">${big.map((r) => `<a href="tel:${tel(r.v)}"><b>${esc(tel(r.v))}</b><span>${esc(r.k)}</span></a>`).join("")}</div>
+      <ul>${small.map((r) => { const t = tel(r.v); return `<li><b>${esc(r.k)}</b><span>${t ? esc(r.v).replace(esc(t), `<a href="tel:${t.replace(/-/g, "")}">${esc(t)}</a>`) : esc(r.v)}</span></li>`; }).join("")}</ul>
+    </div>` : ""}
+    <h2 class="gsec">แชร์ให้ทุกคน</h2>
     <div class="card" style="text-align:center">
       <img class="qr" src="qr.svg" alt="QR code ลิงก์เว็บ" width="220" height="220">
       <p class="muted">สแกนเพื่อเปิดเว็บ หรือกดปุ่มด้านล่าง</p>
@@ -494,6 +551,7 @@
   /* ---------- router ---------- */
   function render() {
     if (!T) return;
+    if (sheet?.open) sheet.close();
     const r = route(), main = $("#main");
     const travel = r.name === "go";
     document.body.classList.toggle("travel", travel);
@@ -502,8 +560,8 @@
     switch (r.name) {
       case "go": main.innerHTML = r.a ? viewGoDay(r.a, r.b) : viewGoIndex(); if (r.a) initGoDay(r.a); break;
       case "day": main.innerHTML = viewDay(r.a || 1); initDay(); tab = "day"; break;
-      case "eat": main.innerHTML = viewEat(); initJump(); tab = "eat"; break;
-      case "explore": main.innerHTML = viewExplore(); initJump(); tab = "explore"; break;
+      case "eat": main.innerHTML = viewEat(); initJump(); initSheets(); tab = "eat"; break;
+      case "explore": main.innerHTML = viewExplore(); initJump(); initSheets(); tab = "explore"; break;
       case "guide": main.innerHTML = viewGuide(); initGuide(); tab = "guide"; break;
       default: main.innerHTML = viewHome(); initHome();
     }
