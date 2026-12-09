@@ -1,0 +1,23 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s03-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s03-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <svg id="s03-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s03-sign">Kansai Airport → Umeda · Tsukemen</div>
+  </div>
+  <script>
+    // Scene 3: สวัสดีโอซาก้า. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s03", 2, tl);
+    // The plane glides in to land at dusk, the bus rolls into town, then Snack Heist #1: Shika slurps.
+    tl.fromTo(S.$("prop0"), { x: 220, y: -90 }, { x: 0, y: 0, duration: 2.2, ease: "power1.out" }, 0)
+      .fromTo(S.$("prop1"), { x: -300 }, { x: 0, duration: 1.4, ease: "power2.out" }, 0.6)
+      .to(S.$("shika"), { y: -16, duration: 0.12, yoyo: true, repeat: 5, ease: "sine.inOut" }, S.T.sfx);
+    window.__timelines["s03"] = tl;
+  </script>
+</template>

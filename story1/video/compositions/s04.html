@@ -1,0 +1,26 @@
+<template>
+  <style>
+    @font-face { font-family: "Mali"; src: url("assets/fonts/Mali-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Mochiy Pop One"; src: url("assets/fonts/MochiyPopOne-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #6ec6f0; }
+    #s04-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s04-sign { position: absolute; left: 130px; right: 150px; top: 280px; padding: 10px 24px 14px; background: #fff8e6; border: 8px solid #2a2622; border-radius: 24px; font: 700 42px/1.25 "Mali", sans-serif; color: #2a2622; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <svg id="s04-art" viewBox="0 0 360 640" preserveAspectRatio="xMidYMid slice"></svg>
+    <div id="s04-sign">Nara Park · ชิกะเซ็มเบ้</div>
+  </div>
+  <script>
+    // Scene 4: สวนนารา บ้านของชิกะ. The shared builder (assets/lib/anim.js) draws and animates the standard parts.
+    const tl = gsap.timeline({ paused: true });
+    const S = buildScene("s04", 3, tl);
+    // Gag: everyone bows, the deer bow back... then the herd rushes in for the crackers.
+    [0, 1, 2].forEach(j => {
+      const [n, x, y, sc] = S.s.art.props[j], foot = `${x} ${y + 46 * sc}`;
+      tl.to(S.$("prop" + j), { rotation: -14, svgOrigin: foot, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 1.3 + j * 0.12)
+        .to(S.$("prop" + j), { x: (180 - x) * 0.6, duration: 0.5, ease: "power2.in" }, S.s.d - 2.2 + j * 0.08);
+    });
+    tl.to(S.$("shika"), { y: -30, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, S.s.d - 1.9);
+    window.__timelines["s04"] = tl;
+  </script>
+</template>
