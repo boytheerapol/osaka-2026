@@ -265,55 +265,49 @@
       `<a href="#/${kind === "go" ? "go" : "day"}/${d.n}" class="${d.n === +cur ? "on" : ""} ${td && td.n === d.n ? "today" : ""}">D${d.n} · ${esc(d.date.split(" ")[0])}</a>`).join("")}</nav>`;
   }
 
-  function listPage(kind) {
-    return (sub) => {
-      const sets = kind === "eat" ? { food: "🍜 ร้านอาหาร", cafe: "☕ คาเฟ่ & ขนม" } : { shop: "🛍 ช้อปปิ้ง", more: "🎡 ที่เที่ยวเพิ่มเติม" };
-      const keys = Object.keys(sets);
-      const key = keys.includes(sub) ? sub : keys[0];
-      const items = T[key];
-      const areas = [...new Set(items.map((i) => i.area))];
-      const short = (a) => a.replace(/\s*\(.*$/, "").replace(/^A\d+\s*·\s*/, "");
-      return `
-      <h1>${kind === "eat" ? "กิน" : "ช้อป & ที่เที่ยวเพิ่ม"}</h1>
-      <div class="tabs">${keys.map((k) => `<button class="${k === key ? "on" : ""}" data-key="${k}">${sets[k]}</button>`).join("")}</div>
-      ${key === "shop" ? zonesHtml() : ""}
-      <div class="search"><input type="search" id="q" placeholder="ค้นหาชื่อ / เมนู / ย่าน" aria-label="ค้นหา"></div>
-      <div class="filters" id="areas"><button class="on" data-area="">ทุกย่าน</button>${areas.map((a) => `<button data-area="${esc(a)}">${esc(short(a))}</button>`).join("")}</div>
-      <div id="list">${listHtml(items, "", "")}</div>${footer()}`;
-    };
+  /* ---------- EAT & EXPLORE (curated, photo cards) ---------- */
+  function card(it, eyebrow, extra = "") {
+    return `<article class="pcard">
+      ${carousel(it.photos, it.name)}
+      <div class="pcard-text">
+        ${eyebrow ? `<p class="stop-kind">${esc(eyebrow)}</p>` : ""}
+        <h3>${esc(it.name)}</h3>${it.jp ? `<p class="jp">${esc(it.jp)}</p>` : ""}
+        <p>${esc(it.text)}</p>
+        ${it.signature ? `<p class="sig"><b>เมนูเด่น</b>${esc(it.signature)}</p>` : ""}${extra}
+      </div>
+    </article>`;
   }
-  function listHtml(items, area, q) {
-    const ql = q.trim().toLowerCase();
-    const rows = items.filter((i) => (!area || i.area === area) && (!ql || JSON.stringify(i).toLowerCase().includes(ql)));
-    if (!rows.length) return `<p class="muted">ไม่พบรายการ</p>`;
-    let last = "", out = "";
-    for (const i of rows) {
-      if (i.area !== last) { out += `<div class="area">${esc(i.area)}</div>`; last = i.area; }
-      const extra = [i.type, i.menu, i.vibe, i.highlight, i.why].filter(Boolean).join(" · ");
-      out += `<div class="card item"><h3>${esc(i.name)}</h3><div class="jp">${esc(i.jp)}</div>
-        ${extra ? `<p>${esc(extra)}</p>` : ""}
-        ${i.note ? `<p class="muted">${esc(i.note)}</p>` : ""}</div>`;
-    }
-    return out;
+  const jumpBar = (links) => `<nav class="jump" aria-label="ไปยังหมวด">${links.map(([id, label]) => `<button type="button" data-jump="${esc(id)}">${esc(label)}</button>`).join("")}</nav>`;
+  function viewEat() {
+    const meals = T.days.flatMap((d) => (d.stops || []).filter((s) => s.kind === "meal").map((s) => ({ ...s, day: d })));
+    return `<p class="eyebrow">กินอะไรดี</p><h1>ร้านอร่อยของทริปนี้</h1>
+    <p class="lede">มื้อที่จองไว้ในโปรแกรม ร้านแนะนำสำหรับมื้ออิสระ และคาเฟ่ขนมหวานตามเส้นทางที่เราไป</p>
+    ${jumpBar([["eat-plan", "ในโปรแกรม"], ["eat-more", "ร้านแนะนำเพิ่ม"], ["eat-cafe", "คาเฟ่ & ขนม"]])}
+    <section id="eat-plan" class="psec"><div class="sec-head"><h2>ร้านในโปรแกรม</h2><span class="muted">${meals.length} มื้อ</span></div>
+      <div class="pgrid">${meals.map((m) => card(m, `D${m.day.n} · ${m.meal || "มื้ออาหาร"}`)).join("")}</div></section>
+    <section id="eat-more" class="psec"><div class="sec-head"><h2>ร้านแนะนำเพิ่ม</h2><span class="muted">สำหรับมื้ออิสระ</span></div>
+      <div class="pgrid">${(T.eatPicks || []).map((it) => card(it, it.area)).join("")}</div></section>
+    <section id="eat-cafe" class="psec"><div class="sec-head"><h2>คาเฟ่ & ขนม</h2><span class="muted">${(T.cafePicks || []).length} ร้าน</span></div>
+      <div class="pgrid">${(T.cafePicks || []).map((it) => card(it, it.area)).join("")}</div></section>
+    ${footer()}`;
   }
-  const zonesHtml = () => (T.shopAreas || []).length ? `
-    <div class="sec-head"><h2>ช้อปตามย่าน</h2><span class="muted">${T.shopAreas.length} ย่าน</span></div>
-    ${T.shopAreas.map((z) => `<section class="zone">
-      <div class="zone-head"><h3>${esc(z.name)}<small>${esc(z.jp)}</small></h3><span class="chip">${esc(z.when)}</span></div>
-      <p>${esc(z.intro)}</p>
-      <ul>${z.spots.map((s) => `<li><b>${esc(s.name)}</b><span>${esc(s.what)}</span></li>`).join("")}</ul>
+  function viewExplore() {
+    const areas = T.areas || [];
+    return `<p class="eyebrow">ช้อป & เที่ยวเพิ่ม</p><h1>ย่านที่เราจะได้ไป</h1>
+    <p class="lede">ร้านน่าช้อปและมุมน่าแวะเพิ่มในแต่ละย่าน เรียงตามวันที่ผ่าน มีเวลาว่างเมื่อไหร่ก็เลือกแวะได้</p>
+    ${jumpBar(areas.map((a) => [`area-${a.id}`, a.name]))}
+    ${areas.map((a) => `<section id="area-${esc(a.id)}" class="psec">
+      <div class="zone-head"><h2>${esc(a.name)}<small>${esc(a.jp)}</small></h2><span class="chip">${esc(a.when)}</span></div>
+      <p class="lede sm">${esc(a.intro)}</p>
+      <div class="pgrid">${a.items.map((it) => card(it, it.kind === "see" ? "เที่ยวเพิ่ม" : "ช้อป")).join("")}</div>
     </section>`).join("")}
-    <div class="sec-head"><h2>รายชื่อร้านทั้งหมด</h2></div>` : "";
-  function initList(sub, kind) {
-    const sets = kind === "eat" ? ["food", "cafe"] : ["shop", "more"];
-    const key = sets.includes(sub) ? sub : sets[0];
-    let area = "", q = "";
-    const redraw = () => { $("#list").innerHTML = listHtml(T[key], area, q); };
-    $$(".tabs button").forEach((b) => b.addEventListener("click", () => { location.hash = `#/${kind}/${b.dataset.key}`; }));
-    $$("#areas button").forEach((b) => b.addEventListener("click", () => {
-      area = b.dataset.area; $$("#areas button").forEach((x) => x.classList.toggle("on", x === b)); redraw();
+    ${footer()}`;
+  }
+  function initJump() {
+    $$("[data-jump]").forEach((b) => b.addEventListener("click", () => {
+      const el = document.getElementById(b.dataset.jump);
+      if (el) scrollTo({ top: el.getBoundingClientRect().top + scrollY - 118, behavior: "smooth" });
     }));
-    $("#q").addEventListener("input", (e) => { q = e.target.value; redraw(); });
   }
 
   function viewGuide() {
@@ -420,8 +414,8 @@
     switch (r.name) {
       case "go": main.innerHTML = r.a ? viewGoDay(r.a, r.b) : viewGoIndex(); if (r.a) initGoDay(r.a); break;
       case "day": main.innerHTML = viewDay(r.a || 1); tab = "day"; break;
-      case "eat": main.innerHTML = listPage("eat")(r.a); initList(r.a, "eat"); tab = "eat"; break;
-      case "explore": main.innerHTML = listPage("explore")(r.a); initList(r.a, "explore"); tab = "explore"; break;
+      case "eat": main.innerHTML = viewEat(); initJump(); tab = "eat"; break;
+      case "explore": main.innerHTML = viewExplore(); initJump(); tab = "explore"; break;
       case "guide": main.innerHTML = viewGuide(); initGuide(); tab = "guide"; break;
       default: main.innerHTML = viewHome();
     }
