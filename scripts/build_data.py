@@ -161,7 +161,7 @@ def make_parts(steps, dwell_min=20):
         origin = p[0]["from"] or p[0]["title"]
         total = (minutes(p[-1]["time"]) - minutes(p[0]["time"]) + (p[-1]["min"] or 0)) if p[0]["time"] and p[-1]["time"] else None
         out.append({
-            "title": f"ไป {dest}",
+            "title": ("ไป" if re.match(r"[ก-๙]", dest) else "ไป ") + dest,
             "from": origin,
             "to": dest,
             "start": p[0]["time"],
