@@ -328,19 +328,18 @@
   function howtoBlock(h) {
     if (!h) return "";
     let n = 1;
-    return `<div class="sec-head"><h2>${esc(h.title)}</h2></div>
-    <div class="card howto"><p>${esc(h.intro)}</p>
+    return `<details class="acc"><summary>${esc(h.title)}</summary><div class="howto"><p>${esc(h.intro)}</p>
       <div class="row">${h.links.map((l, i) => (httpsUrl(l.url) ? `<a class="btn ${i ? "" : "btn-primary"} btn-sm" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>` : "")).join("")}</div>
       ${h.groups.map((g) => { const start = n; n += g.steps.length; return `<h3>${esc(g.title)}</h3><ol start="${start}">${g.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>`; }).join("")}
       <h3>ข้อควรรู้</h3><ul>${h.notes.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
-    </div>`;
+    </div></details>`;
   }
 
   function viewGuide() {
     return `<p class="eyebrow">ก่อนออกเดินทาง</p><h1>คู่มือ & ควรรู้</h1>
     <div class="tips">${(T.tipCards || []).map((c) => `<div class="tip"><span class="ic">${ico(c.icon)}</span><b>${esc(c.title)}</b><p>${esc(c.text)}</p></div>`).join("")}</div>
-    ${howtoBlock(T.howto)}
     <div class="sec-head"><h2>รายละเอียดเพิ่มเติม</h2><span class="muted">แตะเพื่อเปิดอ่าน</span></div>
+    ${howtoBlock(T.howto)}
     ${T.guide.map((g) => `<details class="acc"><summary>${esc(g.title)}</summary><div class="kv">${g.rows.map((r) => `<b>${esc(r.k)}</b><div>${esc(r.v)}${r.when ? `<div class="muted">${esc(r.when)}</div>` : ""}</div>`).join("")}</div></details>`).join("")}
     <details class="acc"><summary>✅ สิ่งที่ต้องจอง/เตรียม</summary><ul>${T.checklist.map((c) => `<li><strong>${esc(c.item)}</strong>${c.due ? ` <span class="chip">${esc(c.due)}</span>` : ""}<div class="muted">${esc(c.note)}</div></li>`).join("")}</ul></details>
     <h2>📲 แชร์ให้ทุกคน</h2>

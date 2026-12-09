@@ -257,7 +257,10 @@ def parse_guide(ws):
         if not any(v):
             continue
         if v[0] and not any(v[1:]):
-            cur = {"title": v[0], "rows": []}; groups.append(cur); continue
+            cur = {"title": v[0], "rows": []}
+            if not v[0].startswith("🎫"):  # the LUCUA ticket section is the guide-tab "howto" block (day_meta.json)
+                groups.append(cur)
+            continue
         if cur is not None:
             cur["rows"].append({"k": scrub(v[0]), "v": scrub(v[1]), "when": scrub(v[2])})
     return groups
