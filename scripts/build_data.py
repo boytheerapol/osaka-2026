@@ -352,7 +352,7 @@ def main():
                 if f not in ("map", "area"):
                     it[f] = nomoney(it[f])
     # Hand-written customer content (tips cards, shopping areas) lives in source/day_meta.json.
-    for key in ("tagline", "overview", "tipCards", "eatPicks", "cafePicks", "areas"):
+    for key in ("tagline", "overview", "tipCards", "eatPicks", "cafePicks", "areas", "howto"):
         if key in meta:
             trip[key] = meta[key]
     OUT.parent.mkdir(parents=True, exist_ok=True)
