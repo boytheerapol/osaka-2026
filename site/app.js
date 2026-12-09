@@ -303,14 +303,19 @@
       </div>
     </article>`;
   }
+  // Day tip (source/day_meta.json "tip"): shown right after the stop it names, else after the last stop.
+  const tipHtml = (t) => `<aside class="tipq" aria-label="เคล็ดลับ"><p class="tq-k">เคล็ดลับที่ ${esc(t.place)}</p><p class="tq-t">${esc(t.text)}</p></aside>`;
   function stopsHtml(d) {
     let out = "", grp = null;
-    (d.stops || []).forEach((s, i) => {
+    const stops = d.stops || [], t = d.tip?.text ? d.tip : null;
+    const at = t ? stops.findIndex((s) => s.name.includes(t.place) || t.place.includes(s.name)) : -1;
+    stops.forEach((s, i) => {
       if ((s.group || null) !== grp) {
         grp = s.group || null;
         if (grp) out += `<h2 class="grouphead">${esc(GROUPS[grp] || grp)}</h2>`;
       }
       out += stopHtml(s, i);
+      if (t && (i === at || (at < 0 && i === stops.length - 1))) out += tipHtml(t);
     });
     return out ? `<div class="stops">${out}</div>` : "";
   }

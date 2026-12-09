@@ -306,6 +306,9 @@ body.home main{max-width:none;padding:0}
 .agenda .k.meal{color:var(--gold)}
 .agenda .k.light{color:var(--red);font-weight:600}
 .ag-group{padding:12px 0 2px;font-size:12px;letter-spacing:.04em;color:var(--blue);font-weight:600}
+.tipq{margin:0 0 30px;padding:16px 4px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);text-align:center}
+.tipq .tq-k{margin:0 0 6px;font-size:12px;letter-spacing:.14em;color:var(--red);font-weight:600}
+.tipq .tq-t{margin:0;font-family:var(--serif);font-size:18px;line-height:1.7}
 .dside{display:none}
 @media(min-width:1024px){
   body.dayview main{max-width:1180px;padding-inline:20px}
