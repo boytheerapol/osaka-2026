@@ -247,28 +247,35 @@ details[open]>summary .caret{transform:rotate(90deg)}
 .daycard .dn{font-weight:600;color:var(--red)}
 .daycard .hl{color:var(--mute);font-size:14px;margin-top:4px}
 
-/* ---------- eat / explore lists (phase 3 will replace) ---------- */
-.filters{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
-.filters button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 12px;font-size:14px;cursor:pointer}
-.filters button.on{background:var(--navy-2);color:#f3e7c9;border-color:var(--navy-2)}
-.search{margin:8px 0}
-input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.item h3{margin:0}.item .jp{color:var(--mute);font-size:14px}
-.item p{margin:4px 0;font-size:15px}
-.area{font-size:13px;color:var(--mute);margin:18px 0 0;font-weight:500}
-
-/* ---------- shopping areas ---------- */
-.zone{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 18px 8px;margin:14px 0}
+/* ---------- eat & explore: photo cards ---------- */
+.jump{position:sticky;top:61px;z-index:10;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:16px -16px 0;padding:10px 16px;
+  background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.jump::-webkit-scrollbar{display:none}
+.jump button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
+.jump button:hover{border-color:var(--line-2);background:var(--gold-soft)}
+.psec{scroll-margin-top:118px}
+.psec>.zone-head{margin:36px 0 4px}
 .zone-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.zone-head h3{font-size:20px;margin:0}
-.zone-head h3 small{font-family:var(--sans);font-size:13px;color:var(--mute);margin-left:6px;font-weight:400}
+.zone-head h2{margin:0;font-size:24px}
+.zone-head h2 small{font-family:var(--sans);font-size:13px;color:var(--mute);margin-left:8px;font-weight:400}
 .zone-head .chip{font-size:12px}
-.zone>p{margin:6px 0 8px;color:var(--mute);font-size:15px}
-.zone ul{list-style:none;margin:0;padding:0}
-.zone li{display:grid;grid-template-columns:minmax(0,9.5em) 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
-.zone li b{font-weight:500}
-.zone li span{color:var(--mute)}
-@media(max-width:420px){.zone li{grid-template-columns:1fr;gap:0}}
+.lede.sm{font-size:15.5px;margin:6px 0 14px;color:var(--mute)}
+.pgrid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:720px){.pgrid{grid-template-columns:1fr 1fr}}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.pcard .carousel{margin:0}
+.pcard .slides{border-radius:0}
+.pcard .dots{position:absolute;left:0;right:0;bottom:10px;margin:0}
+.pcard .dots i{background:rgba(255,255,255,.55)}
+.pcard .dots i.on{background:#fff}
+.pcard .slide figcaption{padding:30px 14px 24px;font-size:12.5px}
+.pcard .cbtn{opacity:0;transition:opacity .2s}
+.pcard .carousel:hover .cbtn{opacity:1}
+.pcard-text{padding:14px 16px 18px}
+.pcard-text h3{font-size:20px;margin:0}
+.pcard-text .jp{margin:2px 0 8px;color:var(--mute);font-size:13px}
+.pcard-text p{margin:0 0 10px;font-size:15px;line-height:1.75}
+.pcard-text p:last-child{margin-bottom:0}
 
 /* ---------- guide ---------- */
 .tips{display:grid;grid-template-columns:1fr;gap:10px;margin:14px 0 8px}
