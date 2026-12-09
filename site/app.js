@@ -629,5 +629,15 @@
     })
     .catch(() => { $("#main").innerHTML = `<p class="loading">โหลดข้อมูลไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง</p>`; });
 
-  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+  // ?sw turns the offline cache on for a localhost test (it is https-only otherwise).
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || params.has("sw"))) {
+    // A returning visitor first sees the cached old version; when the new worker takes over, reload once to show
+    // the new site. First visits have no controller yet, so they never reload.
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (hadController && !reloaded) { reloaded = true; location.reload(); }
+    });
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
 })();
