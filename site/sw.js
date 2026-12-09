@@ -1,6 +1,6 @@
 /* Offline support: shell stale-while-revalidate, trip.json network-first, Wikimedia photos cached on first view. */
-const VERSION = "osaka26-v12";
-const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json", "icons/icon.svg", "icons/icon-192.png", "qr.svg"];
+const VERSION = "osaka26-v13";
+const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json", "icons/icon.svg", "icons/cheer-logo.webp", "icons/cheer-logo-dark.webp", "icons/icon-192.png", "qr.svg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
