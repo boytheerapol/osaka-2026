@@ -222,28 +222,74 @@
     </section>`;
   }
 
+  const WD = { อาทิตย์: "อา.", จันทร์: "จ.", อังคาร: "อ.", พุธ: "พ.", พฤหัส: "พฤ.", ศุกร์: "ศ.", เสาร์: "ส." };
+  const two = (n) => String(n).padStart(2, "0");
+  function datePicker(cur) {
+    const td = todayDay();
+    return `<nav class="datepick" aria-label="เลือกวัน">${T.days.map((d) => {
+      const [wd] = (d.dateLabel || "").split(" ");
+      return `<a href="#/day/${d.n}" class="${d.n === cur ? "on" : ""}${td && td.n === d.n ? " today" : ""}${XMAS[d.iso] ? " xmas" : ""}"${d.n === cur ? ' aria-current="page"' : ""} aria-label="วันที่ ${d.n} · ${esc(d.dateLabel || d.date)}">
+        <small>${esc(WD[wd] || "D" + d.n)}</small><b>${esc(d.date.split(" ")[0])}</b></a>`;
+    }).join("")}</nav>`;
+  }
+  // "วันนี้โดยย่อ" (from option B): every stop of the day on one screen; a tap scrolls to its story card.
+  const agendaKind = (s) => (s.kind === "light" ? "แสงไฟ" : s.kind === "meal" ? s.meal || "มื้ออาหาร" : "เที่ยว");
+  function agenda(d) {
+    const stops = d.stops || [];
+    if (!stops.length) return "";
+    let grp = null;
+    const rows = stops.map((s) => {
+      let head = "";
+      if ((s.group || null) !== grp) { grp = s.group || null; if (grp) head = `<li class="ag-group">${esc(GROUPS[grp] || grp)}</li>`; }
+      return `${head}<li><button type="button" data-stop="stop-${esc(s.id)}"><time>${esc(s.time)}</time><span class="nm">${esc(s.name)}</span><span class="k ${esc(s.kind)}">${esc(agendaKind(s))}</span></button></li>`;
+    }).join("");
+    const meals = stops.filter((s) => s.kind === "meal").length;
+    return `<section class="agenda" aria-labelledby="agh">
+      <div class="ag-head"><h2 id="agh">วันนี้โดยย่อ</h2><span>${stops.length} จุด${meals ? ` · ${meals} มื้อ` : ""}${d.depart ? ` · ${esc(d.depart)}` : ""}</span></div>
+      <ol>${rows}</ol>
+    </section>`;
+  }
   function viewDay(n) {
     const d = T.days.find((x) => x.n === +n) || T.days[0];
     const prev = T.days.find((x) => x.n === d.n - 1), next = T.days.find((x) => x.n === d.n + 1);
+    const c = cover(d), x = XMAS[d.iso];
     return `
-    ${dayBar("day", d.n)}
-    <header class="dayhead">
-      <p class="eyebrow">${esc(dayLabel(d))}${d.depart ? ` · ${esc(d.depart)}` : ""}</p>
-      <h1>${phrases(d.title)}</h1>
-      ${d.intro ? `<p class="lede">${esc(d.intro)}</p>` : ""}
+    ${datePicker(d.n)}
+    <header class="dhero"${bgStyle(c)}>
+      ${pic(c, true)}
+      <div class="dhero-in">
+        <span class="dnum" aria-hidden="true">${two(d.n)}</span>
+        <div><p class="dkick">วันที่ ${d.n} · ${esc(d.dateLabel || d.date)}${x ? ` · <b>${esc(x)}</b>` : ""}</p>
+        <h1>${phrases(d.title)}</h1></div>
+      </div>
+      ${credit(c)}
     </header>
-    ${stopsHtml(d)}
+    <div class="dgrid">
+      <div class="dmain">
+        ${d.intro ? `<p class="lede dlede">${esc(d.intro)}</p>` : ""}
+        <div class="ag-inline">${agenda(d)}</div>
+        ${stopsHtml(d)}
+      </div>
+      <aside class="dside">${agenda(d).replace('id="agh"', 'id="agh2"').replace('aria-labelledby="agh"', 'aria-labelledby="agh2"')}</aside>
+    </div>
     <nav class="daynav">
-      ${prev ? `<a href="#/day/${prev.n}"><small>วันก่อนหน้า</small>D${prev.n} · ${esc(prev.title)}</a>` : "<span></span>"}
-      ${next ? `<a class="nx" href="#/day/${next.n}"><small>วันถัดไป</small>D${next.n} · ${esc(next.title)}</a>` : ""}
+      ${prev ? `<a href="#/day/${prev.n}"><small>‹ ก่อนหน้า · ${two(prev.n)}</small>${esc(prev.title)}</a>` : "<span></span>"}
+      ${next ? `<a class="nx" href="#/day/${next.n}"><small>ถัดไป · ${two(next.n)} ›</small>${esc(next.title)}</a>` : ""}
     </nav>${footer()}`;
+  }
+  function initDay() {
+    $(".datepick a.on")?.scrollIntoView({ inline: "center", block: "nearest" });
+    $$("[data-stop]").forEach((b) => b.addEventListener("click", () => {
+      const el = document.getElementById(b.dataset.stop);
+      if (el) scrollTo({ top: el.getBoundingClientRect().top + scrollY - topbar.offsetHeight - 12, behavior: calm.matches ? "auto" : "smooth" });
+    }));
   }
 
   const GROUPS = { kids: "กลุ่มเด็ก · Universal Studios Japan", adults: "กลุ่มผู้ใหญ่ · Kobe" };
   const kindLabel = (s) => (s.kind === "light" ? "ไฟประดับคริสต์มาส" : s.kind === "meal" ? s.meal || "มื้ออาหาร" : "");
   function stopHtml(s, i) {
     const label = kindLabel(s);
-    return `<article class="stop ${esc(s.kind)}">
+    return `<article class="stop ${esc(s.kind)}" id="stop-${esc(s.id)}">
       <div class="stop-time"><span>${esc(s.time)}</span></div>
       <div class="stop-card">
         ${carousel(s.photos, s.name, i === 0)}
@@ -450,13 +496,14 @@
     let tab = "home";
     switch (r.name) {
       case "go": main.innerHTML = r.a ? viewGoDay(r.a, r.b) : viewGoIndex(); if (r.a) initGoDay(r.a); break;
-      case "day": main.innerHTML = viewDay(r.a || 1); tab = "day"; break;
+      case "day": main.innerHTML = viewDay(r.a || 1); initDay(); tab = "day"; break;
       case "eat": main.innerHTML = viewEat(); initJump(); tab = "eat"; break;
       case "explore": main.innerHTML = viewExplore(); initJump(); tab = "explore"; break;
       case "guide": main.innerHTML = viewGuide(); initGuide(); tab = "guide"; break;
       default: main.innerHTML = viewHome(); initHome();
     }
     document.body.classList.toggle("home", tab === "home" && !travel);
+    document.body.classList.toggle("dayview", tab === "day");
     // list pages route their tab clicks through "#/eat/<key>" / "#/explore/<key>"
     $$("#tabbar a").forEach((a) => a.classList.toggle("on", a.dataset.tab === tab));
     initCarousels(main);

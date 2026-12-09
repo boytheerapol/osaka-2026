@@ -221,8 +221,6 @@ body.home main{max-width:none;padding:0}
 @media(min-width:720px){.carousel{margin:4px 0 12px}.slides{border-radius:var(--r)}}
 
 /* ---------- day page: story stops ---------- */
-.dayhead{margin:6px 0 8px}
-.dayhead h1{font-size:clamp(28px,7vw,36px);line-height:1.25}
 .lede{font-size:17px;line-height:1.8;color:color-mix(in srgb,var(--ink) 82%,var(--bg));margin:10px 0 0}
 .stops{margin-top:22px}
 .stop{margin:0 0 26px}
@@ -264,6 +262,57 @@ body.home main{max-width:none;padding:0}
   .stop{position:relative}
   .stop-time{position:absolute;left:-84px;top:0;width:64px;justify-content:center;flex-direction:column;gap:6px;background:var(--bg);padding:2px 0}
   .grouphead{margin-left:-84px}
+}
+
+/* ---------- day page: date chips, photo header, "วันนี้โดยย่อ" agenda ---------- */
+.datepick{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:4px 16px 14px}
+.datepick::-webkit-scrollbar{display:none}
+.datepick a{flex:none;width:52px;height:58px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;transition:background .2s,border-color .2s}
+.datepick a:hover{border-color:var(--line-2)}
+.datepick small{font-size:11px;color:var(--mute)}
+.datepick b{font-size:18px;font-weight:600}
+.datepick a.xmas small{color:var(--red);font-weight:600}
+.datepick a.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.datepick a.on small{color:inherit;opacity:.75}
+.datepick a.today{box-shadow:0 0 0 2px var(--gold)}
+.dhero{position:relative;margin:0 -16px;height:320px;overflow:hidden;color:#fffcf6;background:var(--navy);isolation:isolate}
+.dhero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease}
+.dhero>img.in{opacity:1}
+.dhero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,51,0) 28%,rgba(15,26,51,.9) 100%)}
+.dhero-in{position:absolute;left:20px;right:20px;bottom:20px;z-index:1;display:flex;align-items:flex-end;gap:14px}
+.dhero-in>div{min-width:0}
+.dnum{flex:none;font-family:var(--serif);font-size:64px;line-height:.85;color:#e0b468}
+.dkick{margin:0 0 4px;font-size:12.5px;letter-spacing:.06em;color:#f1e9da}
+.dkick b{color:#e0b468;font-weight:600}
+.dhero h1{margin:0;font-size:clamp(24px,6.6vw,34px);line-height:1.3;font-weight:600;color:#fffcf6}
+.dhero .cred{top:12px;right:12px}
+@media (prefers-reduced-motion:reduce){.dhero>img{transition:none}}
+@media(min-width:720px){.dhero{margin:0;border-radius:24px;height:380px}.dhero-in{left:32px;right:32px;bottom:28px}.dnum{font-size:88px}}
+.dlede{font-family:var(--serif);font-size:18px;line-height:1.8;margin:22px 0 0}
+
+.agenda{margin:24px 0 8px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:12px 0 4px}
+.ag-head{display:flex;justify-content:space-between;align-items:baseline;gap:4px 10px;flex-wrap:wrap;margin-bottom:2px}
+.ag-head h2{margin:0;font-family:var(--sans);font-size:13px;letter-spacing:.18em;font-weight:600}
+.ag-head span{font-size:12.5px;color:var(--mute)}
+.agenda ol{list-style:none;margin:0;padding:0}
+.agenda li+li{border-top:1px dotted var(--line-2)}
+.agenda button{all:unset;box-sizing:border-box;width:100%;min-height:44px;display:flex;align-items:baseline;gap:14px;padding:10px 0;cursor:pointer}
+.agenda button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.agenda button:hover .nm{color:var(--red)}
+.agenda time{flex:none;width:46px;font-weight:600;font-size:14px;font-variant-numeric:tabular-nums}
+.agenda .nm{flex:1;min-width:0;line-height:1.45;transition:color .15s}
+.agenda .k{flex:none;font-size:12px;color:var(--mute)}
+.agenda .k.meal{color:var(--gold)}
+.agenda .k.light{color:var(--red);font-weight:600}
+.ag-group{padding:12px 0 2px;font-size:12px;letter-spacing:.04em;color:var(--blue);font-weight:600}
+.dside{display:none}
+@media(min-width:1024px){
+  body.dayview main{max-width:1180px;padding-inline:20px}
+  .dgrid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:56px;align-items:start}
+  .ag-inline{display:none}
+  .dside{display:block;position:sticky;top:84px}
+  .dside .agenda{margin-top:22px}
 }
 
 /* ---------- travel mode ---------- */
