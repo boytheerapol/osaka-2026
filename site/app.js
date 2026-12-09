@@ -21,6 +21,7 @@
     moon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/>',
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     chev: '<path d="m9 6 6 6-6 6"/>',
+    play: '<path d="M7 4.5v15l13-7.5Z" fill="currentColor"/>',
     down: '<path d="M12 5v14M5 12l7 7 7-7"/>',
     plane: '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2Z"/>',
     card: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
@@ -174,6 +175,13 @@
     <section class="about wrap">
       <div><p class="kicker">เกี่ยวกับทริปนี้</p><h2>${phrases("ฤดูหนาวที่คันไซ ในแบบที่ไม่รีบ")}</h2></div>
       <p>เดินเล่นกับกวางที่นารา ชมพระอาทิตย์ตกบนตึกสูงอุเมดะ ไหว้พระที่เกียวโตยามพลบ จิบมัทฉะที่อุจิ และฉลองคริสต์มาสท่ามกลางแสงไฟของโอซาก้า</p>
+    </section>
+
+    <section class="wrap vsec">
+      <button class="vcard" type="button" data-video aria-label="เล่นคลิปแนะนำทริป 4 นาที">
+        <span class="vposter"><img src="media/trip-story.jpg" alt="" width="540" height="960" loading="lazy" decoding="async"><span class="vplay">${ico("play")}</span></span>
+        <span class="vtxt"><span class="kicker">คลิปแนะนำทริป</span><b>ดูทริปนี้ใน 4 นาที</b><span class="muted">การ์ตูนพาเที่ยวโอซาก้า เกียวโต นารา · เสียงพากย์ไทย</span><span class="vbtn">${ico("play")} เล่นคลิป</span></span>
+      </button>
     </section>
 
     <section class="wrap" id="days">
@@ -597,7 +605,22 @@
     topbar.classList.toggle("over", !!h && document.body.classList.contains("home") && h.getBoundingClientRect().bottom > topbar.offsetHeight);
   }
   addEventListener("scroll", onHomeScroll, { passive: true });
+  // The video loads only on tap (preload=none, src set here), so visitors on mobile data don't pay for it unasked.
+  function openVideo() {
+    const d = document.createElement("dialog");
+    d.className = "vsheet";
+    d.innerHTML = `<button class="sheet-x" type="button" aria-label="ปิด">×</button><video controls playsinline preload="none" poster="media/trip-story.jpg"></video>`;
+    const v = d.querySelector("video");
+    d.querySelector(".sheet-x").addEventListener("click", () => d.close());
+    d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+    d.addEventListener("close", () => { v.pause(); v.removeAttribute("src"); v.load(); d.remove(); });
+    document.body.appendChild(d);
+    v.src = "media/trip-story.mp4";
+    d.showModal();
+    v.play().catch(() => {});
+  }
   function initHome() {
+    $$("[data-video]").forEach((b) => b.addEventListener("click", openVideo));
     $$("[data-to]").forEach((b) => b.addEventListener("click", () => {
       const el = document.getElementById(b.dataset.to);
       if (el) scrollTo({ top: el.getBoundingClientRect().top + scrollY - topbar.offsetHeight - 8, behavior: calm.matches ? "auto" : "smooth" });
