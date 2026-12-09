@@ -370,6 +370,16 @@
     ${footer()}`;
   }
   const KINDS = { see: "เที่ยว", shop: "ช้อป" };
+  // Map links search by place name, so no coordinates are needed. "map" in source/day_meta.json overrides the
+  // default (Japanese name + area) where Google showed a list instead of one place; each was checked by hand.
+  const mapQ = (it, a) => it.map || `${it.jp || it.name} ${a.jp}`;
+  const mapOne = (it, a) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQ(it, a))}`;
+  // Starts at the area's first spot, not the viewer's location, so it reads right before the trip too.
+  // Google allows only 3 waypoints in mobile browsers, so the button shows only for areas of 5 spots or fewer.
+  const mapAll = (a) => {
+    const q = a.items.map((it) => encodeURIComponent(mapQ(it, a))), first = q.shift(), last = q.pop();
+    return `https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${first}&destination=${last}${q.length ? `&waypoints=${q.slice(0, 9).join("%7C")}` : ""}`;
+  };
   function viewExplore() {
     sheetItems = [];
     const areas = T.areas || [];
@@ -378,9 +388,11 @@
     ${areas.map((a) => { const p = a.items[0]?.photos?.[0]; return `<section id="area-${esc(a.id)}" class="psec">
       <div class="abanner"${bgStyle(p)}>${pic(p)}<div class="ab-in"><div><h2>${esc(a.name)}</h2><p>${esc(a.jp)} · ${a.items.length} จุดแนะนำ</p></div><span class="chip">${esc(a.when)}</span></div></div>
       <p class="lede sm">${esc(a.intro)}</p>
-      <div class="rows">${a.items.map((it) => `<button type="button" class="row-it" ${sheetBtn(it, KINDS[it.kind] || "")}>
+      <div class="rows">${a.items.map((it) => `<div class="row-wrap"><button type="button" class="row-it" ${sheetBtn(it, KINDS[it.kind] || "", `<p class="sheet-go"><a class="btn btn-sm btn-map" href="${esc(mapOne(it, a))}" target="_blank" rel="noopener">${ico("pin")} เปิดแผนที่</a></p>`)}>
         <span class="ph"${bgStyle(it.photos?.[0])}>${pic(it.photos?.[0])}</span>
-        <span class="tb"><small class="${esc(it.kind)}">${esc(KINDS[it.kind] || "")}</small><b>${esc(it.name)}</b><span>${esc(it.text)}</span></span>${ico("chev")}</button>`).join("")}</div>
+        <span class="tb"><small class="${esc(it.kind)}">${esc(KINDS[it.kind] || "")}</small><b>${esc(it.name)}</b><span>${esc(it.text)}</span></span></button>
+        <a class="pin" href="${esc(mapOne(it, a))}" target="_blank" rel="noopener" aria-label="เปิด ${esc(it.name)} ใน Google Maps">${ico("pin")}</a></div>`).join("")}</div>
+      ${a.items.length <= 5 ? `<a class="btn route" href="${esc(mapAll(a))}" target="_blank" rel="noopener">${ico("pin")} ดูทุกจุดของ ${esc(a.name)} บนแผนที่</a>` : ""}
     </section>`; }).join("")}
     ${footer()}`;
   }

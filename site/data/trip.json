@@ -7945,7 +7945,8 @@
        "bg": "#ccafae"
       }
      ],
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Nintendo OSAKA"
     },
     {
      "id": "x-yodobashi",
@@ -7969,7 +7970,8 @@
       }
      ],
      "area": "umeda",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Yodobashi Camera Multimedia Umeda"
     },
     {
      "id": "x-hankyu",
@@ -8221,7 +8223,8 @@
       }
      ],
      "area": "castle",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "JO-TERRACE OSAKA Osaka Castle Park"
     },
     {
      "id": "x-hokoku",
@@ -8322,7 +8325,8 @@
        "bg": "#594f48"
       }
      ],
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Shinsaibashi-suji Shopping Street"
     },
     {
      "id": "x-parco",
@@ -8415,7 +8419,8 @@
       }
      ],
      "area": "namba",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Don Quijote Dotonbori Ebisu Tower"
     },
     {
      "id": "x-tombori",
@@ -8642,7 +8647,8 @@
       }
      ],
      "area": "kyoto",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Aritsugu Kyoto Nishiki"
     },
     {
      "id": "x-takashimaya",
@@ -8690,7 +8696,8 @@
       }
      ],
      "area": "kyoto",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Yojiya Gion"
     },
     {
      "id": "x-kodaiji",
@@ -8776,7 +8783,8 @@
       }
      ],
      "area": "kyoto",
-     "kind": "see"
+     "kind": "see",
+     "map": "Pontocho Kyoto"
     },
     {
      "id": "x-yasui",
@@ -8877,7 +8885,8 @@
       }
      ],
      "area": "uji",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "伊藤久右衛門 本店"
     },
     {
      "id": "x-kitsune",
@@ -8908,7 +8917,8 @@
       }
      ],
      "area": "uji",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Fushimi Inari Taisha"
     },
     {
      "id": "x-ujigami",
@@ -9001,7 +9011,8 @@
       }
      ],
      "area": "uji",
-     "kind": "see"
+     "kind": "see",
+     "map": "Gekkeikan Okura Sake Museum"
     }
    ]
   },
@@ -9040,7 +9051,8 @@
        "bg": "#726257"
       }
      ],
-     "kind": "see"
+     "kind": "see",
+     "map": "Tsutenkaku"
     },
     {
      "id": "x-denden",
@@ -9064,7 +9076,8 @@
       }
      ],
      "area": "shinsekai",
-     "kind": "shop"
+     "kind": "shop",
+     "map": "Den Den Town Osaka"
     },
     {
      "id": "x-harukas",
@@ -9081,7 +9094,8 @@
       }
      ],
      "area": "shinsekai",
-     "kind": "see"
+     "kind": "see",
+     "map": "Harukas 300"
     },
     {
      "id": "x-shitennoji",
@@ -9112,7 +9126,8 @@
       }
      ],
      "area": "shinsekai",
-     "kind": "see"
+     "kind": "see",
+     "map": "四天王寺"
     }
    ]
   }

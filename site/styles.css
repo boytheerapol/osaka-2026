@@ -366,14 +366,19 @@ body.home main{max-width:none;padding:0}
 .ab-in .chip{background:rgba(255,252,246,.92);color:#1b2033;font-size:12px}
 @media(min-width:720px){.abanner{margin:40px 0 0;border-radius:20px;height:230px}}
 .rows{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
-.row-it{display:flex;align-items:center;gap:14px;padding:12px 0;border:0;border-bottom:1px solid var(--line-2);background:none;width:100%}
+.row-wrap{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line-2)}
+.row-it{flex:1;min-width:0;display:flex;align-items:center;gap:14px;padding:12px 0;border:0;background:none}
+.pin{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;color:var(--blue);background:var(--card)}
+.pin svg{width:20px;height:20px}
+.pin:hover{background:var(--gold-soft)}
+.route{display:flex;width:100%;margin-top:14px;min-height:48px;gap:8px}
+.route svg,.btn-map svg{width:18px;height:18px}
 .row-it .ph{width:76px;height:76px;border-radius:12px;aspect-ratio:auto;flex:none}
 .row-it .tb{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
 .row-it small{font-size:11.5px;letter-spacing:.08em;font-weight:600;color:var(--gold)}
 .row-it small.see{color:var(--blue)}
 .row-it b{font-family:var(--serif);font-size:17px;font-weight:600;line-height:1.35}
 .row-it .tb>span{font-size:13.5px;color:var(--mute);line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.row-it>svg{flex:none;width:18px;height:18px;color:var(--line-2)}
 .row-it:hover b{color:var(--red)}
 @media(min-width:900px){.rows{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}}
 
