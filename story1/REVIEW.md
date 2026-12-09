@@ -1,10 +1,10 @@
 # story1 review: Osaka 2026 cartoon video
 
-Full cut: 260 s (4:20), 1080x1920, 23 scenes, Shika voice (Achernar), BGM, photo polaroids. Final loudness -14 LUFS.
+Full cut: 257 s (4:17), 1080x1920, 22 scenes, Shika voice (Achernar), BGM, photo polaroids. Final loudness -14 LUFS.
 
 ## Checked
 - `hyperframes check`: 0 errors. Layout/contrast checks pass except the warnings below.
-- Snapshots of the pilot scenes, scene 11, scene 16 and the credits.
+- Snapshots of the pilot scenes, scene 11 and scene 16.
 - Loudness measured on the render, then normalised to -14 LUFS.
 
 ## Defects found by Boy (full-video review) and fixes
@@ -18,7 +18,6 @@ Both were confirmed on snapshots after the fix. Not re-watched in motion.
 ## Known warnings (left as is)
 - Safe-zone: sign text "ほんもの!" (scenes 9, 11) and the Gion caption in scene 13.
 - Low contrast on the "Meriken Park & Harborland" caption.
-- Credit lines in scene 23 are small and some may be hard to read on a phone.
 
 ## Not checked
 - Music loop seams and the Christmas-bed switch at 190 s (listened to nobody yet).

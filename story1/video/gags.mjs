@@ -88,9 +88,7 @@ const G = {
 22: `// The suitcase rattles, then Shika pops out of it with an armful of souvenirs; the QR code pulses.
     tl.to(S.$("prop0"), { rotation: 5, svgOrigin: pf(0), duration: 0.08, yoyo: true, repeat: 9, ease: "none" }, 0.1);
     tl.to(sh, { y: -50, duration: 0.2, yoyo: true, repeat: 1, ease: "power2.out" }, T.enter + 0.4);
-    tl.fromTo(S.$("prop1"), { scale: 1 }, { scale: 1.12, svgOrigin: pf(1), duration: 0.5, yoyo: true, repeat: 15, ease: "sine.inOut" }, 3);`,
-23: `// Credits: Shika munches her bun in the corner.
-    tl.to(sh, { y: -5, duration: 0.3, yoyo: true, repeat: 8, ease: "sine.inOut" }, 0.5);`
+    tl.fromTo(S.$("prop1"), { scale: 1 }, { scale: 1.12, svgOrigin: pf(1), duration: 0.5, yoyo: true, repeat: 15, ease: "sine.inOut" }, 3);`
 };
 for (const [n, code] of Object.entries(G)) {
   const f = 'compositions/s' + String(n).padStart(2, '0') + '.html';
