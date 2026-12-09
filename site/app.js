@@ -339,14 +339,20 @@
     </article>`;
   }
   const jumpBar = (links) => `<nav class="jump" aria-label="ไปยังหมวด">${links.map(([id, label]) => `<button type="button" data-jump="${esc(id)}">${esc(label)}</button>`).join("")}</nav>`;
+  // Map links search by place name, so no coordinates are needed. "map" in source/day_meta.json overrides the
+  // default (Japanese name + area) where Google showed a list instead of one place; each was checked by hand.
+  const mapQ = (it, a) => it.map || [it.jp || it.name, a?.jp || (it.area || "").split(" · ")[0]].filter(Boolean).join(" ");
+  const mapOne = (it, a) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQ(it, a))}`;
+  const mapBtn2 = (it, a) => `<p class="sheet-go"><a class="btn btn-sm btn-map" href="${esc(mapOne(it, a))}" target="_blank" rel="noopener">${ico("pin")} เปิดแผนที่</a></p>`;
+  const pinLink = (it, a) => `<a class="pin" href="${esc(mapOne(it, a))}" target="_blank" rel="noopener" aria-label="เปิด ${esc(it.name)} ใน Google Maps">${ico("pin")}</a>`;
   // Photo tiles open their full story in a bottom sheet (<dialog>), so list pages stay short.
   let sheetItems = [];
   const sheetBtn = (it, eyebrow, extra = "") => `data-sheet="${sheetItems.push({ it, eyebrow, extra }) - 1}"`;
   function tile(it, eyebrow, badge = "") {
     const p = it.photos?.[0];
-    return `<button type="button" class="tile" ${sheetBtn(it, eyebrow, it.day ? `<p class="sheet-go"><a class="btn btn-sm" href="#/day/${it.day.n}">ดูในวันที่ ${it.day.n} ${ico("chev")}</a></p>` : "")}${it.day ? ` data-day="${it.day.n}"` : ""}>
+    return `<div class="tile-wrap"${it.day ? ` data-day="${it.day.n}"` : ""}><button type="button" class="tile" ${sheetBtn(it, eyebrow, mapBtn2(it) + (it.day ? `<p class="sheet-go"><a class="btn btn-sm" href="#/day/${it.day.n}">ดูในวันที่ ${it.day.n} ${ico("chev")}</a></p>` : ""))}>
       <span class="ph"${bgStyle(p)}>${pic(p)}${badge ? `<span class="badge2">${esc(badge)}</span>` : ""}</span>
-      <span class="tb"><small>${esc(eyebrow)}</small><b>${esc(it.name)}</b></span></button>`;
+      <span class="tb"><small>${esc(eyebrow)}</small><b>${esc(it.name)}</b></span></button>${pinLink(it)}</div>`;
   }
   const phead = (kick, title, lede) => `<header class="phead"><p class="kicker">${kick}</p><h1>${phrases(title)}</h1><p class="lede">${esc(lede)}</p></header>`;
   function viewEat() {
@@ -358,7 +364,7 @@
     return `${phead("กิน · 食", "ร้านอร่อยของทริปนี้", "มื้อที่จองไว้ในโปรแกรม ร้านแนะนำสำหรับมื้ออิสระ และคาเฟ่ขนมหวานตามเส้นทางที่เราไป")}
     ${jumpBar([["eat-plan", "ในโปรแกรม"], ["eat-more", "ร้านแนะนำเพิ่ม"], ["eat-cafe", "คาเฟ่ & ขนม"]])}
     <section id="eat-plan" class="psec"><div class="sec-head"><h2>ร้านในโปรแกรม</h2><span class="muted">${meals.length} มื้อ</span></div>
-      ${star ? `<button type="button" class="feat" ${sheetBtn(star, kind(star), `<p class="sheet-go"><a class="btn btn-sm" href="#/day/${star.day.n}">ดูในวันที่ ${star.day.n} ${ico("chev")}</a></p>`)}>
+      ${star ? `<button type="button" class="feat" ${sheetBtn(star, kind(star), mapBtn2(star) + `<p class="sheet-go"><a class="btn btn-sm" href="#/day/${star.day.n}">ดูในวันที่ ${star.day.n} ${ico("chev")}</a></p>`)}>
         <span class="ph"${bgStyle(star.photos?.[0])}>${pic(star.photos?.[0])}<span class="badge2 xmas">มื้อไฮไลต์ · D${star.day.n}</span></span>
         <span class="tb"><small>มื้อส่งท้ายทริป · โดทงโบริ</small><b>Kani Doraku</b><span>ร้านปูต้นตำรับใต้ป้ายปูยักษ์ เปิดมาตั้งแต่ปี 1962 ชุดกลางวันรวมเมนูปูหลายแบบไว้ในชุดเดียว</span></span></button>` : ""}
       <div class="dayfilter" role="group" aria-label="กรองตามวัน"><button type="button" data-day-filter="" aria-pressed="true">ทุกวัน</button>${mealDays.map((n) => `<button type="button" data-day-filter="${n}" aria-pressed="false">D${n}</button>`).join("")}</div>
@@ -370,15 +376,18 @@
     ${footer()}`;
   }
   const KINDS = { see: "เที่ยว", shop: "ช้อป" };
-  // Map links search by place name, so no coordinates are needed. "map" in source/day_meta.json overrides the
-  // default (Japanese name + area) where Google showed a list instead of one place; each was checked by hand.
-  const mapQ = (it, a) => it.map || `${it.jp || it.name} ${a.jp}`;
-  const mapOne = (it, a) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQ(it, a))}`;
-  // Starts at the area's first spot, not the viewer's location, so it reads right before the trip too.
-  // Google allows only 3 waypoints in mobile browsers, so the button shows only for areas of 5 spots or fewer.
-  const mapAll = (a) => {
-    const q = a.items.map((it) => encodeURIComponent(mapQ(it, a))), first = q.shift(), last = q.pop();
-    return `https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${first}&destination=${last}${q.length ? `&waypoints=${q.slice(0, 9).join("%7C")}` : ""}`;
+  // Starts at the first spot, not the viewer's location, so it reads right before the trip too.
+  const mapAll = (items, a) => {
+    const q = items.map((it) => encodeURIComponent(mapQ(it, a))), first = q.shift(), last = q.pop();
+    return `https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${first}&destination=${last}${q.length ? `&waypoints=${q.join("%7C")}` : ""}`;
+  };
+  // Google allows only 3 waypoints (5 spots) in mobile browsers: 6-spot areas get two routes, split in half
+  // or where the area's "split" (source/day_meta.json) says, e.g. Uji spots then Fushimi spots.
+  const routes = (a) => {
+    const n = a.items.length, k = a.split || 3;
+    if (n <= 5) return [[a.items, `ดูทุกจุดของ ${a.name} บนแผนที่`]];
+    if (n === 6) return [[a.items.slice(0, k), `ดูจุดที่ 1–${k} ของ ${a.name} บนแผนที่`], [a.items.slice(k), `ดูจุดที่ ${k + 1}–6 ของ ${a.name} บนแผนที่`]];
+    return [];
   };
   function viewExplore() {
     sheetItems = [];
@@ -388,11 +397,11 @@
     ${areas.map((a) => { const p = a.items[0]?.photos?.[0]; return `<section id="area-${esc(a.id)}" class="psec">
       <div class="abanner"${bgStyle(p)}>${pic(p)}<div class="ab-in"><div><h2>${esc(a.name)}</h2><p>${esc(a.jp)} · ${a.items.length} จุดแนะนำ</p></div><span class="chip">${esc(a.when)}</span></div></div>
       <p class="lede sm">${esc(a.intro)}</p>
-      <div class="rows">${a.items.map((it) => `<div class="row-wrap"><button type="button" class="row-it" ${sheetBtn(it, KINDS[it.kind] || "", `<p class="sheet-go"><a class="btn btn-sm btn-map" href="${esc(mapOne(it, a))}" target="_blank" rel="noopener">${ico("pin")} เปิดแผนที่</a></p>`)}>
+      <div class="rows">${a.items.map((it) => `<div class="row-wrap"><button type="button" class="row-it" ${sheetBtn(it, KINDS[it.kind] || "", mapBtn2(it, a))}>
         <span class="ph"${bgStyle(it.photos?.[0])}>${pic(it.photos?.[0])}</span>
         <span class="tb"><small class="${esc(it.kind)}">${esc(KINDS[it.kind] || "")}</small><b>${esc(it.name)}</b><span>${esc(it.text)}</span></span></button>
-        <a class="pin" href="${esc(mapOne(it, a))}" target="_blank" rel="noopener" aria-label="เปิด ${esc(it.name)} ใน Google Maps">${ico("pin")}</a></div>`).join("")}</div>
-      ${a.items.length <= 5 ? `<a class="btn route" href="${esc(mapAll(a))}" target="_blank" rel="noopener">${ico("pin")} ดูทุกจุดของ ${esc(a.name)} บนแผนที่</a>` : ""}
+        ${pinLink(it, a)}</div>`).join("")}</div>
+      ${routes(a).map(([items, label]) => `<a class="btn route-btn" href="${esc(mapAll(items, a))}" target="_blank" rel="noopener">${ico("pin")} ${esc(label)}</a>`).join("")}
     </section>`; }).join("")}
     ${footer()}`;
   }
@@ -401,7 +410,7 @@
     $$("[data-day-filter]").forEach((b) => b.addEventListener("click", () => {
       const n = b.dataset.dayFilter;
       $$("[data-day-filter]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      $$("#eat-plan .tile").forEach((t) => { t.hidden = !!n && t.dataset.day !== n; });
+      $$("#eat-plan .tile-wrap").forEach((t) => { t.hidden = !!n && t.dataset.day !== n; });
     }));
   }
   const sheet = $("#sheet");

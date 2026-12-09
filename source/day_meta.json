@@ -1857,7 +1857,8 @@
       }
      ],
      "meal": "ของฝาก",
-     "signature": "ซาลาเปาหมู 551 และชีสเค้กคุณลุงริคุโร"
+     "signature": "ซาลาเปาหมู 551 และชีสเค้กคุณลุงริคุโร",
+     "map": "551蓬莱 本店"
     },
     {
      "id": "d8-kani",
@@ -2486,7 +2487,8 @@
     }
    ],
    "area": "Gion · D5",
-   "signature": "พาร์เฟต์มัทฉะ"
+   "signature": "พาร์เฟต์มัทฉะ",
+   "map": "祇園辻利 祇園本店"
   },
   {
    "id": "c-tokichi",
@@ -3531,38 +3533,6 @@
      "map": "伊藤久右衛門 本店"
     },
     {
-     "id": "x-kitsune",
-     "name": "Fushimi Inari Approach",
-     "jp": "伏見稲荷 参道",
-     "text": "ถนนหน้าศาลเจ้าฟุชิมิ อินาริ ขายหน้ากากจิ้งจอก แผ่นไม้เอมะรูปจิ้งจอกที่เขียนคำขอพรเองได้ และข้าวเกรียบรูปหน้าจิ้งจอก",
-     "photos": [
-      {
-       "src": "img/x-kitsune-1.webp",
-       "caption": "อุโมงค์ประตูโทริอิที่ฟุชิมิ อินาริ",
-       "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
-       "bg": "#985137"
-      },
-      {
-       "src": "img/x-kitsune-2.webp",
-       "caption": "ทางเดินโทริอิสีแดงส้มต่อเนื่อง",
-       "credit": "Paul Vlaar · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
-       "bg": "#7b3820"
-      },
-      {
-       "src": "img/x-kitsune-3.webp",
-       "caption": "อาคารศาลเจ้าสีแดงกับผู้มาเยือน",
-       "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tamayama_Inarisha,_Fushimi_Inari-taisha,_Kyoto,_20240818_1343_4410.jpg",
-       "bg": "#7d6a59"
-      }
-     ],
-     "area": "uji",
-     "kind": "shop",
-     "map": "Fushimi Inari Taisha"
-    },
-    {
      "id": "x-ujigami",
      "name": "Ujigami Shrine",
      "jp": "宇治上神社",
@@ -3625,6 +3595,38 @@
      "kind": "see"
     },
     {
+     "id": "x-kitsune",
+     "name": "Fushimi Inari Approach",
+     "jp": "伏見稲荷 参道",
+     "text": "ถนนหน้าศาลเจ้าฟุชิมิ อินาริ ขายหน้ากากจิ้งจอก แผ่นไม้เอมะรูปจิ้งจอกที่เขียนคำขอพรเองได้ และข้าวเกรียบรูปหน้าจิ้งจอก",
+     "photos": [
+      {
+       "src": "img/x-kitsune-1.webp",
+       "caption": "อุโมงค์ประตูโทริอิที่ฟุชิมิ อินาริ",
+       "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+       "bg": "#985137"
+      },
+      {
+       "src": "img/x-kitsune-2.webp",
+       "caption": "ทางเดินโทริอิสีแดงส้มต่อเนื่อง",
+       "credit": "Paul Vlaar · CC BY-SA 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
+       "bg": "#7b3820"
+      },
+      {
+       "src": "img/x-kitsune-3.webp",
+       "caption": "อาคารศาลเจ้าสีแดงกับผู้มาเยือน",
+       "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tamayama_Inarisha,_Fushimi_Inari-taisha,_Kyoto,_20240818_1343_4410.jpg",
+       "bg": "#7d6a59"
+      }
+     ],
+     "area": "uji",
+     "kind": "shop",
+     "map": "Fushimi Inari Taisha"
+    },
+    {
      "id": "x-fushimisake",
      "name": "Fushimi Sake District",
      "jp": "伏見の酒蔵",
@@ -3656,7 +3658,8 @@
      "kind": "see",
      "map": "Gekkeikan Okura Sake Museum"
     }
-   ]
+   ],
+   "split": 4
   },
   {
    "id": "shinsekai",
