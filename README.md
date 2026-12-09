@@ -30,6 +30,8 @@ script **ไม่อ่าน** ชีต Budget, ชีต "สิ่งที
 ## รูปภาพ
 รูปใน carousel โหลดตรงจาก Wikimedia Commons (hotlink) ไม่ได้เก็บไฟล์ใน repo — เครดิตและลิงก์ต้นทางแสดงใต้รูปทุกใบ และเก็บไว้ใน `source/day_meta.json` · repo เป็น public ถ้าต้องการเอารูปออกให้ลบรายการใน `photos`
 
+เพิ่มหรือเปลี่ยนรูปใน `site/img/` แล้วให้รัน `uv run --with pillow scripts/photo_colors.py` เพื่อใส่สีพื้นระหว่างโหลด (`bg`) ให้รูปใหม่
+
 ## ดูบนเครื่อง
 ```bash
 cd site && python3 -m http.server 8000   # เปิด http://localhost:8000

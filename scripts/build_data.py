@@ -307,6 +307,7 @@ def main():
             "title": dm.get("title") or o.get("theme", sd["heading"]),
             "goTitle": o.get("theme", sd["heading"]),
             "intro": dm.get("intro", ""),
+            "tip": dm.get("tip"),
             "depart": dm.get("depart", ""),
             "places": dm.get("places", []),
             "stops": dm.get("stops", []),

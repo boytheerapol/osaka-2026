@@ -6,8 +6,16 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Osaka 2026 · Christmas in Kansai</title>
   <meta name="description" content="โปรแกรมทริป Osaka · Kyoto · Nara · Uji 19–26 ธ.ค. 2026">
-  <meta name="theme-color" content="#f5efe3" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0c1324" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" id="themeColor" content="#f5efe3">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://boytheerapol.github.io/osaka-2026/">
+  <meta property="og:title" content="Osaka 2026 · Christmas in Kansai">
+  <meta property="og:description" content="โปรแกรมทริป CHEER Holidays โอซาก้า เกียวโต นารา อุจิ 19–26 ธ.ค. 2026 · 8 วัน 7 คืน">
+  <meta property="og:image" content="https://boytheerapol.github.io/osaka-2026/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="วัดคิโยมิสึเดระยามเย็น พร้อมชื่อทริป Osaka 2026">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -22,7 +30,7 @@
 <body>
   <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
   <header class="topbar">
-    <a class="brand" id="brand" href="#/" aria-label="หน้าแรก"><span class="brand-mark" aria-hidden="true">大阪</span><span class="brand-text">Osaka <b>2026</b></span></a>
+    <a class="brand" id="brand" href="#/" aria-label="หน้าแรก"><span class="brand-mark" aria-hidden="true">大阪</span><span class="brand-text">Osaka <b>2026</b></span><span class="brand-logo" aria-hidden="true"><img class="logo-light" src="icons/cheer-logo.webp" alt="" width="240" height="179"><img class="logo-dark" src="icons/cheer-logo-dark.webp" alt="" width="240" height="179"></span></a>
     <div class="top-actions">
       <button class="mode-toggle" id="modeToggle" type="button">กลับหน้าลูกค้า</button>
       <button class="icon-btn" id="themeToggle" type="button" aria-label="สลับโหมดกลางคืน"></button>
@@ -37,6 +45,7 @@
     <a href="#/explore" data-tab="explore" data-ico="bag"><small>ช้อป/เที่ยว</small></a>
     <a href="#/guide" data-tab="guide" data-ico="book"><small>คู่มือ</small></a>
   </nav>
+  <dialog class="sheet" id="sheet" aria-label="รายละเอียด"><button class="sheet-x" type="button" data-close aria-label="ปิด">×</button><div class="sheet-body"></div></dialog>
   <script src="app.js"></script>
 </body>
 </html>
