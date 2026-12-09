@@ -1,0 +1,409 @@
+<template>
+  <style>
+    
+  @font-face { font-family: 'Kanit'; font-weight: 600; src: url('assets/fonts/Kanit-SemiBold.ttf') format('truetype'); }
+  @font-face { font-family: 'Kanit'; font-weight: 700; src: url('assets/fonts/Kanit-Bold.ttf') format('truetype'); }
+  @font-face { font-family: 'Kanit'; font-weight: 800; src: url('assets/fonts/Kanit-ExtraBold.ttf') format('truetype'); }
+  @font-face { font-family: 'Sarabun'; font-weight: 600; src: url('assets/fonts/Sarabun-SemiBold.ttf') format('truetype'); }
+
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: 'Kanit', 'Sarabun', sans-serif;
+      color: #2B1E1A;
+    }
+    .bg-layer { position: absolute; inset: 0; z-index: 1; }
+    .bg-layer svg { width: 100%; height: 100%; display: block; }
+
+    .hdr-std {
+      position: absolute; top: 174px; left: 64px; right: 64px; z-index: 12;
+      background: #FFFFFF; border: 6px solid #2B1E1A; border-radius: 30px;
+      padding: 16px 26px; text-align: center; box-shadow: 10px 10px 0 #2B1E1A;
+    }
+    .plate-pill {
+      display: inline-block; background: #E85D3F; color: #FFFFFF;
+      font-size: 30px; font-weight: 700; padding: 4px 24px; border-radius: 999px; margin-bottom: 4px;
+    }
+    .plate-title { font-size: 46px; font-weight: 800; line-height: 1.18; color: #2B1E1A; }
+
+    .hdr-ticket {
+      position: absolute; top: 174px; left: 64px; right: 64px; z-index: 12;
+      background: #FFFFFF; border: 6px solid #2B1E1A; border-radius: 24px;
+      padding: 18px 28px; display: flex; align-items: center; justify-content: space-between;
+      box-shadow: 10px 10px 0 #2B1E1A;
+    }
+    .tk-route { font-size: 48px; font-weight: 800; color: #E85D3F; line-height: 1.1; }
+    .tk-pax { font-size: 36px; font-weight: 800; color: #2B1E1A; line-height: 1.1; }
+    .tk-sub { font-size: 28px; font-weight: 600; color: #5C4942; }
+
+    .hdr-billboard {
+      position: absolute; top: 168px; left: 64px; right: 64px; z-index: 12;
+      background: #FFD447; border: 7px solid #2B1E1A; border-radius: 24px;
+      padding: 14px 24px; text-align: center; box-shadow: 12px 12px 0 #E85D3F;
+    }
+    .bb-kicker { font-size: 28px; font-weight: 800; color: #B82314; }
+    .bb-title { font-size: 40px; font-weight: 800; color: #2B1E1A; line-height: 1.16; }
+
+    .hdr-kyoto {
+      position: absolute; top: 185px; right: 48px; z-index: 14;
+      background: #FFF9EF; border: 6px solid #8B2E1B; border-radius: 18px;
+      padding: 24px 16px; writing-mode: vertical-rl; font-size: 38px; font-weight: 800;
+      color: #8B2E1B; box-shadow: 8px 8px 0 #2B1E1A; letter-spacing: 0.08em;
+    }
+
+    .pol-stage {
+      position: absolute; top: 370px; left: 0; right: 0; height: 650px; z-index: 15;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .pol-stage-d3 {
+      position: absolute; top: 342px; left: 0; right: 0; height: 640px; z-index: 15;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .pol-card {
+      position: absolute; width: 720px; background: #FFFDF8;
+      border: 7px solid #2B1E1A; border-radius: 18px; padding: 22px 22px 26px;
+      box-shadow: 16px 18px 0 rgba(43, 30, 26, 0.25);
+    }
+    .pol-ticket { border-style: dashed; border-radius: 30px; }
+    .pol-kyoto { width: 670px; margin-right: 110px; border: 8px solid #8B2E1B; background: #FFF8EA; }
+    .pol-snow { border: 8px solid #2B4C7E; border-radius: 34px; box-shadow: 0 0 0 12px rgba(255,255,255,0.82), 18px 20px 0 rgba(43,30,26,0.28); }
+    .pol-pack { border: 8px solid #2B1E1A; box-shadow: 14px 14px 0 #E85D3F; }
+    .pol-string::before {
+      content: ''; position: absolute; top: -46px; left: 50%; margin-left: -22px;
+      width: 44px; height: 62px; background: #E85D3F; border: 6px solid #2B1E1A; border-radius: 8px;
+    }
+    .pol-tape {
+      position: absolute; top: -26px; left: 50%; margin-left: -88px;
+      width: 176px; height: 46px; background: rgba(255, 210, 115, 0.9);
+      border: 4px solid rgba(43, 30, 26, 0.45); border-radius: 6px;
+    }
+    .pol-badge {
+      position: absolute; top: 36px; right: 36px; background: #2B1E1A; color: #FFFFFF;
+      font-size: 28px; font-weight: 700; padding: 4px 18px; border-radius: 999px; z-index: 4;
+    }
+    .pol-img {
+      width: 100%; height: 420px; object-fit: cover;
+      border: 5px solid #2B1E1A; border-radius: 10px; display: block;
+    }
+    .pol-name { font-size: 40px; font-weight: 800; text-align: center; margin-top: 14px; line-height: 1.18; color: #2B1E1A; }
+    .pol-sub { font-family: 'Sarabun', sans-serif; font-size: 30px; font-weight: 600; text-align: center; color: #5C4942; margin-top: 4px; }
+
+    /* Day 4 Split Screen */
+    .split-wrap {
+      position: absolute; top: 360px; left: 42px; right: 42px; height: 1000px; z-index: 15;
+      display: flex; flex-direction: column; gap: 24px;
+    }
+    .split-half {
+      flex: 1; border: 7px solid #2B1E1A; border-radius: 36px; padding: 24px 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; position: relative;
+    }
+    .split-top { background: linear-gradient(135deg, #FFDAD4 0%, #FFF0ED 100%); }
+    .split-bot { background: linear-gradient(135deg, #FFF1C2 0%, #FFF9E6 100%); }
+    .split-info { flex: 1; }
+    .sp-tag { display: inline-block; font-size: 28px; font-weight: 800; padding: 4px 16px; border-radius: 999px; margin-bottom: 6px; }
+    .sp-red { background: #E85D3F; color: #FFF; }
+    .sp-gold { background: #D98A00; color: #FFF; }
+    .sp-h { font-size: 40px; font-weight: 800; line-height: 1.15; margin-bottom: 8px; color: #2B1E1A; }
+    .split-vs {
+      position: absolute; left: 50%; top: 50%; margin-left: -135px; margin-top: -32px;
+      width: 270px; text-align: center; z-index: 25; background: #E85D3F; color: #FFF;
+      border: 6px solid #2B1E1A; border-radius: 999px; padding: 8px 20px; font-size: 32px; font-weight: 800;
+      box-shadow: 6px 6px 0 #2B1E1A;
+    }
+    .mini-pol-stack { position: relative; width: 450px; height: 390px; flex-shrink: 0; }
+    .mini-pol {
+      position: relative; width: 450px; background: #FFFDF8; border: 6px solid #2B1E1A;
+      border-radius: 16px; padding: 14px 14px 16px; box-shadow: 10px 10px 0 rgba(43,30,26,0.22); flex-shrink: 0;
+    }
+    .mini-pol-stack .mini-pol { position: absolute; inset: 0; }
+    .mini-pol img { width: 100%; height: 250px; object-fit: cover; border: 4px solid #2B1E1A; border-radius: 8px; display: block; }
+    .mp-name { font-size: 32px; font-weight: 800; text-align: center; margin-top: 8px; line-height: 1.15; }
+    .mp-sub { font-family: 'Sarabun', sans-serif; font-size: 24px; font-weight: 600; text-align: center; color: #5C4942; margin-top: 2px; }
+    .reunion-wrap {
+      position: absolute; top: 440px; left: 0; right: 0; height: 760px; z-index: 18;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .fg-stage { position: absolute; top: 1020px; left: 0; right: 0; height: 395px; z-index: 14; }
+    .fg-stage-d3 { position: absolute; top: 1068px; left: 0; right: 0; height: 365px; z-index: 14; }
+
+    .cap-stage {
+      position: absolute; top: 1425px; left: 52px; right: 52px; height: 155px; z-index: 22;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .cap-pill {
+      position: absolute; max-width: 970px; background: rgba(43, 30, 26, 0.92); color: #FFFFFF;
+      border: 5px solid #FFFFFF; border-radius: 26px; padding: 14px 30px;
+      font-size: 35px; font-weight: 700; line-height: 1.3; text-align: center;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    .flash-overlay { position: absolute; inset: 0; background: #FFFFFF; opacity: 0; z-index: 30; pointer-events: none; }
+
+    .bridge-overlay {
+      position: absolute; inset: 0; background: #FFF6E5; z-index: 35; opacity: 0;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .bridge-plate-wrap { width: 100%; display: flex; flex-direction: column; align-items: center; }
+    .bridge-cloche {
+      width: 560px; height: 280px; background: linear-gradient(180deg, #F5F7FA 0%, #D9E2EC 100%);
+      border: 10px solid #2B1E1A; border-radius: 280px 280px 18px 18px; margin-bottom: -14px;
+      box-shadow: inset -28px 0 0 rgba(0,0,0,0.08);
+    }
+    .bridge-plate {
+      background: #E85D3F; color: #FFFFFF; border: 10px solid #2B1E1A; border-radius: 999px;
+      padding: 20px 64px; font-size: 48px; font-weight: 800; box-shadow: 0 14px 0 #2B1E1A; z-index: 2;
+    }
+    .bridge-belt {
+      width: 100%; height: 96px; margin-top: 22px;
+      background: repeating-linear-gradient(90deg, #D69F6C 0 80px, #C48A55 80px 160px);
+      border-top: 10px solid #2B1E1A; border-bottom: 10px solid #2B1E1A;
+    }
+  </style>
+
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+    <div class="bg-layer" data-layout-ignore><svg viewBox="0 0 1080 1920" preserveAspectRatio="none">
+          <rect width="1080" height="1920" fill="#F9EEDC"/>
+          <rect x="36" y="36" width="1008" height="1848" rx="50" fill="none" stroke="#C8553D" stroke-width="12" stroke-dasharray="48 18" opacity="0.55"/>
+          <circle cx="260" cy="460" r="150" fill="#F4A261" opacity="0.42"/>
+          <g stroke="#D9C3A9" stroke-width="5" opacity="0.48">
+            <line x1="0" y1="700" x2="1080" y2="700"/><line x1="0" y1="1180" x2="1080" y2="1180"/>
+            <line x1="360" y1="0" x2="360" y2="1920"/><line x1="720" y1="0" x2="720" y2="1920"/>
+          </g>
+        </svg></div>
+    
+        <div id="s05-hdr" class="hdr-kyoto">จานที่ ๕ · เกียวโตเมืองเก่า</div>
+    <div class="pol-stage"><div id="s05-pol-0" class="pol-card pol-kyoto">
+                  <div class="pol-tape"></div>
+                  <div class="pol-badge">1 / 7</div>
+                  <img class="pol-img" src="assets/photos/d5-kiyomizu-1.webp" alt="Kiyomizu-dera"/>
+                  <div class="pol-name">Kiyomizu-dera</div>
+                  <div class="pol-sub">10:20 · เวทีไม้ของวัดคิโยมิสึ</div>
+                </div>
+<div id="s05-pol-1" class="pol-card pol-kyoto">
+                  <div class="pol-tape"></div>
+                  <div class="pol-badge">2 / 7</div>
+                  <img class="pol-img" src="assets/photos/d5-otowa-1.webp" alt="Otowa Saryo"/>
+                  <div class="pol-name">Otowa Saryo</div>
+                  <div class="pol-sub">11:35 · ชุดโซบะกับเทมปุระและเครื่องเคียง</div>
+                </div>
+<div id="s05-pol-2" class="pol-card pol-kyoto">
+                  <div class="pol-tape"></div>
+                  <div class="pol-badge">3 / 7</div>
+                  <img class="pol-img" src="assets/photos/d5-sannenzaka-1.webp" alt="Sannenzaka & Ninenzaka"/>
+                  <div class="pol-name">Sannenzaka & Ninenzaka</div>
+                  <div class="pol-sub">13:00 · ถนนซันเน็นซากะร้านไม้เก่า</div>
+                </div>
+<div id="s05-pol-3" class="pol-card pol-kyoto">
+                  <div class="pol-tape"></div>
+                  <div class="pol-badge">4 / 7</div>
+                  <img class="pol-img" src="assets/photos/d5-yasaka-1.webp" alt="Yasaka Pagoda & Shrine"/>
+                  <div class="pol-name">Yasaka Pagoda & Shrine</div>
+                  <div class="pol-sub">14:10 · เจดีย์ยาซากะมองจากถนนยาซากะโดริ</div>
+                </div>
+<div id="s05-pol-4" class="pol-card pol-kyoto">
+                  <div class="pol-tape"></div>
+                  <div class="pol-badge">5 / 7</div>
+                  <img class="pol-img" src="assets/photos/d5-nishiki-2.webp" alt="Nishiki Market"/>
+                  <div class="pol-name">Nishiki Market</div>
+                  <div class="pol-sub">15:10 · ตลาดนิชิกิกับโคมไฟและร้านอาหาร</div>
+                </div>
+<div id="s05-pol-5" class="pol-card pol-kyoto">
+                  <div class="pol-tape"></div>
+                  <div class="pol-badge">6 / 7</div>
+                  <img class="pol-img" src="assets/photos/d5-gion-1.webp" alt="กิออน: Hanamikoji"/>
+                  <div class="pol-name">กิออน: Hanamikoji</div>
+                  <div class="pol-sub">17:00 · โคมแดงและบ้านไม้ย่านกิออนยามค่ำ</div>
+                </div>
+<div id="s05-pol-6" class="pol-card pol-kyoto">
+                  <div class="pol-tape"></div>
+                  <div class="pol-badge">7 / 7</div>
+                  <img class="pol-img" src="assets/photos/d5-hokusai-1.webp" alt="Nikuju Hokusai"/>
+                  <div class="pol-name">Nikuju Hokusai</div>
+                  <div class="pol-sub">18:15 · เนื้อวากิวในกล่องจูบาโกะสีดำ</div>
+                </div></div>
+    <div id="s05-fg" class="fg-stage" data-layout-ignore><svg viewBox="0 0 1080 480" style="width:100%;height:100%;">
+          <g transform="translate(210,270) scale(2.8)">
+            <path d="M-26 24 L26 24 L18 8 L-18 8 Z M-30 4 L30 4 L20 -12 L-20 -12 Z M-22 -16 L22 -16 L0 -38 Z" fill="#C8553D" stroke="#2B1E1A" stroke-width="3.5"/>
+            <line x1="0" y1="-38" x2="0" y2="-50" stroke="#2B1E1A" stroke-width="3.5"/>
+          </g>
+          
+    <g id="s05-tako-rig" transform="translate(540,295) scale(2.8)">
+      <ellipse cx="0" cy="37" rx="34" ry="8" fill="rgba(43,30,26,0.16)"/>
+      <g id="s05-tako-body">
+        <ellipse cx="-14" cy="33" rx="8.5" ry="5.5" fill="#f3c184" stroke="#2B1E1A" stroke-width="3.5"/>
+        <ellipse cx="14" cy="33" rx="8.5" ry="5.5" fill="#f3c184" stroke="#2B1E1A" stroke-width="3.5"/>
+        <g id="s05-tako-arm-l">
+          <path d="M-32 4 Q-46 -8 -40 -20" fill="none" stroke="#2B1E1A" stroke-width="8.5" stroke-linecap="round"/>
+          <path d="M-32 4 Q-46 -8 -40 -20" fill="none" stroke="#f7cf97" stroke-width="3.8" stroke-linecap="round"/>
+        </g>
+        <g id="s05-tako-arm-r">
+          <path d="M32 4 Q48 -10 42 -24" fill="none" stroke="#2B1E1A" stroke-width="8.5" stroke-linecap="round"/>
+          <path d="M32 4 Q48 -10 42 -24" fill="none" stroke="#f7cf97" stroke-width="3.8" stroke-linecap="round"/>
+        </g>
+        <circle cx="0" cy="0" r="36" fill="#f7cf97" stroke="#2B1E1A" stroke-width="4.5"/>
+        <path d="M-32 -14 Q-18 -35 0 -36 Q18 -35 32 -14 Q22 -8 14 -14 Q5 -6 -4 -14 Q-15 -7 -22 -14 Z" fill="#8b4513" stroke="#2B1E1A" stroke-width="3.5"/>
+        <path d="M-20 -20 Q-14 -26 -8 -19 T4 -20 T16 -19" fill="none" stroke="#fff7d6" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-35 -11 Q0 -19 35 -11 L34 -3 Q0 -11 -34 -3 Z" fill="#ffffff" stroke="#2B1E1A" stroke-width="3"/>
+        <circle cx="29" cy="-12" r="5" fill="#e85d3f" stroke="#2B1E1A" stroke-width="2.5"/>
+        <path d="M33 -14 L46 -21 L42 -10 Z" fill="#ffffff" stroke="#2B1E1A" stroke-width="2.5"/>
+        <ellipse cx="-21" cy="5" rx="6" ry="3.5" fill="#ff9aa2" opacity="0.78"/>
+        <ellipse cx="21" cy="5" rx="6" ry="3.5" fill="#ff9aa2" opacity="0.78"/>
+        <circle cx="-13" cy="-3" r="4.2" fill="#2B1E1A"/><circle cx="13" cy="-3" r="4.2" fill="#2B1E1A"/><circle cx="-14.5" cy="-4.5" r="1.5" fill="#fff"/><circle cx="11.5" cy="-4.5" r="1.5" fill="#fff"/>
+        <ellipse id="s05-tako-mouth" cx="0" cy="10" rx="7" ry="4.5" fill="#e85d3f" stroke="#2B1E1A" stroke-width="3"/>
+      </g>
+    </g>
+          
+    <g id="s05-b1" transform="translate(820,310) scale(2.3)">
+      <ellipse cx="0" cy="30" rx="22" ry="6" fill="rgba(43,30,26,0.14)"/>
+      <rect x="-24" y="-24" width="48" height="52" rx="24" fill="#FFF1CC" stroke="#2B1E1A" stroke-width="4.5"/>
+      <circle cx="-9" cy="-4" r="3.2" fill="#2B1E1A"/><circle cx="9" cy="-4" r="3.2" fill="#2B1E1A"/>
+      <ellipse cx="-15" cy="2" rx="4.5" ry="2.5" fill="#ff9aa2" opacity="0.7"/>
+      <ellipse cx="15" cy="2" rx="4.5" ry="2.5" fill="#ff9aa2" opacity="0.7"/>
+      <path d="M-5 3 Q0 8 5 3" fill="none" stroke="#2B1E1A" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="-9" cy="-4" r="7" fill="rgba(255,255,255,0.48)" stroke="#2B1E1A" stroke-width="2.5"/><circle cx="9" cy="-4" r="7" fill="rgba(255,255,255,0.48)" stroke="#2B1E1A" stroke-width="2.5"/><line x1="-2" y1="-4" x2="2" y2="-4" stroke="#2B1E1A" stroke-width="2.5"/>
+    </g>
+        </svg></div>
+    <div class="cap-stage"><div id="s05-cap-0" class="cap-pill" data-layout-allow-caption-zone>จานที่ 5 วาร์ปสู่เกียวโตเมืองเก่า!<br/>เริ่มเช้าสดใสที่วัดน้ำใส Kiyomizu-dera</div>
+<div id="s05-cap-1" class="cap-pill" data-layout-allow-caption-zone>ทานโซบะและเทมปุระกรอบอร่อย<br/>ที่ร้าน Otowa Saryo</div>
+<div id="s05-cap-2" class="cap-pill" data-layout-allow-caption-zone>เดินถนนไม้เก่า Sannenzaka & Ninenzaka<br/>แวะจิบกาแฟสไตล์เสื่อทาทามิ</div>
+<div id="s05-cap-3" class="cap-pill" data-layout-allow-caption-zone>ถ่ายรูปมุมมหาชนเจดีย์ Yasaka<br/>และแวะศาลเจ้ายาซากะ</div>
+<div id="s05-cap-4" class="cap-pill" data-layout-allow-caption-zone>ตะลุยชิมของอร่อยตลาด Nishiki<br/>และแวะช้อปที่ Kyoto Takashimaya</div>
+<div id="s05-cap-5" class="cap-pill" data-layout-allow-caption-zone>ยามเย็นเดินชิลโคมแดงบ้านไม้โบราณ<br/>ย่านกิออน Hanamikoji</div>
+<div id="s05-cap-6" class="cap-pill" data-layout-allow-caption-zone>ปิดท้ายมื้อค่ำข้าวหน้าเนื้อวากิว<br/>ในกล่องจูบาโกะที่ Nikuju Hokusai!</div></div>
+    <div id="s05-flash" class="flash-overlay" data-layout-ignore></div>
+    
+        <div id="s05-bridge" class="bridge-overlay" data-layout-ignore>
+          <div class="bridge-plate-wrap">
+            <div id="s05-cloche" class="bridge-cloche"></div>
+            <div class="bridge-plate">จานที่ ๕ · พุธ 23 ธ.ค.</div>
+            <div class="bridge-belt"></div>
+          </div>
+        </div>
+  </div>
+
+  <script>
+    (function() {
+      const tl = gsap.timeline({ paused: true });
+      const dur = 34.000;
+      const speakWindows = [[1.25, 7.88], [7.88, 11.15], [11.15, 18.05], [18.05, 21.03], [21.03, 25.33], [25.33, 28.38], [28.38, 33.45]];
+
+      tl.fromTo("#s05-hdr",
+        { opacity: 0, y: -45, scale: 0.92 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(1.5)" },
+        1.100
+      );
+
+      
+        tl.fromTo("#s05-bridge", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.50 }, 0);
+        tl.fromTo("#s05-cloche", { y: 0, rotation: 0, opacity: 1 }, { y: -420, rotation: -18, opacity: 0, duration: 0.45, ease: "back.in(1.4)" }, 0.32);
+        tl.to("#s05-bridge", { y: 950, opacity: 0, duration: 0.42, ease: "power3.in" }, 0.78);
+        
+      gsap.set("#s05-pol-0", { opacity: 0, scale: 0.68, y: 45, rotation: -7 });
+tl.fromTo("#s05-pol-0", { opacity: 0, scale: 0.68, y: 45, rotation: -7 }, { opacity: 1, scale: 1, y: 0, rotation: -2.2, duration: 0.36, ease: "back.out(1.65)" }, 1.250);
+tl.fromTo("#s05-flash", { opacity: 0.50 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 1.250);
+tl.to("#s05-pol-0", { opacity: 0, scale: 0.88, y: -26, duration: 0.16, ease: "power2.in" }, 7.730);
+gsap.set("#s05-pol-1", { opacity: 0, scale: 0.68, y: 45, rotation: 7 });
+tl.fromTo("#s05-pol-1", { opacity: 0, scale: 0.68, y: 45, rotation: 7 }, { opacity: 1, scale: 1, y: 0, rotation: 2.2, duration: 0.36, ease: "back.out(1.65)" }, 7.880);
+tl.fromTo("#s05-flash", { opacity: 0.50 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 7.880);
+tl.to("#s05-pol-1", { opacity: 0, scale: 0.88, y: -26, duration: 0.16, ease: "power2.in" }, 11.000);
+gsap.set("#s05-pol-2", { opacity: 0, scale: 0.68, y: 45, rotation: -7 });
+tl.fromTo("#s05-pol-2", { opacity: 0, scale: 0.68, y: 45, rotation: -7 }, { opacity: 1, scale: 1, y: 0, rotation: -2.2, duration: 0.36, ease: "back.out(1.65)" }, 11.150);
+tl.fromTo("#s05-flash", { opacity: 0.50 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 11.150);
+tl.to("#s05-pol-2", { opacity: 0, scale: 0.88, y: -26, duration: 0.16, ease: "power2.in" }, 17.900);
+gsap.set("#s05-pol-3", { opacity: 0, scale: 0.68, y: 45, rotation: 7 });
+tl.fromTo("#s05-pol-3", { opacity: 0, scale: 0.68, y: 45, rotation: 7 }, { opacity: 1, scale: 1, y: 0, rotation: 2.2, duration: 0.36, ease: "back.out(1.65)" }, 18.050);
+tl.fromTo("#s05-flash", { opacity: 0.50 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 18.050);
+tl.to("#s05-pol-3", { opacity: 0, scale: 0.88, y: -26, duration: 0.16, ease: "power2.in" }, 20.880);
+gsap.set("#s05-pol-4", { opacity: 0, scale: 0.68, y: 45, rotation: -7 });
+tl.fromTo("#s05-pol-4", { opacity: 0, scale: 0.68, y: 45, rotation: -7 }, { opacity: 1, scale: 1, y: 0, rotation: -2.2, duration: 0.36, ease: "back.out(1.65)" }, 21.030);
+tl.fromTo("#s05-flash", { opacity: 0.50 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 21.030);
+tl.to("#s05-pol-4", { opacity: 0, scale: 0.88, y: -26, duration: 0.16, ease: "power2.in" }, 25.180);
+gsap.set("#s05-pol-5", { opacity: 0, scale: 0.68, y: 45, rotation: 7 });
+tl.fromTo("#s05-pol-5", { opacity: 0, scale: 0.68, y: 45, rotation: 7 }, { opacity: 1, scale: 1, y: 0, rotation: 2.2, duration: 0.36, ease: "back.out(1.65)" }, 25.330);
+tl.fromTo("#s05-flash", { opacity: 0.50 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 25.330);
+tl.to("#s05-pol-5", { opacity: 0, scale: 0.88, y: -26, duration: 0.16, ease: "power2.in" }, 28.230);
+gsap.set("#s05-pol-6", { opacity: 0, scale: 0.68, y: 45, rotation: -7 });
+tl.fromTo("#s05-pol-6", { opacity: 0, scale: 0.68, y: 45, rotation: -7 }, { opacity: 1, scale: 1, y: 0, rotation: -2.2, duration: 0.36, ease: "back.out(1.65)" }, 28.380);
+tl.fromTo("#s05-flash", { opacity: 0.50 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 28.380);
+      gsap.set("#s05-cap-0", { opacity: 0, y: 16 });
+tl.fromTo("#s05-cap-0", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out" }, 1.250);
+tl.to("#s05-cap-0", { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, 7.780);
+gsap.set("#s05-cap-1", { opacity: 0, y: 16 });
+tl.fromTo("#s05-cap-1", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out" }, 7.880);
+tl.to("#s05-cap-1", { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, 11.050);
+gsap.set("#s05-cap-2", { opacity: 0, y: 16 });
+tl.fromTo("#s05-cap-2", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out" }, 11.150);
+tl.to("#s05-cap-2", { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, 17.950);
+gsap.set("#s05-cap-3", { opacity: 0, y: 16 });
+tl.fromTo("#s05-cap-3", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out" }, 18.050);
+tl.to("#s05-cap-3", { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, 20.930);
+gsap.set("#s05-cap-4", { opacity: 0, y: 16 });
+tl.fromTo("#s05-cap-4", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out" }, 21.030);
+tl.to("#s05-cap-4", { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, 25.230);
+gsap.set("#s05-cap-5", { opacity: 0, y: 16 });
+tl.fromTo("#s05-cap-5", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out" }, 25.330);
+tl.to("#s05-cap-5", { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, 28.280);
+gsap.set("#s05-cap-6", { opacity: 0, y: 16 });
+tl.fromTo("#s05-cap-6", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out" }, 28.380);
+
+      const proxy = { t: 0 };
+      const takoBody = document.getElementById("s05-tako-body");
+      const takoMouth = document.getElementById("s05-tako-mouth");
+      const takoArmR = document.getElementById("s05-tako-arm-r");
+
+      tl.to(proxy, {
+        t: dur,
+        duration: dur,
+        ease: "none",
+        onUpdate: () => {
+          const t = proxy.t;
+          const step = Math.floor(t * 12);
+          const jx = ((step * 7) % 3 - 1) * 1.4;
+          const jy = ((step * 11) % 3 - 1) * 1.4;
+
+          if (takoBody) {
+            const beat = Math.abs(Math.sin(t * Math.PI * 2));
+            const sy = 0.95 + beat * 0.08;
+            const sx = 1.04 - beat * 0.06;
+            const bounceY = -beat * 14 + jy;
+            takoBody.setAttribute("transform", `translate(${jx.toFixed(1)},${bounceY.toFixed(1)}) scale(${sx.toFixed(3)},${sy.toFixed(3)})`);
+          }
+          if (takoMouth) {
+            let speaking = false;
+            for (let i = 0; i < speakWindows.length; i++) {
+              if (t >= speakWindows[i][0] && t <= speakWindows[i][1]) { speaking = true; break; }
+            }
+            const open = speaking ? (2.5 + Math.abs(Math.sin(t * 22)) * 6.5) : 2.2;
+            takoMouth.setAttribute("ry", open.toFixed(1));
+          }
+          if (takoArmR) {
+            const wave = Math.sin(t * 8) * 12;
+            takoArmR.setAttribute("transform", `rotate(${wave.toFixed(1)} 32 4)`);
+          }
+          const deerHead = document.getElementById("s02-deer-head");
+          if (deerHead) {
+            const bow = Math.max(0, Math.sin(t * 3.5)) * 22;
+            deerHead.setAttribute("transform", `rotate(${bow.toFixed(1)} 10 0)`);
+          }
+          const clawL = document.getElementById("s03-claw-l");
+          const clawR = document.getElementById("s03-claw-r");
+          if (clawL && clawR) {
+            const w = Math.sin(t * 7) * 14;
+            clawL.setAttribute("transform", `rotate(${w.toFixed(1)} -30 -10)`);
+            clawR.setAttribute("transform", `rotate(${(-w).toFixed(1)} 30 -10)`);
+          }
+          const cake = document.getElementById("s08-cake");
+          if (cake) {
+            const jig = Math.sin(t * 10) * 0.08;
+            cake.setAttribute("transform", `translate(760,290) scale(${(2.7 * (1 + jig)).toFixed(3)},${(2.7 * (1 - jig)).toFixed(3)})`);
+          }
+        }
+      }, 0);
+
+      tl.to({}, { duration: 0.01 }, dur - 0.01);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

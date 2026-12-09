@@ -1,0 +1,23 @@
+# Rendered video outputs (large binaries; re-render via `hyperframes render`)
+*.mp4
+*.mov
+*.webm
+
+# HyperFrames local cache, snapshots, and check reports
+.hyperframes/
+
+# Temporary/intermediate audio & regenerable synthesized BGM/SFX
+# (Re-run `python3 scripts/generate_audio_fx.py` to recreate bgm/ and sfx/)
+assets/audio/vo/beats/
+assets/audio/bgm/
+assets/audio/sfx/
+*.raw.wav
+
+# Duplicated photos copied from ../site/img/ and ../site/og.jpg
+assets/photos/
+
+# Secrets & OS/Python junk
+.env
+.DS_Store
+__pycache__/
+*.pyc

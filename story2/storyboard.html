@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storyboard v2 — สายพานทริป 8 จานเด็ด (8 โลก 8 มุมกล้อง · story2)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #2b1e1a;
+      --ink-soft: #5c4942;
+      --bg: #fdf8f1;
+      --card: #ffffff;
+      --accent: #e85d3f;
+      --accent-soft: #ffe7df;
+      --mint: #d9f2e6;
+      --sky: #d9f0ff;
+      --gold: #fff1cc;
+      --border: #e7dcd0;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Sarabun', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    h1, h2, h3, .font-display { font-family: 'Kanit', sans-serif; margin: 0; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(253, 248, 241, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--border);
+      padding: 12px 20px;
+    }
+    .topbar-inner {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-badge {
+      background: var(--accent);
+      color: #fff;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 2px solid var(--ink);
+    }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-family: 'Kanit', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1.5px solid var(--border);
+      transition: transform 0.12s, background 0.15s;
+    }
+    .nav-links a:hover { background: var(--accent-soft); border-color: var(--accent); transform: translateY(-1px); }
+    .toggle-btn {
+      font-family: 'Kanit', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 2px solid var(--ink);
+      background: var(--gold);
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .toggle-btn.active { background: var(--ink); color: #fff; }
+
+    .container { max-width: 1300px; margin: 0 auto; padding: 28px 20px 80px; }
+
+    /* Hero & Anti-Monotony Strategy */
+    .hero {
+      background: #fff;
+      border: 3px solid var(--ink);
+      border-radius: 24px;
+      padding: 26px 30px;
+      box-shadow: 6px 6px 0 var(--ink);
+      margin-bottom: 26px;
+    }
+    .hero h1 { font-size: clamp(24px, 3.4vw, 36px); line-height: 1.2; margin-bottom: 8px; }
+    .hero p { margin: 0 0 16px; color: var(--ink-soft); font-size: 15.5px; }
+
+    .strategy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .strategy-box {
+      background: var(--bg);
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+    .strategy-box h3 { font-size: 15.5px; color: var(--accent); margin-bottom: 4px; }
+    .strategy-box p { font-size: 13.5px; margin: 0; color: var(--ink); }
+
+    .section-title {
+      font-size: 24px;
+      margin: 34px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-title .tag {
+      font-size: 13px;
+      background: var(--ink);
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    /* Overview Strip of 8 Distinct Layouts */
+    .layout-map {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+    .layout-chip {
+      background: #fff;
+      border: 2px solid var(--ink);
+      border-radius: 14px;
+      padding: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      transition: transform 0.12s;
+    }
+    .layout-chip:hover { transform: translateY(-2px); background: var(--accent-soft); }
+    .layout-chip .dnum { font-family: 'Kanit'; font-size: 12px; font-weight: 800; color: var(--accent); }
+    .layout-chip .dstyle { font-family: 'Kanit'; font-size: 14px; font-weight: 700; line-height: 1.25; margin-top: 2px; }
+    .layout-chip .ddesc { font-size: 11.5px; color: var(--ink-soft); margin-top: 3px; }
+
+    /* Scene Card */
+    .scene-card {
+      background: #fff;
+      border: 3px solid var(--ink);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 6px 6px 0 var(--ink);
+      margin-bottom: 36px;
+      display: grid;
+      grid-template-columns: 332px 1fr;
+      gap: 28px;
+      align-items: start;
+      scroll-margin-top: 84px;
+    }
+    @media (max-width: 900px) {
+      .scene-card { grid-template-columns: 1fr; }
+      .phone-wrap { margin: 0 auto; }
+    }
+
+    /* 9:16 Phone Frame */
+    .phone-wrap { width: 324px; max-width: 100%; }
+    .phone-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 28px;
+      border: 4px solid var(--ink);
+      overflow: hidden;
+      background: #bfe6ff;
+      box-shadow: 0 14px 30px rgba(43, 30, 26, 0.16);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    /* Safe zone guides */
+    .safe-overlay { display: none; position: absolute; inset: 0; pointer-events: none; z-index: 40; }
+    body.show-safe .safe-overlay { display: block; }
+    .safe-top {
+      position: absolute; top: 0; left: 0; right: 0; height: 8.75%;
+      background: rgba(232, 93, 63, 0.24); border-bottom: 1.5px dashed #e85d3f;
+      font-size: 10px; color: #9e2a12; font-weight: 700;
+      display: flex; align-items: flex-end; justify-content: center; padding-bottom: 2px;
+    }
+    .safe-bottom {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 16.5%;
+      background: rgba(232, 93, 63, 0.24); border-top: 1.5px dashed #e85d3f;
+      font-size: 10px; color: #9e2a12; font-weight: 700;
+      display: flex; align-items: flex-start; justify-content: center; padding-top: 2px;
+    }
+
+    /* Distinct Frame Layout Modifiers */
+    .bg-svg-layer {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .bg-svg-layer svg { width: 100%; height: 100%; display: block; }
+
+    /* Layout A: Standard Floating Header */
+    .screen-header {
+      position: relative;
+      z-index: 10;
+      margin: 46px 14px 0;
+      background: #fff;
+      border: 2.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 5px 10px;
+      text-align: center;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+    .screen-header .plate-tag {
+      display: inline-block; font-family: 'Kanit'; font-size: 10.5px; font-weight: 700;
+      color: #fff; background: var(--accent); padding: 1px 8px; border-radius: 999px;
+    }
+    .screen-header .day-title { font-family: 'Kanit'; font-size: 13.5px; font-weight: 700; line-height: 1.2; margin-top: 2px; }
+
+    /* Layout B: Vertical Kyoto Scroll Header (Day 5) */
+    .kyoto-vtag {
+      position: absolute;
+      top: 52px;
+      right: 12px;
+      z-index: 15;
+      background: #fff9ef;
+      border: 2.5px solid var(--ink);
+      border-radius: 8px;
+      padding: 8px 6px;
+      writing-mode: vertical-rl;
+      font-family: 'Kanit';
+      font-size: 13px;
+      font-weight: 800;
+      color: #9e2a12;
+      box-shadow: 3px 3px 0 var(--ink);
+      letter-spacing: 0.08em;
+    }
+
+    /* Layout C: Boarding Pass Header (Day 1) */
+    .ticket-header {
+      position: relative;
+      z-index: 10;
+      margin: 46px 14px 0;
+      background: #fff;
+      border: 2.5px solid var(--ink);
+      border-radius: 10px;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 3px 3px 0 var(--ink);
+      font-family: 'Kanit';
+    }
+    .ticket-code { font-size: 16px; font-weight: 800; color: var(--accent); }
+    .ticket-sub { font-size: 10.5px; color: var(--ink-soft); }
+
+    /* Layout D: Dotonbori Neon Billboard Header (Day 3) */
+    .billboard-header {
+      position: relative;
+      z-index: 10;
+      margin: 46px 14px 0;
+      background: #ffd447;
+      border: 3px solid var(--ink);
+      border-radius: 10px;
+      padding: 5px 10px;
+      text-align: center;
+      box-shadow: 4px 4px 0 #e85d3f;
+      transform: rotate(-1.5deg);
+    }
+
+    /* Polaroid Styles (4 Distinct Presentations!) */
+    .polaroid-zone {
+      position: relative;
+      z-index: 12;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 16px;
+    }
+    .polaroid-card {
+      position: relative;
+      width: 214px;
+      background: #fffdf8;
+      border: 2.5px solid var(--ink);
+      border-radius: 6px;
+      padding: 7px 7px 9px;
+      box-shadow: 5px 6px 0 rgba(43, 30, 26, 0.24);
+      transform: rotate(-2.5deg);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .polaroid-card.tilt-right { transform: rotate(2.5deg); }
+
+    /* Variant 1: Ticket Stub Polaroid (Day 1) */
+    .polaroid-card.style-ticket {
+      border-style: dashed;
+      border-radius: 12px;
+      background: #fffef9;
+      transform: rotate(1.5deg);
+    }
+    /* Variant 2: Clothesline Pin Polaroid (Day 2) */
+    .polaroid-card.style-string {
+      margin-top: 10px;
+      transform: rotate(-3.5deg);
+    }
+    .polaroid-card.style-string::before {
+      content: '';
+      position: absolute;
+      top: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 22px;
+      background: #e85d3f;
+      border: 2px solid var(--ink);
+      border-radius: 3px;
+    }
+    /* Variant 3: Kyoto Ema / Stamp Frame (Day 5) */
+    .polaroid-card.style-kyoto {
+      width: 198px;
+      margin-right: 34px;
+      border: 3px solid #8b2e1b;
+      background: #fff8ea;
+    }
+    /* Variant 4: Circular Snowglobe / Coin Polaroid (Day 6) */
+    .polaroid-card.style-snow {
+      border-radius: 14px;
+      border: 3px solid #2b4c7e;
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.8), 6px 8px 0 rgba(43, 30, 26, 0.28);
+    }
+    /* Variant 5: Suitcase Sticker Polaroid (Day 8) */
+    .polaroid-card.style-pack {
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 #e85d3f;
+      transform: rotate(3deg);
+    }
+
+    .polaroid-tape {
+      position: absolute;
+      top: -9px; left: 50%;
+      transform: translateX(-50%) rotate(-3deg);
+      width: 54px; height: 16px;
+      background: rgba(255, 210, 115, 0.88);
+      border: 1.5px solid rgba(43, 30, 26, 0.35);
+      border-radius: 2px;
+    }
+    .polaroid-img {
+      width: 100%; height: 126px; object-fit: cover;
+      border: 1.5px solid var(--ink); border-radius: 3px; display: block;
+    }
+    .polaroid-meta { margin-top: 5px; text-align: center; }
+    .polaroid-name { font-family: 'Kanit'; font-size: 12px; font-weight: 700; line-height: 1.2; }
+    .polaroid-sub { font-size: 10px; color: var(--ink-soft); margin-top: 1px; }
+    .polaroid-counter {
+      position: absolute; top: 12px; right: 12px;
+      background: var(--ink); color: #fff;
+      font-family: 'Kanit'; font-size: 10px; font-weight: 700;
+      padding: 2px 6px; border-radius: 999px;
+    }
+
+    /* Day 4 True 50/50 Split Screen */
+    .split-frame-body {
+      position: relative;
+      z-index: 12;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      margin: 44px 10px 4px;
+      gap: 6px;
+    }
+    .split-half {
+      flex: 1;
+      border: 2.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 6px 8px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .split-top { background: linear-gradient(135deg, #ffdad4 0%, #fff0ed 100%); }
+    .split-bot { background: linear-gradient(135deg, #fff1c2 0%, #fff9e6 100%); }
+    .split-vs {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 20;
+      background: var(--accent);
+      color: #fff;
+      border: 2.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-family: 'Kanit';
+      font-size: 11px;
+      font-weight: 800;
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+    .mini-pol {
+      width: 132px;
+      background: #fff;
+      border: 2px solid var(--ink);
+      border-radius: 5px;
+      padding: 4px 4px 5px;
+      box-shadow: 3px 3px 0 rgba(43,30,26,0.2);
+      flex-shrink: 0;
+    }
+    .mini-pol img { width: 100%; height: 74px; object-fit: cover; border-radius: 2px; border: 1px solid var(--ink); display: block; }
+    .mini-pol .mn { font-family: 'Kanit'; font-size: 10px; font-weight: 700; text-align: center; margin-top: 2px; line-height: 1.15; }
+
+    /* Cartoon Foreground */
+    .cartoon-stage {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 158px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .cartoon-stage svg { width: 100%; height: 100%; display: block; }
+
+    .screen-subtitle {
+      position: relative;
+      z-index: 18;
+      margin: 0 12px 54px;
+      background: rgba(43, 30, 26, 0.9);
+      color: #fff;
+      border: 2px solid #fff;
+      border-radius: 12px;
+      padding: 5px 9px;
+      font-family: 'Kanit';
+      font-size: 11px;
+      line-height: 1.3;
+      text-align: center;
+    }
+
+    .phone-controls {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-top: 10px; gap: 8px;
+    }
+    .phone-controls button {
+      flex: 1; font-family: 'Kanit'; font-size: 13px; font-weight: 600;
+      padding: 6px 10px; border-radius: 10px; border: 2px solid var(--ink);
+      background: #fff; cursor: pointer;
+    }
+    .phone-controls button:hover { background: var(--accent-soft); }
+
+    /* Right Details */
+    .scene-meta-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding-bottom: 12px; border-bottom: 2px dashed var(--border); margin-bottom: 14px;
+    }
+    .scene-title { font-size: 21px; }
+    .time-badge {
+      font-family: 'Kanit'; font-size: 13px; font-weight: 700;
+      background: var(--gold); border: 2px solid var(--ink); padding: 4px 12px; border-radius: 999px;
+    }
+
+    .visual-hook-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #e9f7ef;
+      border: 2px solid #1e6b45;
+      color: #154d32;
+      border-radius: 12px;
+      padding: 7px 12px;
+      font-family: 'Kanit';
+      font-size: 13.5px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .info-block { margin-bottom: 14px; }
+    .info-label {
+      font-family: 'Kanit'; font-size: 12.5px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent); margin-bottom: 4px;
+    }
+    .script-box {
+      background: #fff9ef; border-left: 4px solid var(--accent);
+      border-radius: 0 12px 12px 0; padding: 10px 14px; font-size: 15px; font-weight: 500;
+    }
+    .notes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+    @media (max-width: 640px) { .notes-grid { grid-template-columns: 1fr; } }
+    .note-box {
+      background: var(--bg); border: 1.5px solid var(--border);
+      border-radius: 12px; padding: 10px 12px; font-size: 13.5px;
+    }
+
+    .strip-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(142px, 1fr));
+      gap: 10px; margin-top: 8px;
+    }
+    .thumb-card {
+      background: #fffdf8; border: 2px solid var(--border); border-radius: 10px;
+      padding: 6px; cursor: pointer; text-align: left;
+      transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
+    }
+    .thumb-card:hover { transform: translateY(-2px); border-color: var(--ink); }
+    .thumb-card.active { border-color: var(--accent); background: var(--accent-soft); box-shadow: 3px 3px 0 var(--ink); }
+    .thumb-card img { width: 100%; height: 80px; object-fit: cover; border-radius: 5px; border: 1px solid rgba(43,30,26,0.25); display: block; margin-bottom: 5px; }
+    .thumb-name { font-family: 'Kanit'; font-size: 12px; font-weight: 700; line-height: 1.2; color: var(--ink); }
+    .thumb-cap { font-size: 11px; color: var(--ink-soft); line-height: 1.25; margin-top: 2px; }
+    .thumb-file { font-family: monospace; font-size: 10px; color: #8b766e; margin-top: 3px; word-break: break-all; }
+    .group-badge { display: inline-block; font-family: 'Kanit'; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-bottom: 3px; }
+    .group-kids { background: #ffd8d1; color: #9c2310; }
+    .group-adults { background: #fff0bd; color: #7a5200; }
+
+    .footer-note { text-align: center; color: var(--ink-soft); font-size: 14px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">STORYBOARD v2 · Anti-Repeat</span>
+        <strong class="font-display" style="font-size:17px;">สายพานทริป 8 จานเด็ด (8 โลก 8 มุมกล้อง)</strong>
+      </div>
+      <nav class="nav-links" id="navLinks"></nav>
+      <button class="toggle-btn" id="safeToggle">โชว์เส้น Safe Zone มือถือ</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Storyboard v2: แก้ปัญหาภาพซ้ำทุกจาน — "สายพานเป็นสะพานเชื่อม แต่ในแต่ละจานคือโลกใหม่ทั้งจอ"</h1>
+      <p>เวอร์ชันนี้ปรับโครงสร้างใหม่ทั้งหมดครับ สายพานไม้จะทำหน้าที่เป็น <strong>สะพานเปลี่ยนวันแค่ 1.5 วินาที</strong> พอเปิดฝาจาน กล้องจะ <strong>ดำดิ่งเข้าไปในจานนั้นเต็มจอ 9:16</strong> ทำให้แต่ละวันมีเลย์เอาต์ มุมกล้อง โทนสี และสไตล์การโชว์ Polaroid ไม่ซ้ำกันเลยตลอดทั้ง 8 วันครับ</p>
+
+      <div class="strategy-grid">
+        <div class="strategy-box">
+          <h3>1. สายพาน = สะพานเชื่อม ไม่แช่ค้าง</h3>
+          <p>พอเลื่อนจานใหม่เข้ามาและเปิดฝา กล้องซูมทะลุจานเข้าสู่โลกของวันนั้นเต็มจอ ทำให้พื้นที่การ์ตูนและภาพใหญ่เต็มตา ไม่โดนแถบสายพานกินที่ซ้ำๆ</p>
+        </div>
+        <div class="strategy-box">
+          <h3>2. 8 วัน 8 โครงสร้างภาพ (Zero Repeat)</h3>
+          <p>D1 ตั๋วเครื่องบิน → D2 ลิฟต์ไต่ความสูง → D3 บิลบอร์ดโดทงโบริ → D4 จอแบ่งครึ่ง USJ/Kobe → D5 ม้วนภาพเกียวโตแนวตั้ง → D6 เหรียญ 10 เยน & อุโมงค์โทริอิ → D7 ปากสิงโตยักษ์ → D8 จัดกระเป๋า Tetris</p>
+        </div>
+        <div class="strategy-box">
+          <h3>3. Polaroid 5 สไตล์ตามธีมวัน</h3>
+          <p>ไม่ใช่แค่กรอบสี่เหลี่ยมเอียงๆ แบบเดียว แต่สลับเป็น ตั๋ว Boarding Pass, หนีบบนราวเชือก, แผ่นไม้เอมะเกียวโต, กรอบสโนว์โกลบคริสต์มาส และสติกเกอร์แปะกระเป๋า</p>
+        </div>
+        <div class="strategy-box">
+          <h3>4. เปลี่ยนเวลาและอุณหภูมิสีทั้งทริป</h3>
+          <p>ฟ้าสดใส → เขียวนาราสู่พระอาทิตย์ตก → แสงไฟนีออน → แดงตัดทอง → กระดาษสาอบอุ่น → มัทฉะสู่คืนคริสต์มาสอีฟ → เรโทรเทศกาล → ยามเย็นวันกลับ</p>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title">แผนผังความต่างของทั้ง 8 วัน <span class="tag">คลิกกระโดดไปดูแต่ละวันได้เลย</span></h2>
+    <section class="layout-map" id="layoutMap"></section>
+
+    <h2 class="section-title">พรีวิวหน้าจอมือถือ 9:16 รายซีน <span class="tag">คลิกรูป Polaroid ด้านขวาเพื่อสลับดูในจอ</span></h2>
+    <div id="scenesContainer"></div>
+
+    <p class="footer-note">CHEER Holidays · Osaka 2026 (story2 v2) — 10 ซีน · 8 โครงสร้างภาพไม่ซ้ำ · 44 รูป Polaroid จริงจาก <code>site/img/</code></p>
+  </main>
+
+  <script>
+    const INK = '#2b1e1a';
+
+    function svgTako(x = 150, y = 115, scale = 1, mood = 'happy') {
+      const eyes = mood === 'shock'
+        ? `<circle cx="-13" cy="-4" r="5.5" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="-13" cy="-4" r="2" fill="${INK}"/>
+           <circle cx="13" cy="-4" r="5.5" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="13" cy="-4" r="2" fill="${INK}"/>`
+        : mood === 'sparkle'
+        ? `<path d="M-13 -10 L-11 -4 L-5 -2 L-11 0 L-13 6 L-15 0 L-21 -2 L-15 -4 Z" fill="#ffd447" stroke="${INK}" stroke-width="2"/>
+           <path d="M13 -10 L15 -4 L21 -2 L15 0 L13 6 L11 0 L5 -2 L11 -4 Z" fill="#ffd447" stroke="${INK}" stroke-width="2"/>`
+        : `<circle cx="-13" cy="-3" r="4" fill="${INK}"/><circle cx="13" cy="-3" r="4" fill="${INK}"/>
+           <circle cx="-14.5" cy="-4.5" r="1.4" fill="#fff"/><circle cx="11.5" cy="-4.5" r="1.4" fill="#fff"/>`;
+      const mouth = mood === 'shock'
+        ? `<ellipse cx="0" cy="10" rx="7" ry="9" fill="#e85d3f" stroke="${INK}" stroke-width="3"/>`
+        : `<path d="M-8 6 Q0 15 8 6" fill="none" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/>`;
+      return `
+        <g transform="translate(${x},${y}) scale(${scale})">
+          <ellipse cx="0" cy="36" rx="32" ry="7" fill="rgba(43,30,26,0.16)"/>
+          <ellipse cx="-14" cy="33" rx="8" ry="5" fill="#f3c184" stroke="${INK}" stroke-width="3.5"/>
+          <ellipse cx="14" cy="33" rx="8" ry="5" fill="#f3c184" stroke="${INK}" stroke-width="3.5"/>
+          <path d="M-32 4 Q-45 -8 -39 -18" fill="none" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>
+          <path d="M-32 4 Q-45 -8 -39 -18" fill="none" stroke="#f7cf97" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M32 4 Q46 -10 40 -22" fill="none" stroke="${INK}" stroke-width="8" stroke-linecap="round"/>
+          <path d="M32 4 Q46 -10 40 -22" fill="none" stroke="#f7cf97" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="0" cy="0" r="35" fill="#f7cf97" stroke="${INK}" stroke-width="4.5"/>
+          <path d="M-31 -14 Q-18 -34 0 -35 Q18 -34 31 -14 Q22 -8 14 -14 Q5 -6 -4 -14 Q-15 -7 -22 -14 Z" fill="#8b4513" stroke="${INK}" stroke-width="3.5"/>
+          <path d="M-20 -20 Q-14 -26 -8 -19 T4 -20 T16 -19" fill="none" stroke="#fff7d6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M-34 -11 Q0 -19 34 -11 L33 -3 Q0 -11 -33 -3 Z" fill="#ffffff" stroke="${INK}" stroke-width="3"/>
+          <circle cx="28" cy="-12" r="5" fill="#e85d3f" stroke="${INK}" stroke-width="2.5"/>
+          <path d="M32 -14 L44 -20 L40 -10 Z" fill="#ffffff" stroke="${INK}" stroke-width="2.5"/>
+          <ellipse cx="-21" cy="5" rx="6" ry="3.5" fill="#ff9aa2" opacity="0.75"/>
+          <ellipse cx="21" cy="5" rx="6" ry="3.5" fill="#ff9aa2" opacity="0.75"/>
+          ${eyes}${mouth}
+        </g>`;
+    }
+
+    function svgBlob(x, y, bodyColor, accessory = 'beanie', scale = 0.78) {
+      let acc = '';
+      if (accessory === 'beanie') {
+        acc = `<path d="M-20 -20 Q0 -40 20 -20 Z" fill="#e85d3f" stroke="${INK}" stroke-width="3.5"/>
+               <circle cx="0" cy="-34" r="5.5" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+      } else if (accessory === 'headphones') {
+        acc = `<path d="M-25 -4 A25 25 0 0 1 25 -4" fill="none" stroke="#4287f5" stroke-width="5"/>
+               <rect x="-30" y="-10" width="9" height="16" rx="4" fill="#4287f5" stroke="${INK}" stroke-width="3"/>
+               <rect x="21" y="-10" width="9" height="16" rx="4" fill="#4287f5" stroke="${INK}" stroke-width="3"/>`;
+      } else if (accessory === 'scarf') {
+        acc = `<rect x="-23" y="8" width="46" height="10" rx="5" fill="#e85d3f" stroke="${INK}" stroke-width="3"/>
+               <path d="M10 16 L18 30 L8 30 L4 16 Z" fill="#e85d3f" stroke="${INK}" stroke-width="3"/>`;
+      } else if (accessory === 'glasses') {
+        acc = `<circle cx="-9" cy="-4" r="7" fill="rgba(255,255,255,0.45)" stroke="${INK}" stroke-width="2.5"/>
+               <circle cx="9" cy="-4" r="7" fill="rgba(255,255,255,0.45)" stroke="${INK}" stroke-width="2.5"/>
+               <line x1="-2" y1="-4" x2="2" y2="-4" stroke="${INK}" stroke-width="2.5"/>`;
+      } else if (accessory === 'santa') {
+        acc = `<path d="M-19 -20 L2 -44 L19 -20 Z" fill="#e63946" stroke="${INK}" stroke-width="3.5"/>
+               <rect x="-22" y="-23" width="44" height="8" rx="4" fill="#fff" stroke="${INK}" stroke-width="3"/>
+               <circle cx="4" cy="-44" r="5.5" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+      } else if (accessory === 'mario') {
+        acc = `<path d="M-21 -18 Q0 -38 22 -18 Z" fill="#e63946" stroke="${INK}" stroke-width="3.5"/>
+               <path d="M-22 -18 L26 -16" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+               <circle cx="0" cy="-25" r="6" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      }
+      return `
+        <g transform="translate(${x},${y}) scale(${scale})">
+          <ellipse cx="0" cy="30" rx="22" ry="6" fill="rgba(43,30,26,0.14)"/>
+          <rect x="-24" y="-24" width="48" height="52" rx="24" fill="${bodyColor}" stroke="${INK}" stroke-width="4.5"/>
+          <circle cx="-9" cy="-4" r="3.2" fill="${INK}"/><circle cx="9" cy="-4" r="3.2" fill="${INK}"/>
+          <ellipse cx="-15" cy="2" rx="4.5" ry="2.5" fill="#ff9aa2" opacity="0.7"/>
+          <ellipse cx="15" cy="2" rx="4.5" ry="2.5" fill="#ff9aa2" opacity="0.7"/>
+          <path d="M-5 3 Q0 8 5 3" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>
+          ${acc}
+        </g>`;
+    }
+
+    // Distinct Full-Frame World Backdrops (NOT repeating the same flat gradient!)
+    function buildBackdropSvg(id) {
+      switch (id) {
+        case 's00': // Top-down conveyor burst + anime speed lines
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="576" fill="#bfe6ff"/>
+            <g stroke="#fff" stroke-width="5" opacity="0.55">
+              <line x1="162" y1="288" x2="0" y2="0"/><line x1="162" y1="288" x2="324" y2="0"/>
+              <line x1="162" y1="288" x2="0" y2="180"/><line x1="162" y1="288" x2="324" y2="180"/>
+              <line x1="162" y1="288" x2="0" y2="420"/><line x1="162" y1="288" x2="324" y2="420"/>
+              <line x1="162" y1="288" x2="0" y2="576"/><line x1="162" y1="288" x2="324" y2="576"/>
+            </g>
+            <circle cx="162" cy="288" r="145" fill="#fff7e6" stroke="${INK}" stroke-width="4" stroke-dasharray="12 8" opacity="0.65"/>
+          </svg>`;
+        case 's01': // Airplane Window + Fluffy Clouds
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="576" fill="#7ec8ff"/>
+            <ellipse cx="70" cy="170" rx="58" ry="24" fill="#fff" opacity="0.85"/>
+            <ellipse cx="265" cy="215" rx="64" ry="26" fill="#fff" opacity="0.85"/>
+            <ellipse cx="140" cy="360" rx="75" ry="28" fill="#fff" opacity="0.7"/>
+            <!-- Airplane Cabin Window Frame Silhouette -->
+            <rect x="14" y="106" width="296" height="390" rx="95" fill="none" stroke="#fff" stroke-width="14" opacity="0.6"/>
+            <rect x="14" y="106" width="296" height="390" rx="95" fill="none" stroke="${INK}" stroke-width="3" stroke-dasharray="10 6" opacity="0.35"/>
+          </svg>`;
+        case 's02': // Vertical Sky-Climb (Nara Green -> Sunset Orange -> Umeda Night) + Clothesline String
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="gD2" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#354f8f"/>
+                <stop offset="35%" stop-color="#ff9f68"/>
+                <stop offset="68%" stop-color="#ffe5b4"/>
+                <stop offset="100%" stop-color="#a8e6cf"/>
+              </linearGradient>
+            </defs>
+            <rect width="324" height="576" fill="url(#gD2)"/>
+            <!-- Twinkling stars at top -->
+            <circle cx="52" cy="70" r="3" fill="#fff"/><circle cx="270" cy="85" r="3.5" fill="#ffd447"/>
+            <circle cx="195" cy="60" r="2.5" fill="#fff"/><circle cx="105" cy="112" r="2.5" fill="#ffd447"/>
+            <!-- Clothesline string holding Polaroid -->
+            <path d="M0 158 Q162 188 324 152" fill="none" stroke="${INK}" stroke-width="3"/>
+            <!-- Rolling Nara hills at bottom -->
+            <ellipse cx="90" cy="545" rx="140" ry="70" fill="#74c69d" stroke="${INK}" stroke-width="3"/>
+            <ellipse cx="260" cy="555" rx="135" ry="65" fill="#52b788" stroke="${INK}" stroke-width="3"/>
+          </svg>`;
+        case 's03': // Dotonbori Evening + Comic Yellow Caution Tape
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="576" fill="#2c3566"/>
+            <!-- Soft pastel neon glow blocks (no harsh void) -->
+            <rect x="18" y="130" width="90" height="140" rx="10" fill="#ff758f" opacity="0.28"/>
+            <rect x="215" y="120" width="95" height="160" rx="10" fill="#ffd166" opacity="0.28"/>
+            <!-- Canal water reflection at bottom -->
+            <rect x="0" y="425" width="324" height="151" fill="#3b5998"/>
+            <line x1="20" y1="455" x2="120" y2="455" stroke="#ffd166" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+            <line x1="185" y1="478" x2="295" y2="478" stroke="#ff758f" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+            <!-- Caution tape diagonal -->
+            <g transform="rotate(-6 162 345)">
+              <rect x="-20" y="335" width="364" height="22" fill="#ffd447" stroke="${INK}" stroke-width="2.5"/>
+              <text x="162" y="350" text-anchor="middle" font-family="Kanit" font-size="11" font-weight="800" fill="${INK}">⚠ GLICO ปิดปรับปรุงชั่วคราว · ยกซีนให้พี่ปูยักษ์ ⚠</text>
+            </g>
+          </svg>`;
+        case 's04': // Split Screen Red vs Gold
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="288" fill="#ffb5a7"/>
+            <rect y="288" width="324" height="288" fill="#ffe699"/>
+          </svg>`;
+        case 's05': // Kyoto Traditional Paper Scroll + Wooden Pillars + Sakura/Autumn Leaves
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="576" fill="#f9eedc"/>
+            <!-- Vertical scroll border rods -->
+            <rect x="12" y="12" width="300" height="552" rx="18" fill="none" stroke="#c8553d" stroke-width="4" stroke-dasharray="16 6" opacity="0.55"/>
+            <!-- Subtle woodblock sun -->
+            <circle cx="80" cy="140" r="46" fill="#f4a261" opacity="0.45"/>
+            <!-- Shoji grid watermark -->
+            <g stroke="#d9c3a9" stroke-width="2" opacity="0.5">
+              <line x1="0" y1="220" x2="324" y2="220"/><line x1="0" y1="360" x2="324" y2="360"/>
+              <line x1="108" y1="0" x2="108" y2="576"/><line x1="216" y1="0" x2="216" y2="576"/>
+            </g>
+          </svg>`;
+        case 's06': // Uji Matcha Green Top -> Red Torii Tunnel Perspective -> Starry Christmas Eve Bottom
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="gD6" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#80c99e"/>
+                <stop offset="48%" stop-color="#f28482"/>
+                <stop offset="100%" stop-color="#1d3557"/>
+              </linearGradient>
+            </defs>
+            <rect width="324" height="576" fill="url(#gD6)"/>
+            <!-- 1st-person Torii tunnel arches -->
+            <rect x="28" y="110" width="268" height="330" fill="none" stroke="#e63946" stroke-width="14" opacity="0.4"/>
+            <rect x="64" y="150" width="196" height="250" fill="none" stroke="#e63946" stroke-width="10" opacity="0.45"/>
+            <rect x="98" y="190" width="128" height="170" fill="none" stroke="#e63946" stroke-width="6" opacity="0.5"/>
+            <!-- Snow dots -->
+            <circle cx="44" cy="440" r="4" fill="#fff" opacity="0.85"/><circle cx="280" cy="420" r="5" fill="#fff" opacity="0.85"/>
+            <circle cx="120" cy="495" r="3.5" fill="#ffd447"/><circle cx="230" cy="480" r="4" fill="#fff"/>
+          </svg>`;
+        case 's07': // Inside Giant Lion Mouth Frame + Retro Festival Sunburst
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="576" fill="#ffe8b6"/>
+            <!-- Top & Bottom Lion Teeth Silhouette framing the whole screen! -->
+            <path d="M0 0 L324 0 L324 72 L286 52 L250 76 L210 52 L162 78 L114 52 L74 76 L38 52 L0 72 Z" fill="#2d6a4f" stroke="${INK}" stroke-width="3"/>
+            <path d="M0 576 L324 576 L324 510 L276 532 L226 506 L162 534 L98 506 L48 532 L0 510 Z" fill="#2d6a4f" stroke="${INK}" stroke-width="3"/>
+            <!-- Festival lanterns -->
+            <circle cx="38" cy="130" r="16" fill="#e63946" stroke="${INK}" stroke-width="2.5" opacity="0.85"/>
+            <circle cx="286" cy="130" r="16" fill="#ffd447" stroke="${INK}" stroke-width="2.5" opacity="0.85"/>
+          </svg>`;
+        case 's08': // Top-down Open Pastel Suitcase Interior (Packing Tetris!)
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="576" fill="#f7d6bf"/>
+            <!-- Suitcase shell border -->
+            <rect x="16" y="42" width="292" height="492" rx="34" fill="#a8e6cf" stroke="${INK}" stroke-width="5"/>
+            <rect x="30" y="58" width="264" height="460" rx="24" fill="#fff9ef" stroke="${INK}" stroke-width="3" stroke-dasharray="10 6"/>
+            <!-- Cross luggage straps -->
+            <line x1="30" y1="160" x2="294" y2="410" stroke="#e85d3f" stroke-width="14" opacity="0.22"/>
+            <line x1="294" y1="160" x2="30" y2="410" stroke="#e85d3f" stroke-width="14" opacity="0.22"/>
+          </svg>`;
+        default: // Outro 8-Plate Tower Sky
+          return `<svg viewBox="0 0 324 576" preserveAspectRatio="none">
+            <rect width="324" height="576" fill="#c7ecff"/>
+            <circle cx="60" cy="120" r="6" fill="#fff"/><circle cx="270" cy="160" r="5" fill="#fff"/>
+            <circle cx="240" cy="350" r="4" fill="#fff"/><circle cx="80" cy="390" r="5" fill="#fff"/>
+          </svg>`;
+      }
+    }
+
+    function buildForegroundArt(id) {
+      switch (id) {
+        case 's00':
+          return `<svg viewBox="0 0 320 158">
+            <rect x="0" y="132" width="320" height="26" fill="#d69f6c" stroke="${INK}" stroke-width="3.5"/>
+            <ellipse cx="160" cy="129" rx="68" ry="13" fill="#e85d3f" stroke="${INK}" stroke-width="3.5"/>
+            ${svgBlob(86, 102, '#fff5e4', 'santa', 0.72)}
+            ${svgBlob(234, 102, '#e3f4ff', 'santa', 0.72)}
+            ${svgTako(160, 94, 0.94, 'sparkle')}
+          </svg>`;
+        case 's01':
+          return `<svg viewBox="0 0 320 158">
+            <!-- Steaming Tsukemen Close-up! No conveyor bar! -->
+            <g transform="translate(226,98)">
+              <path d="M-42 0 Q-36 38 0 38 Q36 38 42 0 Z" fill="#e85d3f" stroke="${INK}" stroke-width="4"/>
+              <ellipse cx="0" cy="0" rx="42" ry="12" fill="#ffd447" stroke="${INK}" stroke-width="3.5"/>
+              <path d="M-16 -16 Q-10 -30 -16 -42 M6 -18 Q12 -32 6 -44" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            ${svgTako(102, 102, 0.92, 'happy')}
+            ${svgBlob(158, 114, '#fff5e4', 'scarf', 0.65)}
+          </svg>`;
+        case 's02':
+          return `<svg viewBox="0 0 320 158">
+            <!-- Bowing Nara Deer + Umeda Sky silhouette -->
+            <g transform="translate(76,105)">
+              <ellipse cx="0" cy="6" rx="26" ry="19" fill="#d49a6a" stroke="${INK}" stroke-width="3.5"/>
+              <circle cx="18" cy="-12" r="15" fill="#d49a6a" stroke="${INK}" stroke-width="3.5"/>
+              <path d="M14 -26 L10 -40 M22 -26 L28 -40" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="24" cy="-14" r="3" fill="${INK}"/>
+              <circle cx="-6" cy="4" r="3.5" fill="#fff"/><circle cx="3" cy="11" r="2.8" fill="#fff"/>
+            </g>
+            <circle cx="132" cy="94" r="12" fill="#e9b872" stroke="${INK}" stroke-width="3"/>
+            ${svgTako(184, 98, 0.88, 'sparkle')}
+            ${svgBlob(254, 104, '#ffd8d1', 'beanie', 0.72)}
+          </svg>`;
+        case 's03':
+          return `<svg viewBox="0 0 320 158">
+            <!-- Giant Waving Kani Doraku Crab stealing the show! -->
+            <g transform="translate(216,86)">
+              <ellipse cx="0" cy="10" rx="44" ry="28" fill="#e85d3f" stroke="${INK}" stroke-width="4.5"/>
+              <path d="M-34 -6 Q-58 -36 -38 -46 Q-26 -34 -32 -16" fill="#e85d3f" stroke="${INK}" stroke-width="4"/>
+              <path d="M34 -6 Q58 -36 38 -46 Q26 -34 32 -16" fill="#e85d3f" stroke="${INK}" stroke-width="4"/>
+              <circle cx="-14" cy="2" r="5" fill="#fff" stroke="${INK}" stroke-width="2.5"/><circle cx="-14" cy="2" r="2" fill="${INK}"/>
+              <circle cx="14" cy="2" r="5" fill="#fff" stroke="${INK}" stroke-width="2.5"/><circle cx="14" cy="2" r="2" fill="${INK}"/>
+              <path d="M-10 18 Q0 27 10 18" fill="none" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/>
+            </g>
+            ${svgTako(94, 100, 0.88, 'shock')}
+          </svg>`;
+        case 's05':
+          return `<svg viewBox="0 0 320 158">
+            <!-- Kyoto Pagoda + Lantern + Tako -->
+            <g transform="translate(64,88)">
+              <path d="M-26 24 L26 24 L18 8 L-18 8 Z M-30 4 L30 4 L20 -12 L-20 -12 Z M-22 -16 L22 -16 L0 -38 Z" fill="#c8553d" stroke="${INK}" stroke-width="3.5"/>
+              <line x1="0" y1="-38" x2="0" y2="-50" stroke="${INK}" stroke-width="3.5"/>
+            </g>
+            ${svgTako(158, 98, 0.88, 'happy')}
+            ${svgBlob(240, 104, '#fff1cc', 'glasses', 0.74)}
+          </svg>`;
+        case 's06':
+          return `<svg viewBox="0 0 320 158">
+            <!-- 10-yen Coin + Christmas Tree + Matcha Tako -->
+            <g transform="translate(68,94)">
+              <circle cx="0" cy="0" r="28" fill="#d99152" stroke="${INK}" stroke-width="3.5"/>
+              <circle cx="0" cy="0" r="21" fill="none" stroke="${INK}" stroke-width="2" stroke-dasharray="4 3"/>
+              <text x="0" y="6" text-anchor="middle" font-family="Kanit" font-size="16" font-weight="800" fill="${INK}">10¥</text>
+            </g>
+            <g transform="translate(254,86)">
+              <polygon points="0,-40 -26,20 26,20" fill="#2d6a4f" stroke="${INK}" stroke-width="3.5"/>
+              <circle cx="0" cy="-40" r="7" fill="#ffd447" stroke="${INK}" stroke-width="2.5"/>
+              <circle cx="-8" cy="-8" r="4" fill="#ff595e"/><circle cx="8" cy="5" r="4" fill="#ffd447"/>
+            </g>
+            ${svgTako(160, 98, 0.9, 'sparkle')}
+          </svg>`;
+        case 's07':
+          return `<svg viewBox="0 0 320 158">
+            ${svgBlob(78, 102, '#e3f4ff', 'santa', 0.75)}
+            ${svgTako(160, 94, 0.92, 'shock')}
+            ${svgBlob(244, 102, '#ffd8d1', 'santa', 0.75)}
+          </svg>`;
+        case 's08':
+          return `<svg viewBox="0 0 320 158">
+            <!-- Jiggly Rikuro Cheesecake + Tako pushing luggage -->
+            <g transform="translate(232,96)">
+              <ellipse cx="0" cy="10" rx="38" ry="22" fill="#ffe082" stroke="${INK}" stroke-width="4"/>
+              <ellipse cx="0" cy="-2" rx="36" ry="14" fill="#f4a261" stroke="${INK}" stroke-width="3.5"/>
+              <text x="0" y="4" text-anchor="middle" font-family="Kanit" font-size="12" font-weight="800" fill="${INK}">เด้งดึ๋ง!</text>
+            </g>
+            ${svgTako(108, 98, 0.92, 'sparkle')}
+          </svg>`;
+        default:
+          return `<svg viewBox="0 0 320 158">
+            <!-- 8-Plate Tower Summit -->
+            <g transform="translate(160,144)">
+              <ellipse cx="0" cy="0" rx="58" ry="10" fill="#e85d3f" stroke="${INK}" stroke-width="3"/>
+              <ellipse cx="0" cy="-10" rx="55" ry="10" fill="#ffd166" stroke="${INK}" stroke-width="3"/>
+              <ellipse cx="0" cy="-20" rx="52" ry="10" fill="#74c69d" stroke="${INK}" stroke-width="3"/>
+              <ellipse cx="0" cy="-30" rx="49" ry="10" fill="#64b5f6" stroke="${INK}" stroke-width="3"/>
+            </g>
+            ${svgBlob(70, 106, '#ffd8d1', 'santa', 0.72)}
+            ${svgBlob(250, 106, '#fff1cc', 'santa', 0.72)}
+            ${svgTako(160, 74, 0.92, 'sparkle')}
+          </svg>`;
+      }
+    }
+
+    const SCENES = [
+      {
+        id: 's00', nav: '00 Intro', shortStyle: 'มุมสูงเปิดฝาจาน', shortDesc: 'สปีดไลน์ + เปิดฝาคลอช',
+        plate: 'OPENING · CHEER Holidays', title: 'เปิดสายพานทริปโอซาก้า 8 วัน 7 คืน', time: '0:00 – 0:10 (10 วิ)',
+        layoutType: 'standard', polStyle: '',
+        visualHook: 'มุมกล้องเปิดเรื่อง: ฝาครอบจานยักษ์เด้งเปิดพุ่งเข้าหากล้องพร้อมเส้นสปีดไลน์',
+        subtitle: 'ติ๊ง! 19–26 ธ.ค. 2026 น้องทาโกะเสิร์ฟโอซาก้าครบ 8 จานเด็ด!',
+        script: '“ติ๊ง! ยินดีต้อนรับสู่สายพานทริปพิเศษของ CHEER Holidays ค่า! 19 ถึง 26 ธันวาคม 2026 นี้ น้องทาโกะจะเสิร์ฟโอซาก้า เกียวโต นารา อุจิ ครบ 8 จานเด็ด ให้ทั้ง 7 ท่านแบบฟินพุงกางเลย!”',
+        action: 'เฟรมแรก (0:00) ฝาครอบจานยักษ์เลื่อนมาหยุดกลางจอพร้อมเสียงติ๊ง! น้องทาโกะยกฝาขึ้น ลูกทัวร์ 7 คนใส่หมวกซานต้ากระโดดเด้งออกมา แล้วกล้องพุ่งเข้าจานแรก',
+        audio: 'BGM ญี่ปุ่นแนว pizzicato + marimba สนุกสนาน · SFX กระดิ่งร้านอาหาร, ป๊อปเด้ง, เสียงเฮ',
+        photos: [
+          { name: 'Osaka 2026 · CHEER Holidays', time: '19–26 ธ.ค. 2026', caption: 'เปิดทริปโอซาก้าช่วงคริสต์มาส 7 ท่าน', src: '../site/img/d1-kix-4.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's01', nav: 'D1', shortStyle: 'หน้าต่างเครื่องบิน', shortDesc: 'Polaroid ทรงตั๋ว + ราเมนโคลสอัป',
+        plate: 'จานที่ 1 · เสาร์ 19 ธ.ค.', title: 'สวัสดีโอซาก้า (DMK → KIX → สึเคเมน)', time: '0:10 – 0:26 (16 วิ)',
+        layoutType: 'ticket', polStyle: 'style-ticket',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: มุมมองหน้าต่างเครื่องบิน + หัวข้อทรง Boarding Pass + โคลสอัปชามสึเคเมน (ไม่โชว์สายพานค้าง)',
+        subtitle: 'จานแรก! ลงคันไซ ต่อรถบัสหน้าโรงแรม RESPIRE แล้วซดสึเคเมนร้อนๆ',
+        script: '“จานแรก 19 ธันวา! บินตรงจากดอนเมืองถึงสนามบินคันไซ ต่อรถบัสหน้าโรงแรม RESPIRE อุเมดะแบบชิลๆ ไม่ต้องลากกระเป๋าไกล แล้วประเดิมมื้อแรกด้วยสึเคเมนซุปเข้มข้นที่ Kyoto Menya Takei เส้นหนึบสะใจ!”',
+        action: 'เปิดฝาจาน D1 แล้วกล้องดำดิ่งเข้าหน้าต่างเครื่องบินกลางท้องฟ้าสีฟ้า รูป Polaroid เลื่อนออกมาแบบตั๋วเครื่องบิน ก่อนซูมโคลสอัปชามสึเคเมนควันฉุย',
+        audio: 'BGM ท่องเที่ยวสดใส · SFX เครื่องบินลงจอด, แตรรถบัสเบาๆ, เสียงซดราเมน',
+        photos: [
+          { name: 'สนามบินคันไซ สู่อุเมดะ', time: '18:15', caption: 'ห้องโถงเทอร์มินัลสนามบินคันไซ', src: '../site/img/d1-kix-1.webp', group: 'all' },
+          { name: 'Kyoto Menya Takei', time: '20:45', caption: 'สึเกะเมนเส้นหนานุ่มกับน้ำซุปเข้มข้น', src: '../site/img/d1-takei-1.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's02', nav: 'D2', shortStyle: 'ไต่ระดับฟ้า 3 เวลา', shortDesc: 'Polaroid หนีบราวเชือก',
+        plate: 'จานที่ 2 · อาทิตย์ 20 ธ.ค.', title: 'กวางนารา และพระอาทิตย์ตกที่ Umeda Sky', time: '0:26 – 1:02 (36 วิ)',
+        layoutType: 'standard', polStyle: 'style-string',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: ฉากหลังไล่ระดับจากทุ่งเขียวนารา → พระอาทิตย์ตก → กลางคืน Umeda Sky + Polaroid หนีบบนราวเชือกแกว่งเบาๆ',
+        subtitle: 'ระวังน้องกวางโค้งทวงเซ็มเบ้! บ่ายช้อป Nintendo เย็นดูวิว Umeda Sky',
+        script: '“จานที่ 2 ไปทักทายน้องกวางที่ Nara Park ระวังโดนโค้งทวงขนมนะ! แวะไหว้พระใหญ่ที่วัด Todai-ji แล้วเติมพลังหมูทอดกรอบๆ ที่ Tonkatsu Ganko บ่ายกลับมาช้อปเพลินที่ Nintendo OSAKA และ Pokémon Center เย็นขึ้นชมวิวพระอาทิตย์ตกสุดปังที่ Umeda Sky Building เดินตลาดคริสต์มาสไฟสวยๆ แล้วปิดท้ายด้วยซูชิสดๆ จากฮอกไกโดที่ Hakodate Kantaro!”',
+        action: 'กล้องเลื่อนไต่ระดับขึ้นด้านบนเหมือนขึ้นบันไดเลื่อน Umeda Sky พาเปลี่ยนบรรยากาศจากเช้านาราไปจนถึงค่ำตลาดคริสต์มาสอย่างลื่นไหล',
+        audio: 'BGM สดใสจังหวะเด้ง · SFX กวางร้องน่ารักๆ, เสียงกรอบหมูทอด, เสียงเกมปิ๊ง!, ระฆังคริสต์มาส',
+        photos: [
+          { name: 'Nara Park', time: '09:30', caption: 'กวางน้อยรับขนมเซ็มเบ้', src: '../site/img/d2-narapark-3.webp', group: 'all' },
+          { name: 'Todai-ji', time: '09:45', caption: 'พระใหญ่ไดบุตสึภายในวิหาร', src: '../site/img/d2-todaiji-2.webp', group: 'all' },
+          { name: 'Tonkatsu Ganko Nara', time: '11:00', caption: 'ชุดทงคัตสึกรอบนอกนุ่มใน', src: '../site/img/d2-ganko-1.webp', group: 'all' },
+          { name: 'Nintendo OSAKA & Pokémon', time: '14:50', caption: 'ร้าน Nintendo OSAKA ป้ายสีแดงเด่น', src: '../site/img/d2-nintendo-1.webp', group: 'all' },
+          { name: 'Umeda Sky Building', time: '16:15', caption: 'วิวเมืองยามพลบค่ำจากสวนลอยฟ้า', src: '../site/img/d2-umedasky-3.webp', group: 'all' },
+          { name: 'ตลาดคริสต์มาส Umeda Sky', time: '17:15', caption: 'ต้นคริสต์มาสยักษ์เรืองแสงยามค่ำ', src: '../site/img/d2-xmasmarket-1.webp', group: 'all' },
+          { name: 'Hakodate Kantaro', time: '17:45', caption: 'ซูชิแซลมอนสดชิ้นหนา', src: '../site/img/d2-kantaro-1.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's03', nav: 'D3', shortStyle: 'บิลบอร์ดโดทงโบริ', shortDesc: 'เทปเตือนกูลิโกะ + ปูยักษ์',
+        plate: 'จานที่ 3 · จันทร์ 21 ธ.ค.', title: 'ปราสาทโอซาก้า และแสงไฟ Dotonbori', time: '1:02 – 1:30 (28 วิ)',
+        layoutType: 'billboard', polStyle: '',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: ฉากคลองโดทงโบริยามค่ำ + ป้ายบิลบอร์ดเอียง + เทปเหลือง "Glico ปิดปรับปรุง!" พาดกลางจอให้พี่ปูยักษ์ขโมยซีน',
+        subtitle: 'อ๊ะ! กูลิโกะปิดปรับปรุง แต่พี่ปูยักษ์ Kani Doraku โบกก้ามรออยู่!',
+        script: '“จานที่ 3 เช็กอินความอลังการที่ปราสาทโอซาก้า แล้วจัดหนักชาบูพรีเมียมที่ Kinno Buta ช้อปปิ้งยาวๆ ย่าน Shinsaibashi ตกเย็นเดินเล่น Dotonbori กับซอยโบราณ Hozenji... อ๊ะๆ รอบนี้ป้ายกูลิโกะปิดปรับปรุงชั่วคราว แต่ไม่ต้องห่วง พี่ปูยักษ์ Kani Doraku ยังโบกก้ามต้อนรับเหมือนเดิม! ปิดคืนนี้ด้วยราเมนข้อสอบ Ichiran ร้อนๆ ค่า”',
+        action: 'สลับโทนสีเป็นยามค่ำริมคลองโดทงโบริ มีมุกเทปเหลืองปิดปรับปรุงกูลิโกะร่วงลงมาพร้อมเสียงเบรกเอี๊ยด แล้วพี่ปูยักษ์ยักษ์ใหญ่ด้านล่างโบกก้ามสุดพลัง',
+        audio: 'BGM โอซาก้าคึกคัก · SFX เสียงเบรกเอี๊ยดตอนกูลิโกะปิดซ่อม, เสียงก้ามปูแกร๊กๆ, เสียงซดราเมน',
+        photos: [
+          { name: 'Osaka Castle', time: '09:30', caption: 'คูเมืองสะท้อนปราสาทโอซาก้า', src: '../site/img/d3-castle-1.webp', group: 'all' },
+          { name: 'Kinno Buta PREMIUM', time: '12:00', caption: 'เนื้อสไลซ์และผักสำหรับชาบู', src: '../site/img/d3-kinnobuta-2.webp', group: 'all' },
+          { name: 'Shinsaibashi-suji', time: '13:30', caption: 'ถนนช้อปปิ้งมีหลังคาชินไซบาชิสุจิ', src: '../site/img/d3-shinsaibashi-1.webp', group: 'all' },
+          { name: 'Dotonbori & Hozenji', time: '17:30', caption: 'ป้ายไฟโดทงโบริริมคลอง', src: '../site/img/d3-dotonbori-1.webp', group: 'all' },
+          { name: 'Ichiran Ramen', time: '18:30', caption: 'ราเมนทงคตสึอิจิรัน', src: '../site/img/d3-ichiran-1.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's04', nav: 'D4 แยกสาย', shortStyle: 'จอแบ่งครึ่ง 50/50', shortDesc: 'บน USJ แดง vs ล่าง Kobe ทอง',
+        plate: 'จานที่ 4 · อังคาร 22 ธ.ค.', title: 'USJ สำหรับทีมสายลุย · Kobe สำหรับทีมสายชิล', time: '1:30 – 2:04 (34 วิ)',
+        layoutType: 'split', polStyle: '',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: แบ่งจอแนวตั้ง 50/50 แบบ Split-Screen แท้ๆ (ครึ่งบนแดง USJ / ครึ่งล่างทอง Kobe) แล้วระเบิดเส้นคั่นรวมจอตอนเย็นที่ CityWalk',
+        subtitle: 'จอแบ่งครึ่ง! ครึ่งบนมันส์ที่ USJ · ครึ่งล่างฟินเนื้อโกเบ แล้วรวมตัวที่ CityWalk',
+        script: '“จานที่ 4 พิเศษสุดๆ สายพานแยก 2 เลนตามสไตล์! ทีมสายมันส์ 3 ท่านพุ่งตรงไปปล่อยพลังเต็มวัน ที่ Universal Studios Japan! ส่วนทีมสายชิล 4 ท่าน นั่งรถไฟไปเที่ยวเมืองท่าโกเบ เดินย่านบ้านยุโรป Kitano Ijinkan ฟินกับเนื้อโกเบละลายในปากที่ซันโนมิยะ เดินชิมย่านไชน่าทาวน์ Nankinmachi ชมวิวอ่าวสวยๆ ที่ Meriken Park และ Harborland แล้วเย็นนี้มารวมตัวเม้าท์มอยพร้อมหน้ากันที่ Universal CityWalk!”',
+        action: 'จอแบ่งครึ่งบน-ล่างเห็นทั้ง 2 ทีมเที่ยวคู่ขนานพร้อมกัน (บนตีลังกามาริโอ้ / ล่างฟินเนื้อโกเบ) พอถึงซีนรวมตัว CityWalk เส้นแบ่งจอก็เด้งหายรวมเป็นภาพเดียว',
+        audio: 'BGM เร่งสปีดสนุกช่วง USJ สลับแจ๊สหรูช่วงโกเบ · SFX สับคันโยก, รถไฟเหาะ, ย่างเนื้อฉ่า',
+        photos: [
+          { name: 'Universal Studios Japan', time: '09:00', caption: 'ลูกโลกยูนิเวอร์แซลสตูดิโอ', src: '../site/img/d4-usj-2.webp', group: 'kids' },
+          { name: 'Kitano Ijinkan', time: '10:00', caption: 'บ้านไก่ชี้ลมกับวิวเมืองโกเบ', src: '../site/img/d4-kitano-2.webp', group: 'adults' },
+          { name: 'เนื้อโกเบ ซันโนมิยะ', time: '12:15', caption: 'เนื้อโกเบลายหินอ่อนสวย', src: '../site/img/d4-kobebeef-3.webp', group: 'adults' },
+          { name: 'Nankinmachi', time: '13:45', caption: 'ถนนไชน่าทาวน์ประดับโคมแดง', src: '../site/img/d4-nankinmachi-2.webp', group: 'adults' },
+          { name: 'Meriken Park & Harborland', time: '15:00', caption: 'หอคอยโกเบพอร์ตกับฮาร์เบอร์แลนด์ยามค่ำ', src: '../site/img/d4-harbor-1.webp', group: 'adults' },
+          { name: 'Universal CityWalk', time: '18:00', caption: 'ย่านร้านอาหารยูนิเวอร์แซลซิตี้วอล์ก (รวมตัว 7 ท่าน)', src: '../site/img/d4-citywalk-1.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's05', nav: 'D5', shortStyle: 'ม้วนภาพเกียวโต', shortDesc: 'ตัวอักษรแนวตั้ง + กรอบไม้เอมะ',
+        plate: 'จานที่ 5 · พุธ 23 ธ.ค.', title: 'เกียวโตเมืองเก่า จากวัดน้ำใสสู่กิออนยามพลบ', time: '2:04 – 2:40 (36 วิ)',
+        layoutType: 'kyoto', polStyle: 'style-kyoto',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: กระดาษสาญี่ปุ่น (Emaki Scroll) + ป้ายชื่อวันแนวตั้งฝั่งขวา + Polaroid ขอบไม้สีชาดสไตล์แผ่นป้ายขอพร',
+        subtitle: 'วัดน้ำใส → โซบะ → ถนนไม้เก่า → ตลาดนิชิกิ → กิออน → ข้าวหน้าเนื้อวากิว',
+        script: '“จานที่ 5 วาร์ปสู่เมืองเก่าเกียวโต! เริ่มเช้าสดใสที่วัดน้ำใส Kiyomizu-dera ทานโซบะอร่อยๆ ที่ Otowa Saryo เดินเพลินสองข้างทางไม้เก่าที่ Sannenzaka และ Ninenzaka แวะจิบกาแฟสไตล์ทาทามิ ถ่ายรูปมุมมหาชนเจดีย์ Yasaka ตะลุยชิมของอร่อยตลาด Nishiki แวะช้อปที่ Takashimaya ยามเย็นเดินชิลโคมแดงย่าน Gion ปิดท้ายมื้อค่ำสุดหรูด้วยข้าวหน้าเนื้อวากิวในกล่องจูบาโกะที่ Nikuju Hokusai!”',
+        action: 'เปลี่ยนอารมณ์ภาพเป็นม้วนภาพวาดญี่ปุ่นโบราณ เส้นขอบสีแดงชาด สงบอบอุ่นแต่ยังน่ารักขี้เล่นด้วยรีแอ็กชันตอนเปิดกล่องข้าวหน้าเนื้อวากิว',
+        audio: 'BGM เครื่องสายญี่ปุ่น koto/shamisen ผสมจังหวะน่ารัก · SFX ระฆังวัด, เสียงเปิดกล่องข้าว',
+        photos: [
+          { name: 'Kiyomizu-dera', time: '10:20', caption: 'เวทีไม้ของวัดคิโยมิสึ', src: '../site/img/d5-kiyomizu-1.webp', group: 'all' },
+          { name: 'Otowa Saryo', time: '11:35', caption: 'ชุดโซบะกับเทมปุระและเครื่องเคียง', src: '../site/img/d5-otowa-1.webp', group: 'all' },
+          { name: 'Sannenzaka & Ninenzaka', time: '13:00', caption: 'ถนนซันเน็นซากะสองข้างทางเป็นร้านไม้เก่า', src: '../site/img/d5-sannenzaka-1.webp', group: 'all' },
+          { name: 'Yasaka Pagoda & Shrine', time: '14:10', caption: 'เจดีย์ยาซากะมองจากถนนยาซากะโดริ', src: '../site/img/d5-yasaka-1.webp', group: 'all' },
+          { name: 'Nishiki Market', time: '15:10', caption: 'ตลาดนิชิกิกับโคมไฟและร้านอาหาร', src: '../site/img/d5-nishiki-2.webp', group: 'all' },
+          { name: 'กิออน: Hanamikoji', time: '17:00', caption: 'โคมแดงและบ้านไม้ย่านกิออนยามค่ำ', src: '../site/img/d5-gion-1.webp', group: 'all' },
+          { name: 'Nikuju Hokusai', time: '18:15', caption: 'เนื้อวากิวเสิร์ฟในกล่องจูบาโกะสีดำ', src: '../site/img/d5-hokusai-1.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's06', nav: 'D6', shortStyle: 'อุโมงค์โทริอิ & หิมะ', shortDesc: 'พุ่งทะลุเสาแดงสู่คืนคริสต์มาสอีฟ',
+        plate: 'จานที่ 6 · พฤหัส 24 ธ.ค. (Christmas Eve)', title: 'มัทฉะอุจิ ประตูแดงฟุชิมิ และคืนคริสต์มาสอีฟ', time: '2:40 – 3:20 (40 วิ)',
+        layoutType: 'standard', polStyle: 'style-snow',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: มุมมองบุคคลที่ 1 พุ่งทะลุซุ้มเสาโทริอิสีแดง (Tunnel Perspective) ออกสู่ท้องฟ้าหิมะคืนคริสต์มาสอีฟ + Polaroid ขอบสโนว์โกลบ',
+        subtitle: 'วัดเหรียญ 10 เยน → มัทฉะอุจิ → พุ่งลอดเสาแดงพันต้น → ไฟคริสต์มาสอีฟ!',
+        script: '“จานที่ 6 ฉลองคริสต์มาสอีฟกันแบบจุกๆ! เช้าไปชมวัด Byodo-in ต้นแบบเหรียญ 10 เยนที่เมืองอุจิ ซดราเมนร้อนๆ ที่ Tanaka Kyu Shoten เดินถนนสายชาเขียว Byodo-in Omotesando จัดเต็มมัทฉะแท้ๆ แวะชิมข้าวหน้าปลาไหลย่างร้านเก่าแก่ Nezameya แล้วเดินลอดเสาโทริอิพันต้นที่ Fushimi Inari ค่ำนี้กลับโอซาก้าชมไฟโปรเจกชันสุดอลังการ OSAKA Hikari Renaissance และไฟประดับถนนมิโดสุจิ ปิดท้ายมื้อค่ำที่ Genroku Sushi ต้นตำรับซูชิสายพาน!”',
+        action: 'เริ่มด้วยมุกเทียบเหรียญ 10 เยนกับวัด Byodo-in จากนั้นกล้องซูมทะลุอุโมงค์เสาแดง Fushimi Inari ออกมาเจอแสงไฟคริสต์มาสอีฟและหิมะโปรย',
+        audio: 'BGM ครึ่งแรกชิลๆ เมืองชาอุจิ -> ครึ่งหลังเข้าธีม Christmas Eve ระยิบระยับ · SFX เหรียญปิ๊ง!, ระฆัง sleigh bells',
+        photos: [
+          { name: 'Byodo-in', time: '09:30', caption: 'หอฟีนิกซ์สะท้อนบนผิวน้ำสระ', src: '../site/img/d6-byodoin-1.webp', group: 'all' },
+          { name: 'Ramen Tanaka Kyu Shoten', time: '11:00', caption: 'ราเมนซุปทงคตสึเข้มข้น', src: '../site/img/d6-tanaka-1.webp', group: 'all' },
+          { name: 'Byodo-in Omotesando', time: '11:45', caption: 'ร้านชาเก่าแก่นากามูระโทคิจิในอุจิ', src: '../site/img/d6-omotesando-2.webp', group: 'all' },
+          { name: 'Nezameya', time: '13:15', caption: 'ข้าวหน้าปลาไหลย่างเสิร์ฟพร้อมซุป', src: '../site/img/d6-nezameya-2.webp', group: 'all' },
+          { name: 'Fushimi Inari Taisha', time: '13:45', caption: 'อุโมงค์โทริอิเซ็นบงสีแดงชาดหลายพันต้น', src: '../site/img/d6-inari-1.webp', group: 'all' },
+          { name: 'OSAKA Hikari Renaissance', time: '17:00', caption: 'โปรเจกชันแมปปิงบนหอประชุมกลางโอซาก้า', src: '../site/img/d6-hikari-1.webp', group: 'all' },
+          { name: 'ไฟประดับถนนมิโดสุจิ', time: '18:15', caption: 'แถวต้นไม้ประดับไฟสีฟ้าริมถนนมิโดสุจิ', src: '../site/img/d6-midosuji-1.webp', group: 'all' },
+          { name: 'Genroku Sushi', time: '19:00', caption: 'สายพานซูชิหมุนพร้อมจานหลากสี', src: '../site/img/d6-genroku-1.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's07', nav: 'D7', shortStyle: 'กรอบปากสิงโตยักษ์', shortDesc: 'มุมมองจากในปากสิงโต + โปสเตอร์เรโทร',
+        plate: 'จานที่ 7 · ศุกร์ 25 ธ.ค. (Christmas Day)', title: 'เดินกินย่านเก่าโอซาก้า และคืนคริสต์มาส', time: '3:20 – 3:52 (32 วิ)',
+        layoutType: 'standard', polStyle: '',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: ขอบบน-ล่างเป็นฟันของศาลเจ้าหัวสิงโต Namba Yasaka ล้อมกรอบทั้งหน้าจอ! สลับกับโทนโปสเตอร์งานวัดเรโทรชินเซไก',
+        subtitle: 'เมอร์รี่คริสต์มาส! ศาลเจ้าหัวสิงโต → ตลาดคุโรมง → ชินเซไก → ปิ้งย่างวากิว',
+        script: '“จานที่ 7 เมอร์รี่คริสต์มาสค่า! เริ่มเช้าวันคริสต์มาสด้วยการไปให้ศาลเจ้าหัวสิงโตยักษ์ Namba Yasaka ช่วยกลืนความโชคร้าย แล้วตะลุยอาหารทะเลสดๆ ที่ตลาด Kuromon เดินเล่นย่านเรโทร Shinsekai ถ่ายรูปคู่หอคอย Tsutenkaku และ Den Den Town บ่ายพักจิบกาแฟหอมๆ ย่านชินไซบาชิที่ LiLo Coffee Kissa เย็นปิ้งย่างวากิวจัดเต็มที่ Yakiniku Rikimaru แล้วเดินย่อยชมไฟประดับนัมบะคืนคริสต์มาสสุดโรแมนติก!”',
+        action: 'เปิดฉากมาเหมือนเราอยู่ในปากสิงโตยักษ์มองออกไปข้างนอก น้องทาโกะทำหน้าเหวอก่อนสิงโตกลืนความโชคร้ายให้ แล้วตะลุยกินตลาดปลาและปิ้งย่าง',
+        audio: 'BGM คริสต์มาสแจ๊สอบอุ่นสนุกสนาน · SFX สิงโตคำรามน่ารักๆ, เสียงปิ้งเนื้อฉ่า, ระฆังคริสต์มาส',
+        photos: [
+          { name: 'Namba Yasaka Shrine', time: '08:30', caption: 'เวทีหัวสิงโตยักษ์ที่ศาลเจ้านัมบะยาซากะ', src: '../site/img/d7-yasaka-2.webp', group: 'all' },
+          { name: 'Kuromon Market', time: '09:15', caption: 'อาหารทะเลสดๆ ที่ตลาดคุโรมง', src: '../site/img/d7-kuromon-1.webp', group: 'all' },
+          { name: 'Shinsekai & Tsutenkaku', time: '11:30', caption: 'ย่านชินเซไกและหอคอยสึเทนคาคุ', src: '../site/img/d7-shinsekai-1.webp', group: 'all' },
+          { name: 'ชินไซบาชิ & LiLo Coffee', time: '14:15', caption: 'ร้านกาแฟสไตล์คิซซาเท็งญี่ปุ่น', src: '../site/img/d7-cafe-4.webp', group: 'all' },
+          { name: 'Yakiniku Rikimaru', time: '18:00', caption: 'เนื้อวากิวหั่นบางย่างบนเตา', src: '../site/img/d7-rikimaru-1.webp', group: 'all' },
+          { name: 'ไฟประดับนัมบะคืนคริสต์มาส', time: '20:00', caption: 'สวนขั้นบันไดนัมบะพาร์คประดับไฟ', src: '../site/img/d7-lights-2.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's08', nav: 'D8', shortStyle: 'จัดกระเป๋า Tetris', shortDesc: 'มุมมอง Top-Down ในกระเป๋าเดินทาง',
+        plate: 'จานที่ 8 · เสาร์ 26 ธ.ค.', title: 'ของฝากชิ้นสุดท้าย ปิดทริปปูยักษ์ แล้วบินกลับบ้าน', time: '3:52 – 4:14 (22 วิ)',
+        layoutType: 'standard', polStyle: 'style-pack',
+        visualHook: 'เลย์เอาต์เฉพาะวัน: ทั้งหน้าจอคือภายในกระเป๋าเดินทางสีมินต์แบบ Top-Down รูป Polaroid ของฝากเด้งลงมาเรียงเหมือนเกม Tetris ก่อนรูดซิปกลับบ้าน!',
+        subtitle: 'ซาลาเปา 551 + ชีสเค้กเด้งดึ๋งลุงริคุโร → คอร์สปู Kani Doraku → รูดซิปบินกลับ!',
+        script: '“จานสุดท้าย 26 ธันวา! เช้าเก็บตกของฝากตัวตึง ซาลาเปา 551 Horai และชีสเค้กเด้งดึ๋งคุณลุงริคุโร เสร็จแล้วปิดทริปอย่างยิ่งใหญ่ด้วยคอร์สปูสุดฟินที่ Kani Doraku Dotonbori ก่อนขึ้นรถบัสจากใต้ตึกโรงแรมตรงสู่สนามบินคันไซ บินกลับบ้านพร้อมความทรงจำและของฝากเต็มกระเป๋าเลยค่า!”',
+        action: 'รูป Polaroid ของฝากและคอร์สปูเด้งตกลงมาแพ็กใส่กระเป๋า ชีสเค้กคุณลุงริคุโรเด้งดึ๋งตามจังหวะเพลง ก่อนรูดซิปปิดกระเป๋าแล้วบินขึ้นฟ้า',
+        audio: 'BGM อบอุ่นปนฮา · SFX ชีสเค้กเด้งดึ๋ง (boing!), ซิปกระเป๋า, เสียงเครื่องบินทะยานขึ้น',
+        photos: [
+          { name: '551 Horai & คุณลุงริคุโร', time: '09:00', caption: 'ชีสเค้กนุ่มฟูของลุงริคุโร', src: '../site/img/d8-551-2.webp', group: 'all' },
+          { name: 'Kani Doraku Dotonbori', time: '12:15', caption: 'คอร์สปูเต็มรูปแบบสไตล์ไคเซกิ', src: '../site/img/d8-kani-3.webp', group: 'all' },
+          { name: 'ลาก่อนโอซาก้า (KIX)', time: '14:40', caption: 'สนามบินคันไซยามพระอาทิตย์ตก', src: '../site/img/d8-bye-2.webp', group: 'all' }
+        ]
+      },
+      {
+        id: 's09', nav: '09 Outro', shortStyle: 'หอคอย 8 จาน', shortDesc: 'กล้องแพนขึ้นยอดหอคอยจาน + End Card',
+        plate: 'END CARD · CHEER Holidays', title: 'ครบ 8 จานเด็ด แล้วเจอกันที่โอซาก้า!', time: '4:14 – 4:24 (10 วิ)',
+        layoutType: 'standard', polStyle: '',
+        visualHook: 'มุมกล้องปิดเรื่อง: กล้องแพนขึ้นตามหอคอยจานทั้ง 8 ใบที่ซ้อนกันสูง เจอน้องทาโกะกับลูกทัวร์ทั้ง 7 โบกมือลาด้านบนสุด',
+        subtitle: 'ดูโปรแกรมและแผนที่เต็มได้ที่ boytheerapol.github.io/osaka-2026',
+        script: '“ครบทั้ง 8 วัน 7 คืน กิน เที่ยว ช้อป ครบทุกจาน! ดูรายละเอียดโปรแกรมและแผนที่เพิ่มเติมได้ที่เว็บไซต์ CHEER Holidays นะคะ แล้วเจอกันที่โอซาก้าค่า!”',
+        action: 'จานทั้ง 8 ใบเรียงซ้อนเป็นหอคอย น้องทาโกะกับลูกทัวร์ทั้ง 7 โบกมือลาพร้อมหิมะพาสเทลโปรยปราย โลโก้ CHEER Holidays และลิงก์เว็บค้าง 3 วิ',
+        audio: 'BGM คอร์ดจบสดใส + เสียงกระดิ่ง "ติ๊ง!" ปิดร้านอย่างสมบูรณ์แบบ',
+        photos: [
+          { name: 'CHEER Holidays · Osaka 2026', time: '19–26 ธ.ค. 2026', caption: 'boytheerapol.github.io/osaka-2026', src: '../site/og.jpg', group: 'all' }
+        ]
+      }
+    ];
+
+    // Nav + Overview Map
+    document.getElementById('navLinks').innerHTML = SCENES.map(s => `<a href="#${s.id}">${s.nav}</a>`).join('');
+    document.getElementById('layoutMap').innerHTML = SCENES.slice(1, 9).map(s => `
+      <a class="layout-chip" href="#${s.id}">
+        <div class="dnum">${s.nav}</div>
+        <div class="dstyle">${s.shortStyle}</div>
+        <div class="ddesc">${s.shortDesc}</div>
+      </a>
+    `).join('');
+
+    const container = document.getElementById('scenesContainer');
+    const state = {};
+
+    SCENES.forEach(scene => {
+      state[scene.id] = 0;
+      const firstPhoto = scene.photos[0];
+      const hasMulti = scene.photos.length > 1;
+
+      let phoneInner = '';
+      if (scene.layoutType === 'split') {
+        const kidsP = scene.photos[0];
+        const adultP = scene.photos[1];
+        phoneInner = `
+          <div class="split-frame-body">
+            <div class="split-half split-top">
+              <div>
+                <div style="font-family:Kanit;font-size:11px;font-weight:800;color:#b82314;">เลนบน · ทีมสายลุย (3 ท่าน)</div>
+                <div style="font-family:Kanit;font-size:13px;font-weight:700;line-height:1.15;margin-bottom:4px;">USJ เต็มวัน!</div>
+                <svg viewBox="0 0 110 80" width="106" height="76">
+                  ${svgBlob(32, 46, '#ffd8d1', 'mario', 0.62)}
+                  ${svgBlob(76, 46, '#d9f0ff', 'headphones', 0.62)}
+                </svg>
+              </div>
+              <div class="mini-pol" id="split-top-pol">
+                <img id="img-top-${scene.id}" src="${kidsP.src}" alt="${kidsP.name}"/>
+                <div class="mn" id="pname-top-${scene.id}">${kidsP.name}</div>
+              </div>
+            </div>
+            <div class="split-vs">แยกสาย 2 เลน!</div>
+            <div class="split-half split-bot">
+              <div>
+                <div style="font-family:Kanit;font-size:11px;font-weight:800;color:#8a5a00;">เลนล่าง · ทีมสายชิล (4 ท่าน)</div>
+                <div style="font-family:Kanit;font-size:13px;font-weight:700;line-height:1.15;margin-bottom:4px;">ชิลโกเบ & เนื้อโกเบ</div>
+                <svg viewBox="0 0 110 80" width="106" height="76">
+                  ${svgBlob(32, 46, '#fff5e4', 'scarf', 0.62)}
+                  ${svgBlob(76, 46, '#d9f2e6', 'glasses', 0.62)}
+                </svg>
+              </div>
+              <div class="mini-pol" id="split-bot-pol">
+                <img id="img-bot-${scene.id}" src="${adultP.src}" alt="${adultP.name}"/>
+                <div class="mn" id="pname-bot-${scene.id}">${adultP.name}</div>
+              </div>
+            </div>
+          </div>
+          <div class="screen-subtitle">${scene.subtitle}</div>
+        `;
+      } else {
+        let headerHtml = '';
+        if (scene.layoutType === 'ticket') {
+          headerHtml = `
+            <div class="ticket-header">
+              <div><div class="ticket-code">DMK ✈ KIX</div><div class="ticket-sub">จานที่ 1 · 19 ธ.ค. 2026</div></div>
+              <div style="text-align:right;"><div style="font-size:11px;font-weight:700;color:#2b1e1a;">XJ610 · 7 PAX</div><div class="ticket-sub">CHEER Holidays</div></div>
+            </div>`;
+        } else if (scene.layoutType === 'billboard') {
+          headerHtml = `
+            <div class="billboard-header">
+              <div style="font-family:Kanit;font-size:10.5px;font-weight:800;color:#b82314;">DOTONBORI BREAKING NEWS!</div>
+              <div style="font-family:Kanit;font-size:13.5px;font-weight:800;">จานที่ 3 · ปราสาทโอซาก้า & พี่ปูยักษ์</div>
+            </div>`;
+        } else if (scene.layoutType === 'kyoto') {
+          headerHtml = `<div class="kyoto-vtag">จานที่ ๕ · เกียวโตเมืองเก่า</div><div style="height:46px;"></div>`;
+        } else {
+          headerHtml = `
+            <div class="screen-header">
+              <div class="plate-tag">${scene.plate}</div>
+              <div class="day-title">${scene.title}</div>
+            </div>`;
+        }
+
+        phoneInner = `
+          ${headerHtml}
+          <div class="polaroid-zone">
+            <div class="polaroid-card ${scene.polStyle}" id="pol-${scene.id}">
+              ${scene.polStyle === 'style-string' ? '' : '<div class="polaroid-tape"></div>'}
+              <span class="polaroid-counter" id="cnt-${scene.id}">1 / ${scene.photos.length}</span>
+              <img class="polaroid-img" id="img-${scene.id}" src="${firstPhoto.src}" alt="${firstPhoto.name}" />
+              <div class="polaroid-meta">
+                <div class="polaroid-name" id="pname-${scene.id}">${firstPhoto.name}</div>
+                <div class="polaroid-sub" id="psub-${scene.id}">${firstPhoto.time} · ${firstPhoto.caption}</div>
+              </div>
+            </div>
+          </div>
+          <div class="cartoon-stage">${buildForegroundArt(scene.id)}</div>
+          <div class="screen-subtitle">${scene.subtitle}</div>
+        `;
+      }
+
+      const card = document.createElement('article');
+      card.className = 'scene-card';
+      card.id = scene.id;
+
+      card.innerHTML = `
+        <div class="phone-wrap">
+          <div class="phone-frame">
+            <div class="bg-svg-layer">${buildBackdropSvg(scene.id)}</div>
+            <div class="safe-overlay">
+              <div class="safe-top">TOP SAFE MARGIN (168 px)</div>
+              <div class="safe-bottom">BOTTOM SAFE MARGIN (Mobile UI)</div>
+            </div>
+            ${phoneInner}
+          </div>
+          ${hasMulti && scene.layoutType !== 'split' ? `
+            <div class="phone-controls">
+              <button type="button" onclick="stepPhoto('${scene.id}', -1)">← รูปก่อนหน้า</button>
+              <button type="button" onclick="stepPhoto('${scene.id}', 1)">รูปถัดไป →</button>
+            </div>
+          ` : `<div class="phone-controls"><span style="width:100%;text-align:center;font-size:12px;color:#5c4942;">คลิกการ์ดด้านขวาเพื่อสลับรูปในจอมือถือ</span></div>`}
+        </div>
+
+        <div>
+          <div class="scene-meta-head">
+            <h3 class="scene-title">${scene.plate} — ${scene.title}</h3>
+            <span class="time-badge">${scene.time}</span>
+          </div>
+
+          <div class="visual-hook-pill">${scene.visualHook}</div>
+
+          <div class="info-block">
+            <div class="info-label">บทพากย์ (เสียง Achernar)</div>
+            <div class="script-box">${scene.script}</div>
+          </div>
+
+          <div class="notes-grid">
+            <div class="note-box">
+              <div class="info-label">แอนิเมชันและมุกในฉาก</div>
+              <div>${scene.action}</div>
+            </div>
+            <div class="note-box">
+              <div class="info-label">ดนตรีและเสียงประกอบ (BGM / SFX)</div>
+              <div>${scene.audio}</div>
+            </div>
+          </div>
+
+          <div class="info-block" style="margin-bottom:0;">
+            <div class="info-label">รูป Polaroid ที่คัดเลือก (${scene.photos.length} รูป · คลิกเพื่อพรีวิวในจอมือถือ)</div>
+            <div class="strip-grid" id="strip-${scene.id}">
+              ${scene.photos.map((p, idx) => `
+                <button type="button" class="thumb-card ${idx === 0 ? 'active' : ''}" onclick="selectPhoto('${scene.id}', ${idx})">
+                  <img src="${p.src}" alt="${p.name}" loading="lazy" />
+                  ${p.group === 'kids' ? '<span class="group-badge group-kids">ทีมสายลุย (USJ)</span>'
+                    : p.group === 'adults' ? '<span class="group-badge group-adults">ทีมสายชิล (Kobe)</span>'
+                    : ''}
+                  <div class="thumb-name">${p.name}</div>
+                  <div class="thumb-cap">${p.time} · ${p.caption}</div>
+                  <div class="thumb-file">${p.src.replace('../site/', '')}</div>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+
+      container.appendChild(card);
+    });
+
+    function selectPhoto(sceneId, idx) {
+      const scene = SCENES.find(s => s.id === sceneId);
+      if (!scene) return;
+      state[sceneId] = idx;
+      const p = scene.photos[idx];
+
+      if (scene.layoutType === 'split') {
+        if (p.group === 'kids') {
+          document.getElementById(`img-top-${sceneId}`).src = p.src;
+          document.getElementById(`pname-top-${sceneId}`).textContent = p.name;
+        } else {
+          document.getElementById(`img-bot-${sceneId}`).src = p.src;
+          document.getElementById(`pname-bot-${sceneId}`).textContent = p.name;
+        }
+      } else {
+        const pol = document.getElementById(`pol-${sceneId}`);
+        pol.classList.toggle('tilt-right', idx % 2 === 1);
+        document.getElementById(`img-${sceneId}`).src = p.src;
+        document.getElementById(`img-${sceneId}`).alt = p.name;
+        document.getElementById(`pname-${sceneId}`).textContent = p.name;
+        document.getElementById(`psub-${sceneId}`).textContent = `${p.time} · ${p.caption}`;
+        document.getElementById(`cnt-${sceneId}`).textContent = `${idx + 1} / ${scene.photos.length}`;
+      }
+
+      const strip = document.getElementById(`strip-${sceneId}`);
+      Array.from(strip.children).forEach((el, i) => el.classList.toggle('active', i === idx));
+    }
+
+    function stepPhoto(sceneId, delta) {
+      const scene = SCENES.find(s => s.id === sceneId);
+      if (!scene) return;
+      const next = (state[sceneId] + delta + scene.photos.length) % scene.photos.length;
+      selectPhoto(sceneId, next);
+    }
+
+    document.getElementById('safeToggle').addEventListener('click', (e) => {
+      document.body.classList.toggle('show-safe');
+      e.currentTarget.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

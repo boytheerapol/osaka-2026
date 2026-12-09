@@ -1,0 +1,451 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "Achernar",
+  "aligned_by": "gemini-3.5-flash",
+  "scenes": {
+    "s00": {
+      "vo_start": 0.35,
+      "vo_duration": 15.11,
+      "beats": [
+        {
+          "id": "s00_0",
+          "photo_idx": 0,
+          "caption": "ติ๊ง! ยินดีต้อนรับสู่สายพานทริปพิเศษ\nของ CHEER Holidays ค่า!",
+          "start": 0.35,
+          "end": 5.53,
+          "duration": 5.18
+        },
+        {
+          "id": "s00_1",
+          "photo_idx": 0,
+          "caption": "19–26 ธ.ค. 2026 น้องทาโกะเสิร์ฟครบ 8 จาน\nโอซาก้า เกียวโต นารา อุจิ ฟินพุงกางทั้ง 7 ท่าน!",
+          "start": 5.53,
+          "end": 15.46,
+          "duration": 9.93
+        }
+      ]
+    },
+    "s01": {
+      "vo_start": 1.25,
+      "vo_duration": 15.55,
+      "beats": [
+        {
+          "id": "s01_0",
+          "photo_idx": 0,
+          "caption": "จานแรก 19 ธ.ค. บินตรงถึงสนามบินคันไซ\nต่อรถบัสหน้าโรงแรม RESPIRE อุเมดะแบบชิลๆ",
+          "start": 1.25,
+          "end": 12.08,
+          "duration": 10.83
+        },
+        {
+          "id": "s01_1",
+          "photo_idx": 1,
+          "caption": "ประเดิมมื้อแรกด้วยสึเคเมนซุปเข้มข้น\nKyoto Menya Takei เส้นหนึบสะใจ!",
+          "start": 12.08,
+          "end": 16.8,
+          "duration": 4.72
+        }
+      ]
+    },
+    "s02": {
+      "vo_start": 1.25,
+      "vo_duration": 26.94,
+      "beats": [
+        {
+          "id": "s02_0",
+          "photo_idx": 0,
+          "caption": "จานที่ 2 ทักทายน้องกวางที่ Nara Park\nระวังโดนโค้งทวงเซ็มเบ้นะ!",
+          "start": 1.25,
+          "end": 7.3,
+          "duration": 6.05
+        },
+        {
+          "id": "s02_1",
+          "photo_idx": 1,
+          "caption": "แวะไหว้พระใหญ่ไดบุตสึสุดอลังการ\nที่วัด Todai-ji",
+          "start": 7.3,
+          "end": 10.42,
+          "duration": 3.12
+        },
+        {
+          "id": "s02_2",
+          "photo_idx": 2,
+          "caption": "เติมพลังหมูทอดกรอบนอกนุ่มใน\nที่ Tonkatsu Ganko Nara",
+          "start": 10.42,
+          "end": 14.31,
+          "duration": 3.89
+        },
+        {
+          "id": "s02_3",
+          "photo_idx": 3,
+          "caption": "บ่ายกลับมาช้อปเพลินที่ Nintendo OSAKA\nและ Pokémon Center",
+          "start": 14.31,
+          "end": 18.4,
+          "duration": 4.09
+        },
+        {
+          "id": "s02_4",
+          "photo_idx": 4,
+          "caption": "เย็นขึ้นชมวิวพระอาทิตย์ตกสุดปัง\nที่ Umeda Sky Building",
+          "start": 18.4,
+          "end": 22.61,
+          "duration": 4.21
+        },
+        {
+          "id": "s02_5",
+          "photo_idx": 5,
+          "caption": "เดินเล่นตลาดคริสต์มาส Umeda Sky\nชมต้นคริสต์มาสยักษ์ไฟสวยๆ",
+          "start": 22.61,
+          "end": 24.61,
+          "duration": 2.0
+        },
+        {
+          "id": "s02_6",
+          "photo_idx": 6,
+          "caption": "ปิดท้ายด้วยซูชิสดๆ จากฮอกไกโด\nที่ Hakodate Kantaro!",
+          "start": 24.61,
+          "end": 28.19,
+          "duration": 3.58
+        }
+      ]
+    },
+    "s03": {
+      "vo_start": 1.25,
+      "vo_duration": 24.6,
+      "beats": [
+        {
+          "id": "s03_0",
+          "photo_idx": 0,
+          "caption": "จานที่ 3 เช็กอินความอลังการ\nที่ปราสาทโอซาก้า Osaka Castle",
+          "start": 1.25,
+          "end": 5.79,
+          "duration": 4.54
+        },
+        {
+          "id": "s03_1",
+          "photo_idx": 1,
+          "caption": "จัดหนักมื้อเที่ยงชาบูพรีเมียม\nที่ Kinno Buta PREMIUM Shinsaibashi",
+          "start": 5.79,
+          "end": 9.05,
+          "duration": 3.26
+        },
+        {
+          "id": "s03_2",
+          "photo_idx": 2,
+          "caption": "ช้อปปิ้งเพลินๆ ยาวๆ ตลอดสาย\nย่าน Shinsaibashi-suji",
+          "start": 9.05,
+          "end": 12.43,
+          "duration": 3.38
+        },
+        {
+          "id": "s03_3",
+          "photo_idx": 3,
+          "caption": "ตกเย็นเดิน Dotonbori! ป้ายกูลิโกะปิดซ่อม\nแต่พี่ปูยักษ์ Kani Doraku โบกก้ามรออยู่!",
+          "start": 12.43,
+          "end": 22.53,
+          "duration": 10.1
+        },
+        {
+          "id": "s03_4",
+          "photo_idx": 4,
+          "caption": "ปิดคืนนี้ด้วยราเมนข้อสอบร้อนๆ\nที่ Ichiran Ramen Dotonbori ค่า",
+          "start": 22.53,
+          "end": 25.85,
+          "duration": 3.32
+        }
+      ]
+    },
+    "s04": {
+      "vo_start": 1.25,
+      "vo_duration": 29.87,
+      "beats": [
+        {
+          "id": "s04_0",
+          "photo_idx": 0,
+          "caption": "จานที่ 4 จอแบ่งครึ่งตามสไตล์!\nทีมสายมันส์ 3 ท่าน ลุย USJ เต็มวัน!",
+          "start": 1.25,
+          "end": 10.19,
+          "duration": 8.94
+        },
+        {
+          "id": "s04_1",
+          "photo_idx": 1,
+          "caption": "ทีมสายชิล 4 ท่าน เที่ยวเมืองท่าโกเบ\nเดินย่านบ้านยุโรป Kitano Ijinkan",
+          "start": 10.19,
+          "end": 16.59,
+          "duration": 6.4
+        },
+        {
+          "id": "s04_2",
+          "photo_idx": 2,
+          "caption": "ฟินสุดๆ กับเนื้อโกเบลายหินอ่อน\nละลายในปากที่ย่านซันโนมิยะ!",
+          "start": 16.59,
+          "end": 19.31,
+          "duration": 2.72
+        },
+        {
+          "id": "s04_3",
+          "photo_idx": 3,
+          "caption": "เดินชิมของอร่อยโคมแดงสดใส\nย่านไชน่าทาวน์ Nankinmachi",
+          "start": 19.31,
+          "end": 21.73,
+          "duration": 2.42
+        },
+        {
+          "id": "s04_4",
+          "photo_idx": 4,
+          "caption": "ชมวิวอ่าวและหอคอยโกเบพอร์ต\nที่ Meriken Park & Harborland",
+          "start": 21.73,
+          "end": 25.63,
+          "duration": 3.9
+        },
+        {
+          "id": "s04_5",
+          "photo_idx": 5,
+          "caption": "เย็นนี้รวมตัวครบ 7 ท่านเม้าท์มอย\nที่ Universal CityWalk Osaka!",
+          "start": 25.63,
+          "end": 31.12,
+          "duration": 5.49
+        }
+      ]
+    },
+    "s05": {
+      "vo_start": 1.25,
+      "vo_duration": 32.2,
+      "beats": [
+        {
+          "id": "s05_0",
+          "photo_idx": 0,
+          "caption": "จานที่ 5 วาร์ปสู่เกียวโตเมืองเก่า!\nเริ่มเช้าสดใสที่วัดน้ำใส Kiyomizu-dera",
+          "start": 1.25,
+          "end": 7.88,
+          "duration": 6.63
+        },
+        {
+          "id": "s05_1",
+          "photo_idx": 1,
+          "caption": "ทานโซบะและเทมปุระกรอบอร่อย\nที่ร้าน Otowa Saryo",
+          "start": 7.88,
+          "end": 11.15,
+          "duration": 3.27
+        },
+        {
+          "id": "s05_2",
+          "photo_idx": 2,
+          "caption": "เดินถนนไม้เก่า Sannenzaka & Ninenzaka\nแวะจิบกาแฟสไตล์เสื่อทาทามิ",
+          "start": 11.15,
+          "end": 18.05,
+          "duration": 6.9
+        },
+        {
+          "id": "s05_3",
+          "photo_idx": 3,
+          "caption": "ถ่ายรูปมุมมหาชนเจดีย์ Yasaka\nและแวะศาลเจ้ายาซากะ",
+          "start": 18.05,
+          "end": 21.03,
+          "duration": 2.98
+        },
+        {
+          "id": "s05_4",
+          "photo_idx": 4,
+          "caption": "ตะลุยชิมของอร่อยตลาด Nishiki\nและแวะช้อปที่ Kyoto Takashimaya",
+          "start": 21.03,
+          "end": 25.33,
+          "duration": 4.3
+        },
+        {
+          "id": "s05_5",
+          "photo_idx": 5,
+          "caption": "ยามเย็นเดินชิลโคมแดงบ้านไม้โบราณ\nย่านกิออน Hanamikoji",
+          "start": 25.33,
+          "end": 28.38,
+          "duration": 3.05
+        },
+        {
+          "id": "s05_6",
+          "photo_idx": 6,
+          "caption": "ปิดท้ายมื้อค่ำข้าวหน้าเนื้อวากิว\nในกล่องจูบาโกะที่ Nikuju Hokusai!",
+          "start": 28.38,
+          "end": 33.45,
+          "duration": 5.07
+        }
+      ]
+    },
+    "s06": {
+      "vo_start": 1.25,
+      "vo_duration": 33.92,
+      "beats": [
+        {
+          "id": "s06_0",
+          "photo_idx": 0,
+          "caption": "จานที่ 6 คริสต์มาสอีฟ! ชมวัด Byodo-in\nต้นแบบเหรียญ 10 เยนที่เมืองอุจิ",
+          "start": 1.25,
+          "end": 8.8,
+          "duration": 7.55
+        },
+        {
+          "id": "s06_1",
+          "photo_idx": 1,
+          "caption": "ซดราเมนซุปเข้มข้นร้อนๆ\nที่ Ramen Tanaka Kyu Shoten",
+          "start": 8.8,
+          "end": 11.41,
+          "duration": 2.61
+        },
+        {
+          "id": "s06_2",
+          "photo_idx": 2,
+          "caption": "เดินถนนสายชาเขียว Byodo-in Omotesando\nจัดเต็มมัทฉะแท้ๆ นากามูระโทคิจิ",
+          "start": 11.41,
+          "end": 16.6,
+          "duration": 5.19
+        },
+        {
+          "id": "s06_3",
+          "photo_idx": 3,
+          "caption": "แวะชิมข้าวหน้าปลาไหลย่างหอมๆ\nร้านเก่าแก่ Nezameya",
+          "start": 16.6,
+          "end": 20.6,
+          "duration": 4.0
+        },
+        {
+          "id": "s06_4",
+          "photo_idx": 4,
+          "caption": "เดินลอดอุโมงค์เสาโทริอิสีแดงพันต้น\nที่ศาลเจ้า Fushimi Inari Taisha",
+          "start": 20.6,
+          "end": 24.05,
+          "duration": 3.45
+        },
+        {
+          "id": "s06_5",
+          "photo_idx": 5,
+          "caption": "ค่ำกลับโอซาก้าชมไฟโปรเจกชันสุดอลัง\nOSAKA Hikari Renaissance",
+          "start": 24.05,
+          "end": 29.43,
+          "duration": 5.38
+        },
+        {
+          "id": "s06_6",
+          "photo_idx": 6,
+          "caption": "เดินถ่ายรูปอุโมงค์ไฟประดับสวยๆ\nตลอดแนวถนนมิโดสุจิ",
+          "start": 29.43,
+          "end": 31.91,
+          "duration": 2.48
+        },
+        {
+          "id": "s06_7",
+          "photo_idx": 7,
+          "caption": "ปิดท้ายมื้อค่ำคริสต์มาสอีฟ\nที่ Genroku Sushi ต้นตำรับซูชิสายพาน!",
+          "start": 31.91,
+          "end": 35.17,
+          "duration": 3.26
+        }
+      ]
+    },
+    "s07": {
+      "vo_start": 1.25,
+      "vo_duration": 29.61,
+      "beats": [
+        {
+          "id": "s07_0",
+          "photo_idx": 0,
+          "caption": "จานที่ 7 เมอร์รี่คริสต์มาสค่า!\nให้หัวสิงโต Namba Yasaka กลืนความโชคร้าย",
+          "start": 1.25,
+          "end": 9.57,
+          "duration": 8.32
+        },
+        {
+          "id": "s07_1",
+          "photo_idx": 1,
+          "caption": "ตะลุยอาหารทะเลสดๆ ชิ้นโต\nที่ตลาด Kuromon Market",
+          "start": 9.57,
+          "end": 12.09,
+          "duration": 2.52
+        },
+        {
+          "id": "s07_2",
+          "photo_idx": 2,
+          "caption": "เดินเล่นย่านเรโทร Shinsekai\nถ่ายรูปคู่หอคอย Tsutenkaku & Den Den Town",
+          "start": 12.09,
+          "end": 18.77,
+          "duration": 6.68
+        },
+        {
+          "id": "s07_3",
+          "photo_idx": 3,
+          "caption": "บ่ายพักจิบกาแฟคั่วหอมๆ\nย่านชินไซบาชิที่ LiLo Coffee Kissa",
+          "start": 18.77,
+          "end": 22.85,
+          "duration": 4.08
+        },
+        {
+          "id": "s07_4",
+          "photo_idx": 4,
+          "caption": "เย็นปิ้งย่างวากิวจัดเต็มสุดฟิน\nที่ Yakiniku Rikimaru Shinsaibashi",
+          "start": 22.85,
+          "end": 26.33,
+          "duration": 3.48
+        },
+        {
+          "id": "s07_5",
+          "photo_idx": 5,
+          "caption": "เดินย่อยชมไฟประดับนัมบะพาร์ค\nคืนคริสต์มาสสุดโรแมนติกค่า!",
+          "start": 26.33,
+          "end": 30.86,
+          "duration": 4.53
+        }
+      ]
+    },
+    "s08": {
+      "vo_start": 1.25,
+      "vo_duration": 21.27,
+      "beats": [
+        {
+          "id": "s08_0",
+          "photo_idx": 0,
+          "caption": "จานสุดท้าย 26 ธ.ค. เก็บตกของฝากตัวตึง\nซาลาเปา 551 Horai & ชีสเค้กเด้งดึ๋งลุงริคุโร",
+          "start": 1.25,
+          "end": 10.49,
+          "duration": 9.24
+        },
+        {
+          "id": "s08_1",
+          "photo_idx": 1,
+          "caption": "ปิดทริปอย่างยิ่งใหญ่ด้วยคอร์สปูสุดฟิน\nที่ Kani Doraku Dotonbori!",
+          "start": 10.49,
+          "end": 15.55,
+          "duration": 5.06
+        },
+        {
+          "id": "s08_2",
+          "photo_idx": 2,
+          "caption": "ขึ้นรถบัสใต้ตึกโรงแรมตรงสู่คันไซ\nบินกลับบ้านพร้อมของฝากเต็มกระเป๋าค่า!",
+          "start": 15.55,
+          "end": 22.52,
+          "duration": 6.97
+        }
+      ]
+    },
+    "s09": {
+      "vo_start": 0.35,
+      "vo_duration": 11.52,
+      "beats": [
+        {
+          "id": "s09_0",
+          "photo_idx": 0,
+          "caption": "ครบทั้ง 8 วัน 7 คืน\nกิน เที่ยว ช้อป ครบทุกจาน!",
+          "start": 0.35,
+          "end": 5.2,
+          "duration": 4.85
+        },
+        {
+          "id": "s09_1",
+          "photo_idx": 0,
+          "caption": "ดูโปรแกรมและแผนที่เต็มที่เว็บ CHEER Holidays\nแล้วเจอกันที่โอซาก้าค่า!",
+          "start": 5.2,
+          "end": 11.87,
+          "duration": 6.67
+        }
+      ]
+    }
+  }
+}
