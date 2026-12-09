@@ -50,13 +50,18 @@
   /* ---------- theme & mode ---------- */
   function applyTheme(t) {
     document.documentElement.dataset.theme = t;
-    store.set("osaka26-theme", t);
+    $("#themeColor")?.setAttribute("content", t === "dark" ? "#0c1324" : "#f5efe3");
     const b = $("#themeToggle");
     b.innerHTML = ico(t === "dark" ? "sun" : "moon");
     b.setAttribute("aria-label", t === "dark" ? "เปลี่ยนเป็นโหมดกลางวัน" : "เปลี่ยนเป็นโหมดกลางคืน");
   }
-  applyTheme(store.get("osaka26-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
-  $("#themeToggle").addEventListener("click", () => applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+  // Light first for customers; only a tap on the toggle is remembered (new key: old v1 values were saved automatically).
+  applyTheme(store.get("osaka26-theme2") || "light");
+  $("#themeToggle").addEventListener("click", () => {
+    const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    store.set("osaka26-theme2", t);
+    applyTheme(t);
+  });
 
   const route = () => {
     const p = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean).map(decodeURIComponent);
@@ -81,13 +86,18 @@
   const mapBtn = (url, label = "🗺 เปิด Google Maps", cls = "btn-map") =>
     safeUrl(url) ? `<a class="btn ${cls} btn-sm" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>` : "";
 
+  // Placeholder tint from scripts/photo_colors.py, shown until the photo fades in.
+  const bgStyle = (p) => (/^#[0-9a-f]{6}$/i.test(p?.bg || "") ? ` style="background-color:${p.bg}"` : "");
+  // Thai has no spaces between words, so a title can break inside a name (ฟุชิ|มิ); prefer breaking at the spaces between phrases (a phrase wider than the line still wraps inside).
+  const phrases = (s) => esc(s).split(" ").map((w) => `<span class="nw">${w}</span>`).join(" ");
   const httpsUrl = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u || "") ? u : "");
   function carousel(photos, label = "รูปไฮไลต์", eager = false) {
     if (!photos || !photos.length) return "";
     return `<div class="carousel" data-carousel>
       <div class="slides" tabindex="0" aria-label="${esc(label)}">
-        ${photos.map((p, i) => `<figure class="slide"><img src="${esc(p.src || p.url)}" alt="${esc(p.caption)}" loading="${!i && eager ? "eager" : "lazy"}" decoding="async">
-          <figcaption>${esc(p.caption)}<small>${esc(p.credit)}${httpsUrl(p.page) ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ที่มา</a>` : ""}</small></figcaption></figure>`).join("")}
+        ${photos.map((p, i) => `<figure class="slide"${bgStyle(p)}><img src="${esc(p.src || p.url)}" alt="${esc(p.caption)}" loading="${!i && eager ? "eager" : "lazy"}" decoding="async" onload="this.classList.add('in')" onerror="this.classList.add('in')">
+          <figcaption>${esc(p.caption)}</figcaption>
+          ${p.credit ? `<details class="cred"><summary aria-label="ที่มารูป">i</summary><p>${esc(p.credit)}${httpsUrl(p.page) ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ที่มา</a>` : ""}</p></details>` : ""}</figure>`).join("")}
       </div>
       ${photos.length > 1 ? `<button class="cbtn prev" type="button" aria-label="รูปก่อนหน้า">‹</button><button class="cbtn next" type="button" aria-label="รูปถัดไป">›</button>
       <div class="dots">${photos.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>` : ""}
@@ -187,10 +197,10 @@
     <div class="sec-head"><h2>โปรแกรม 8 วัน</h2><span class="muted">แตะเพื่อดูรายละเอียด</span></div>
     <div class="days">${T.days.map((d) => `
       <a class="dcard" href="#/day/${d.n}">
-        <div class="thumb" style="background-image:url('${esc(cover(d).src || cover(d).url || "")}')" role="img" aria-label="${esc(cover(d).caption || "")}"><b>D${d.n}</b></div>
+        <div class="thumb" style="background-image:url('${esc(cover(d).src || cover(d).url || "")}')${/^#[0-9a-f]{6}$/i.test(cover(d).bg || "") ? `;background-color:${cover(d).bg}` : ""}" role="img" aria-label="${esc(cover(d).caption || "")}"><b>D${d.n}</b></div>
         <div class="body">
           <div class="meta"><span>${esc(d.dateLabel || d.date)}</span><span class="when">${esc(d.depart)}</span></div>
-          <h3>${esc(d.title)}</h3>
+          <h3>${phrases(d.title)}</h3>
           <p class="places">${(d.places || []).map((p) => `<span>${esc(p)}</span>`).join(" <i>·</i> ")}</p>
         </div>
         <span class="go">${ico("chev")}</span>
@@ -219,7 +229,7 @@
     ${dayBar("day", d.n)}
     <header class="dayhead">
       <p class="eyebrow">${esc(dayLabel(d))}${d.depart ? ` · ${esc(d.depart)}` : ""}</p>
-      <h1>${esc(d.title)}</h1>
+      <h1>${phrases(d.title)}</h1>
       ${d.intro ? `<p class="lede">${esc(d.intro)}</p>` : ""}
     </header>
     ${stopsHtml(d)}

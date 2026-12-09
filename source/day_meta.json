@@ -43,19 +43,22 @@
        "src": "img/d1-kix-1.webp",
        "caption": "ห้องโถงเทอร์มินัลสนามบินคันไซ",
        "credit": "Hide-sp · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kansai_International_Airport_01.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Kansai_International_Airport_01.JPG",
+       "bg": "#727574"
       },
       {
        "src": "img/d1-kix-2.webp",
        "caption": "ท้องฟ้าพลบค่ำเหนือรันเวย์คันไซ",
        "credit": "Ken H. · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Twilight_take_off_at_Osaka_Kansai_International_Airport.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Twilight_take_off_at_Osaka_Kansai_International_Airport.jpg",
+       "bg": "#4c2d23"
       },
       {
        "src": "img/d1-kix-4.webp",
        "caption": "ไฟประดับคริสต์มาสที่แกรนด์ฟรอนท์ โอซาก้า",
        "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Illumination_at_GRAND_FRONT_OSAKA_at_2014_Christmas.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Illumination_at_GRAND_FRONT_OSAKA_at_2014_Christmas.JPG",
+       "bg": "#3d3a36"
       }
      ]
     },
@@ -71,19 +74,22 @@
        "src": "img/d1-takei-1.webp",
        "caption": "สึเกะเมนเส้นหนานุ่มกับน้ำซุปเข้มข้น (ภาพประกอบ)",
        "credit": "ayu oshimi from japan · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsukemen_with_a_dense_broth.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tsukemen_with_a_dense_broth.jpg",
+       "bg": "#664a2b"
       },
       {
        "src": "img/d1-takei-2.webp",
        "caption": "ชามเส้นและชามน้ำซุปจิ้ม (ภาพประกอบ)",
        "credit": "Douglas Perkins · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsukemen_bowls.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tsukemen_bowls.jpg",
+       "bg": "#6f654f"
       },
       {
        "src": "img/d1-takei-3.webp",
        "caption": "สึเกะเมนจุ่มน้ำซุปร้อนๆ (ภาพประกอบ)",
        "credit": "Ocdp · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsuke-men_001.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tsuke-men_001.jpg",
+       "bg": "#948973"
       }
      ],
      "meal": "มื้อค่ำ",
@@ -149,25 +155,29 @@
        "src": "img/d2-narapark-1.webp",
        "caption": "กวางนาราใต้ใบไม้เปลี่ยนสี",
        "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:003_Nara_deer_in_Japan_-_deer_of_Nara_Park_under_autumn_leaves.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:003_Nara_deer_in_Japan_-_deer_of_Nara_Park_under_autumn_leaves.jpg",
+       "bg": "#70665b"
       },
       {
        "src": "img/d2-narapark-2.webp",
        "caption": "กวางริมสระน้ำในสวนนารา",
        "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:005_Autumn_in_Nara_Park,_Japan_-_Nara_deer_CC-BY_Creative_Commons_Attribution.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:005_Autumn_in_Nara_Park,_Japan_-_Nara_deer_CC-BY_Creative_Commons_Attribution.jpg",
+       "bg": "#958887"
       },
       {
        "src": "img/d2-narapark-3.webp",
        "caption": "กวางน้อยรับขนมเซ็มเบ้",
        "credit": "User:uniquex · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:A_deer_at_Nara_Park,_Japan.jpeg"
+       "page": "https://commons.wikimedia.org/wiki/File:A_deer_at_Nara_Park,_Japan.jpeg",
+       "bg": "#b3b2b0"
       },
       {
        "src": "img/d2-narapark-4.webp",
        "caption": "กวางหน้าประตูนันไดมง",
        "credit": "Christophe95 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Deer_in_front_of_Nandaimon_at_Todaiji.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Deer_in_front_of_Nandaimon_at_Todaiji.jpg",
+       "bg": "#605c53"
       }
      ]
     },
@@ -183,25 +193,29 @@
        "src": "img/d2-todaiji-1.webp",
        "caption": "วิหารไดบุตสึเด็นโทไดจิ",
        "credit": "Cun Cun · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Daibutsuden,_June_2019.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:T%C5%8Ddai-ji_Daibutsuden,_June_2019.jpg",
+       "bg": "#818587"
       },
       {
        "src": "img/d2-todaiji-2.webp",
        "caption": "พระใหญ่ไดบุตสึภายในวิหาร",
        "credit": "Zairon · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Daibutsuden_Interior_Daibutsu_05.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nara_Todai-ji_Daibutsuden_Interior_Daibutsu_05.jpg",
+       "bg": "#856e5c"
       },
       {
        "src": "img/d2-todaiji-3.webp",
        "caption": "องค์พระไดบุตสึสีทองแดงเก่า",
        "credit": "Gilles Desjardins · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Daibutsu_Grand_bouddha_-_T%C5%8Ddai-ji_-_Nara.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Daibutsu_Grand_bouddha_-_T%C5%8Ddai-ji_-_Nara.jpg",
+       "bg": "#6c4d3f"
       },
       {
        "src": "img/d2-todaiji-4.webp",
        "caption": "ประตูใหญ่นันไดมง",
        "credit": "Balon Greyjoy · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:20190121_T%C5%8Ddai-ji_Great_South_Gate-1.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:20190121_T%C5%8Ddai-ji_Great_South_Gate-1.jpg",
+       "bg": "#7f7b79"
       }
      ]
     },
@@ -217,19 +231,22 @@
        "src": "img/d2-ganko-2.webp",
        "caption": "ทงคัตสึหั่นชิ้นกับกะหล่ำปลี (ภาพประกอบ)",
        "credit": "ayustety from Tokyo, Japan · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg",
+       "bg": "#7d6150"
       },
       {
        "src": "img/d2-ganko-3.webp",
        "caption": "หมูทอดกรอบเสิร์ฟบนตะแกรง (ภาพประกอบ)",
        "credit": "Minseong Kim · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_of_Kimukatsu.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_of_Kimukatsu.jpg",
+       "bg": "#5c3c21"
       },
       {
        "src": "img/d2-ganko-1.webp",
        "caption": "ชุดทงคัตสึกรอบนอกนุ่มใน",
        "credit": "ภาพ: เว็บไซต์ทางการ GANKO (がんこフードサービス)",
-       "page": "https://www.gankofood.co.jp/cuisine/tonkatsu"
+       "page": "https://www.gankofood.co.jp/cuisine/tonkatsu",
+       "bg": "#7b6c53"
       }
      ],
      "meal": "มื้อกลางวัน",
@@ -247,25 +264,29 @@
        "src": "img/d2-nintendo-1.webp",
        "caption": "ร้าน Nintendo OSAKA ป้ายสีแดงเด่น",
        "credit": "ภาพ: เว็บไซต์ทางการ Nintendo (Nintendo OSAKA)",
-       "page": "https://www.nintendo.com/jp/officialstore/"
+       "page": "https://www.nintendo.com/jp/officialstore/",
+       "bg": "#d4787b"
       },
       {
        "src": "img/d2-nintendo-2.webp",
        "caption": "โซนสินค้าเกมภายในร้าน",
        "credit": "ภาพ: เว็บไซต์ทางการ Nintendo (Nintendo OSAKA)",
-       "page": "https://www.nintendo.com/jp/officialstore/"
+       "page": "https://www.nintendo.com/jp/officialstore/",
+       "bg": "#dab1b3"
       },
       {
        "src": "img/d2-nintendo-3.webp",
        "caption": "ตัวพิกมินจัดแสดงในร้าน",
        "credit": "ภาพ: เว็บไซต์ทางการ Nintendo (Nintendo OSAKA)",
-       "page": "https://www.nintendo.com/jp/officialstore/"
+       "page": "https://www.nintendo.com/jp/officialstore/",
+       "bg": "#ccafae"
       },
       {
        "src": "img/d2-nintendo-4.webp",
        "caption": "ทางเข้าโปเกมอนเซ็นเตอร์ โอซาก้า",
        "credit": "ภาพ: เว็บไซต์ทางการ Pokémon Center OSAKA",
-       "page": "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osaka/"
+       "page": "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osaka/",
+       "bg": "#aea993"
       }
      ]
     },
@@ -281,25 +302,29 @@
        "src": "img/d2-umedasky-1.webp",
        "caption": "บันไดเลื่อนอุโมงค์สู่ชั้นดาดฟ้า",
        "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-02.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-02.jpg",
+       "bg": "#62615b"
       },
       {
        "src": "img/d2-umedasky-2.webp",
        "caption": "โครงสร้างอาคารสองหอเชื่อมกลางอากาศ",
        "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-01.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-01.jpg",
+       "bg": "#696f77"
       },
       {
        "src": "img/d2-umedasky-3.webp",
        "caption": "วิวเมืองยามพลบค่ำจากสวนลอยฟ้า",
        "credit": "掬茶 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Night_view_from_Umeda_Sky_Building_(south_side)_20250830.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Night_view_from_Umeda_Sky_Building_(south_side)_20250830.jpg",
+       "bg": "#283450"
       },
       {
        "src": "img/d2-umedasky-4.webp",
        "caption": "ทิวทัศน์โอซาก้าจากจุดชมวิว",
        "credit": "SH6188 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_201807.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_201807.jpg",
+       "bg": "#477887"
       }
      ]
     },
@@ -315,19 +340,22 @@
        "src": "img/d2-xmasmarket-1.webp",
        "caption": "ต้นคริสต์มาสยักษ์เรืองแสงยามค่ำ",
        "credit": "ภาพ: เว็บไซต์ทางการ Umeda Sky Building",
-       "page": "https://www.skybldg.co.jp/event/xmas/"
+       "page": "https://www.skybldg.co.jp/event/xmas/",
+       "bg": "#464247"
       },
       {
        "src": "img/d2-xmasmarket-2.webp",
        "caption": "ต้นคริสต์มาสหน้าอาคารยามค่ำคืน",
        "credit": "Mc681 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shin_Umeda_City_at_Night_in_201412.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Shin_Umeda_City_at_Night_in_201412.JPG",
+       "bg": "#735d61"
       },
       {
        "src": "img/d2-xmasmarket-3.webp",
        "caption": "แสงไฟเมืองจากสกายบิลดิง",
        "credit": "掬茶 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Night_view_from_Umeda_Sky_Building_(west_side)_20250830.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Night_view_from_Umeda_Sky_Building_(west_side)_20250830.jpg",
+       "bg": "#152544"
       }
      ],
      "season": "UMEDA SKY BUILDING Christmas 2026 · ถึง 25 ธ.ค. · 12:00–22:00 · เข้าชมฟรี"
@@ -344,19 +372,22 @@
        "src": "img/d2-kantaro-1.webp",
        "caption": "ซูชิแซลมอนสดชิ้นหนา (ภาพประกอบ)",
        "credit": "Tim Reckmann from Hamm, Deutschland · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nigiri_Sushi_(26478725732).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nigiri_Sushi_(26478725732).jpg",
+       "bg": "#7b6457"
       },
       {
        "src": "img/d2-kantaro-2.webp",
        "caption": "ซูชิหอยเชลล์สไตล์ฮอกไกโด (ภาพประกอบ)",
        "credit": "RightCowLeftCoast · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Hokkaido_hotatekai_nigiri.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Hokkaido_hotatekai_nigiri.jpg",
+       "bg": "#6f7235"
       },
       {
        "src": "img/d2-kantaro-3.webp",
        "caption": "ข้าวหน้าอาหารทะเลไข่ปลาแซลมอนและอุนิ (ภาพประกอบ)",
        "credit": "The Wong Family Pictures from Sushi restaurant Nigiri Nakaichi in Otaru, Hokkaido · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Chirashizushi_by_The_Wong_Family_Pictures_in_Hokkaido.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Chirashizushi_by_The_Wong_Family_Pictures_in_Hokkaido.jpg",
+       "bg": "#9e8359"
       }
      ],
      "meal": "มื้อค่ำ",
@@ -420,25 +451,29 @@
        "src": "img/d3-castle-1.webp",
        "caption": "คูเมืองสะท้อนปราสาทโอซาก้า",
        "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Outer_Moat_and_Osaka_Business_Park,_November_2016.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Outer_Moat_and_Osaka_Business_Park,_November_2016.jpg",
+       "bg": "#8b9392"
       },
       {
        "src": "img/d3-castle-2.webp",
        "caption": "หออาคารหลักปราสาทโอซาก้า",
        "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_castle_7.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_castle_7.jpg",
+       "bg": "#6d797f"
       },
       {
        "src": "img/d3-castle-3.webp",
        "caption": "ปราสาทกับกำแพงหินและย่านธุรกิจ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_02bs3200.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_02bs3200.jpg",
+       "bg": "#687269"
       },
       {
        "src": "img/d3-castle-4.webp",
        "caption": "ปราสาทโอซาก้ายามเย็น",
        "credit": "Mr.ちゅらさん · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka-jo_Castle_Evening_2024-07.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka-jo_Castle_Evening_2024-07.jpg",
+       "bg": "#62697f"
       }
      ]
     },
@@ -454,13 +489,15 @@
        "src": "img/d3-kinnobuta-1.webp",
        "caption": "หม้อชาบูน้ำซุปพร้อมน้ำจิ้ม (ภาพประกอบ)",
        "credit": "NORTLAUKAU 26088 JP · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8_Naha_%E5%AE%89%E9%87%8C%E5%AE%B6_Asatoya_ShabuShabu_Hotpot_Restaurant_%E5%AE%89%E9%87%8C1%E4%B8%81%E7%9B%AE_3%E2%88%9213_MK_February_2026_N13P_113.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8_Naha_%E5%AE%89%E9%87%8C%E5%AE%B6_Asatoya_ShabuShabu_Hotpot_Restaurant_%E5%AE%89%E9%87%8C1%E4%B8%81%E7%9B%AE_3%E2%88%9213_MK_February_2026_N13P_113.jpg",
+       "bg": "#7d6552"
       },
       {
        "src": "img/d3-kinnobuta-2.webp",
        "caption": "เนื้อสไลซ์และผักสำหรับชาบู (ภาพประกอบ)",
        "credit": "Teacher83 · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:A_portion_of_Korean_Shabu-Shabu.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:A_portion_of_Korean_Shabu-Shabu.jpg",
+       "bg": "#8a5f53"
       }
      ],
      "meal": "มื้อกลางวัน",
@@ -478,25 +515,29 @@
        "src": "img/d3-shinsaibashi-1.webp",
        "caption": "ถนนช้อปปิ้งมีหลังคาชินไซบาชิสุจิ",
        "credit": "Francisco Restivo from Porto, Portugal · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi-suji_(4793145349).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi-suji_(4793145349).jpg",
+       "bg": "#766c5e"
       },
       {
        "src": "img/d3-shinsaibashi-2.webp",
        "caption": "ป้ายไฟและซุ้มหลังคาถนนช้อปปิ้ง",
        "credit": "Don Ramey Logan · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg",
+       "bg": "#7a676e"
       },
       {
        "src": "img/d3-shinsaibashi-3.webp",
        "caption": "ย่านชินไซบาชิยามค่ำ",
        "credit": "そらみみ (Soramimi) · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji.JPG",
+       "bg": "#594f48"
       },
       {
        "src": "img/d3-shinsaibashi-4.webp",
        "caption": "ร้านค้าสองข้างทางยามเย็น",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji_-_panoramio_(2).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji_-_panoramio_(2).jpg",
+       "bg": "#4e453b"
       }
      ]
     },
@@ -512,31 +553,36 @@
        "src": "img/d3-dotonbori-1.webp",
        "caption": "ป้ายไฟโดทงโบริริมคลอง",
        "credit": "Sakai Yayoi · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru_00.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru_00.jpg",
+       "bg": "#4e4d61"
       },
       {
        "src": "img/d3-dotonbori-2.webp",
        "caption": "ทางเดินริมคลองโดทงโบริ",
        "credit": "Emma0mb · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori_river_night.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori_river_night.jpg",
+       "bg": "#484547"
       },
       {
        "src": "img/d3-dotonbori-3.webp",
        "caption": "คลองโดทงโบริยามค่ำคืน",
        "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori,_Osaka,_at_night,_November_2016.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori,_Osaka,_at_night,_November_2016.jpg",
+       "bg": "#5c5456"
       },
       {
        "src": "img/d3-dotonbori-4.webp",
        "caption": "ซอยโฮเซนจิโยโกโจยามค่ำ",
        "credit": "Choi2451 · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Hozenji_Yokocho_at_night.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Hozenji_Yokocho_at_night.jpg",
+       "bg": "#544134"
       },
       {
        "src": "img/d3-dotonbori-5.webp",
        "caption": "โคมไฟแดงในซอยโฮเซนจิ",
        "credit": "lumoplank · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_-_Osaka194.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_-_Osaka194.jpg",
+       "bg": "#49322b"
       }
      ]
     },
@@ -552,13 +598,15 @@
        "src": "img/d3-ichiran-1.webp",
        "caption": "ราเมนทงคตสึอิจิรัน",
        "credit": "User: (WT-shared) Jpatokal at  wts wikivoyage · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ichiran_Ramen.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Ichiran_Ramen.JPG",
+       "bg": "#6c411e"
       },
       {
        "src": "img/d3-ichiran-3.webp",
        "caption": "ที่นั่งส่วนตัวสำหรับกินราเมน",
        "credit": "Terabita34 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ichiran_Ramen-Takasaki-shi_2.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Ichiran_Ramen-Takasaki-shi_2.jpg",
+       "bg": "#543d27"
       }
      ],
      "meal": "มื้อค่ำ",
@@ -624,25 +672,29 @@
        "src": "img/d4-usj-2.webp",
        "caption": "ลูกโลกยูนิเวอร์แซลสตูดิโอ",
        "credit": "Csiiiyu · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Japan_entrance.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Japan_entrance.jpg",
+       "bg": "#979ea4"
       },
       {
        "src": "img/d4-usj-3.webp",
        "caption": "ปราสาทฮอกวอตส์ในยูเอสเจ",
        "credit": "Csiiiyu · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Japan-Harry_Potter.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Universal_Studios_Japan-Harry_Potter.jpg",
+       "bg": "#7c8ca0"
       },
       {
        "src": "img/d4-usj-4.webp",
        "caption": "ปราสาทพีชในโซนซูเปอร์ นินเทนโด",
        "credit": "高砂の浦 · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Peach'sCastle_at_Universal_Studios_Japan_20220814.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Peach'sCastle_at_Universal_Studios_Japan_20220814.jpg",
+       "bg": "#706f69"
       },
       {
        "src": "img/d4-usj-1.webp",
        "caption": "ซุ้มประตูทางเข้ายูเอสเจ",
        "credit": "Momopy~commonswiki · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:USJ_5years.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:USJ_5years.JPG",
+       "bg": "#7b8e9d"
       }
      ],
      "group": "kids"
@@ -659,25 +711,29 @@
        "src": "img/d4-kitano-1.webp",
        "caption": "บ้านสไตล์ตะวันตกบนเนินคิตาโนะ",
        "credit": "KishujiRapid · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_City_Thomas_House.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_City_Thomas_House.jpg",
+       "bg": "#5f6e82"
       },
       {
        "src": "img/d4-kitano-2.webp",
        "caption": "บ้านไก่ชี้ลมกับวิวเมืองโกเบ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_kitano_thomas_house07_2816.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_kitano_thomas_house07_2816.jpg",
+       "bg": "#848f8d"
       },
       {
        "src": "img/d4-kitano-3.webp",
        "caption": "บ้านไก่ชี้ลมยามค่ำคืน",
        "credit": "Manish Prabhune · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Weathercock_House_Kobe_Kitano_Ijinkan_%E9%A2%A8%E8%A6%8B%E9%B6%8F%E3%81%AE%E9%A4%A8%EF%BC%88%E6%97%A7%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E4%BD%8F%E5%AE%85%EF%BC%89.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Weathercock_House_Kobe_Kitano_Ijinkan_%E9%A2%A8%E8%A6%8B%E9%B6%8F%E3%81%AE%E9%A4%A8%EF%BC%88%E6%97%A7%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E4%BD%8F%E5%AE%85%EF%BC%89.jpg",
+       "bg": "#3c3039"
       },
       {
        "src": "img/d4-kitano-4.webp",
        "caption": "บ้านอิฐแดงย่านคิตาโนะอิจินกัง",
        "credit": "そらみみ (Soramimi) · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Thomas_House_20150920.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Thomas_House_20150920.jpg",
+       "bg": "#595b5a"
       }
      ],
      "group": "adults"
@@ -694,13 +750,15 @@
        "src": "img/d4-kobebeef-1.webp",
        "caption": "ซูชิเนื้อโกเบย่างหอม (ภาพประกอบ)",
        "credit": "Zairon · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Kobe_Beef_2.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Kobe_Beef_2.jpg",
+       "bg": "#95726a"
       },
       {
        "src": "img/d4-kobebeef-3.webp",
        "caption": "เนื้อโกเบลายหินอ่อนสวย (ภาพประกอบ)",
        "credit": "Maarten Heerlien from Voorschoten, The Netherlands · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_beef_(6454124161).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_beef_(6454124161).jpg",
+       "bg": "#704939"
       }
      ],
      "meal": "มื้อกลางวัน",
@@ -719,25 +777,29 @@
        "src": "img/d4-nankinmachi-1.webp",
        "caption": "ศาลาจีนกลางไชน่าทาวน์โกเบ",
        "credit": "Zairon · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Kobe_Chinatown_3.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Kobe_Chinatown_3.jpg",
+       "bg": "#94877e"
       },
       {
        "src": "img/d4-nankinmachi-2.webp",
        "caption": "ถนนไชน่าทาวน์ประดับโคมแดง",
        "credit": "Zairon · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Kobe_Chinatown_2.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Kobe_Chinatown_2.jpg",
+       "bg": "#7c605a"
       },
       {
        "src": "img/d4-nankinmachi-3.webp",
        "caption": "ไชน่าทาวน์นันกินมาจิยามค่ำ",
        "credit": "Manish Prabhune · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nankinmachi,_Kobe.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nankinmachi,_Kobe.jpg",
+       "bg": "#614330"
       },
       {
        "src": "img/d4-nankinmachi-4.webp",
        "caption": "โคมแดงบริเวณลานนันกินมาจิ",
        "credit": "sailko · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe,_chinatown_02.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe,_chinatown_02.JPG",
+       "bg": "#7f7870"
       }
      ],
      "group": "adults"
@@ -754,31 +816,36 @@
        "src": "img/d4-harbor-1.webp",
        "caption": "หอคอยโกเบพอร์ตกับฮาร์เบอร์แลนด์ยามค่ำ",
        "credit": "そらみみ · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Harborland_at_night_20190202-2.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Harborland_at_night_20190202-2.jpg",
+       "bg": "#3e3c53"
       },
       {
        "src": "img/d4-harbor-2.webp",
        "caption": "หอคอยโกเบพอร์ตสีแดง",
        "credit": "KishujiRapid · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Hotel_Okura_Kobe.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Hotel_Okura_Kobe.jpg",
+       "bg": "#617da2"
       },
       {
        "src": "img/d4-harbor-3.webp",
        "caption": "ชิงช้าสวรรค์โมเสกยามค่ำ",
        "credit": "Brett Fagan · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe's_Harborland,_Hyogo,_Japan_--_Night_View_of_Mosaic_Ferris_Wheel.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe's_Harborland,_Hyogo,_Japan_--_Night_View_of_Mosaic_Ferris_Wheel.jpg",
+       "bg": "#2e2122"
       },
       {
        "src": "img/d4-harbor-4.webp",
        "caption": "หอคอยโกเบพอร์ตยามพลบค่ำ",
        "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Maritime_Museum,_November_2016.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Port_Tower_and_Maritime_Museum,_November_2016.jpg",
+       "bg": "#48566e"
       },
       {
        "src": "img/d4-harbor-5.webp",
        "caption": "ไฟประดับคริสต์มาสที่ฮาร์เบอร์แลนด์",
        "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Harborland_Kobe_Japan02-r.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Harborland_Kobe_Japan02-r.jpg",
+       "bg": "#3b321b"
       }
      ],
      "group": "adults"
@@ -795,19 +862,22 @@
        "src": "img/d4-citywalk-1.webp",
        "caption": "ย่านร้านอาหารยูนิเวอร์แซลซิตี้วอล์ก",
        "credit": "Terence Ong · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Universal_CityWalk_Osaka_2.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Universal_CityWalk_Osaka_2.JPG",
+       "bg": "#807979"
       },
       {
        "src": "img/d4-citywalk-2.webp",
        "caption": "ถนนซิตี้วอล์กโอซาก้า",
        "credit": "Terence Ong · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Universal_CityWalk_Osaka_15.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Universal_CityWalk_Osaka_15.JPG",
+       "bg": "#6e6564"
       },
       {
        "src": "img/d4-citywalk-3.webp",
        "caption": "ร้านค้าและร้านอาหารในซิตี้วอล์ก",
        "credit": "Terence Ong · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Universal_CityWalk_Osaka_11.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Universal_CityWalk_Osaka_11.JPG",
+       "bg": "#7f7379"
       }
      ],
      "meal": "มื้อค่ำ",
@@ -874,25 +944,29 @@
        "src": "img/d5-kiyomizu-1.webp",
        "caption": "เวทีไม้ของวัดคิโยมิสึกับใบไม้เปลี่ยนสี",
        "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg",
+       "bg": "#8d7d7d"
       },
       {
        "src": "img/d5-kiyomizu-2.webp",
        "caption": "ประตูนิโอมงมองเห็นเจดีย์สามชั้น",
        "credit": "DimiTalen · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Saimon_and_the_Three-storied_Pagoda_through_the_Ni%C5%8Dmon,_Kiyomizu-dera,_Kyoto,_2016.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Saimon_and_the_Three-storied_Pagoda_through_the_Ni%C5%8Dmon,_Kiyomizu-dera,_Kyoto,_2016.jpg",
+       "bg": "#695549"
       },
       {
        "src": "img/d5-kiyomizu-3.webp",
        "caption": "เจดีย์สามชั้นสีแดงท่ามกลางใบไม้ร่วง",
        "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Three-storied_Pagoda,_Kiyomizu-dera_20211123.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Three-storied_Pagoda,_Kiyomizu-dera_20211123.jpg",
+       "bg": "#726976"
       },
       {
        "src": "img/d5-kiyomizu-4.webp",
        "caption": "ประตูนิโอมงและเจดีย์ยามพลบค่ำ",
        "credit": "Tetsuhiro Terada from Japan · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Niomon_and_Sanju-no-to;_October_2013.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Niomon_and_Sanju-no-to;_October_2013.jpg",
+       "bg": "#29609b"
       }
      ]
     },
@@ -908,19 +982,22 @@
        "src": "img/d5-otowa-1.webp",
        "caption": "ชุดโซบะกับเทมปุระและเครื่องเคียง (ภาพประกอบ)",
        "credit": "pelican from Tokyo, Japan · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Soba_and_tempura_combo_(26498960080).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Soba_and_tempura_combo_(26498960080).jpg",
+       "bg": "#746351"
       },
       {
        "src": "img/d5-otowa-2.webp",
        "caption": "โซบะเย็นกับเทมปุระกรอบ (ภาพประกอบ)",
        "credit": "adactio from E-Kagen Sushi &amp; Noodle Coffee Bar [1], Brig · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ten_zaru_soba_by_adactio_at_E-Kagen_in_Brighton.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Ten_zaru_soba_by_adactio_at_E-Kagen_in_Brighton.jpg",
+       "bg": "#6a6255"
       },
       {
        "src": "img/d5-otowa-3.webp",
        "caption": "ซารุโซบะเย็นเสิร์ฟบนตะแกรงไม้ไผ่ (ภาพประกอบ)",
        "credit": "spinachdip from Minamikiso, Nagano · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Zaru_soba_by_spinachdip.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Zaru_soba_by_spinachdip.jpg",
+       "bg": "#705742"
       }
      ],
      "meal": "มื้อกลางวัน",
@@ -938,25 +1015,29 @@
        "src": "img/d5-sannenzaka-1.webp",
        "caption": "ถนนซันเน็นซากะสองข้างทางเป็นร้านไม้เก่า",
        "credit": "Andrea Schaffer from Sydney, Australia · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sannenzaka_street,_Kyoto_(3811257874).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Sannenzaka_street,_Kyoto_(3811257874).jpg",
+       "bg": "#887b6e"
       },
       {
        "src": "img/d5-sannenzaka-2.webp",
        "caption": "ถนนหินยามเช้ากับร่มกระดาษ",
        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements_and_paper_umbrellas,_Higashiyama-ku,_Kyoto,_Japan,_early_morning.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements_and_paper_umbrellas,_Higashiyama-ku,_Kyoto,_Japan,_early_morning.jpg",
+       "bg": "#85786b"
       },
       {
        "src": "img/d5-sannenzaka-3.webp",
        "caption": "ถนนนิเน็นซากะเรียงรายด้วยร้านค้า",
        "credit": "fw42 from Germany · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ninenzaka_(30613009603).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Ninenzaka_(30613009603).jpg",
+       "bg": "#867f7e"
       },
       {
        "src": "img/d5-sannenzaka-4.webp",
        "caption": "บันไดซันเน็นซากะยามค่ำคืน",
        "credit": "Aporon999 · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ninenzaka-yoru.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Ninenzaka-yoru.JPG",
+       "bg": "#352a18"
       }
      ]
     },
@@ -972,25 +1053,29 @@
        "src": "img/d5-yasaka-1.webp",
        "caption": "เจดีย์ยาซากะมองจากถนนยาซากะโดริ",
        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+       "bg": "#7a6e66"
       },
       {
        "src": "img/d5-yasaka-2.webp",
        "caption": "โคมกระดาษขาวที่ศาลเจ้ายาซากะ",
        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:White_paper_lanterns_hanging_in_Buden_Yasaka_Shrine_in_Kyoto_Japan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:White_paper_lanterns_hanging_in_Buden_Yasaka_Shrine_in_Kyoto_Japan.jpg",
+       "bg": "#928d84"
       },
       {
        "src": "img/d5-yasaka-3.webp",
        "caption": "ทางเดินหินและโคมหินในศาลเจ้ายาซากะ",
        "credit": "Yanajin33 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yasaka_Shrine_-_Lanterns.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Yasaka_Shrine_-_Lanterns.jpg",
+       "bg": "#7e817a"
       },
       {
        "src": "img/d5-yasaka-4.webp",
        "caption": "โคมไฟกระดาษแถวยาวในศาลเจ้ายาซากะ",
        "credit": "Guilhem Vellut from Annecy, France · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yasaka_Shrine_@_Kyoto_(13310610253).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Yasaka_Shrine_@_Kyoto_(13310610253).jpg",
+       "bg": "#6e5e5a"
       }
      ]
     },
@@ -1006,25 +1091,29 @@
        "src": "img/d5-nishiki-1.webp",
        "caption": "ร้านผักดองหลากสีในตลาดนิชิกิ",
        "credit": "collinox · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsukemono_shop_by_collinox_in_Nishiki_Ichiba,_Kyoto.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tsukemono_shop_by_collinox_in_Nishiki_Ichiba,_Kyoto.jpg",
+       "bg": "#4a3c2e"
       },
       {
        "src": "img/d5-nishiki-2.webp",
        "caption": "ตลาดนิชิกิกับโคมไฟและร้านอาหาร",
        "credit": "pokpok313 from Nishiki Ichiba, Nakagyo, Kyoto · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_pokpok313_in_Kyoto.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_pokpok313_in_Kyoto.jpg",
+       "bg": "#4f3621"
       },
       {
        "src": "img/d5-nishiki-3.webp",
        "caption": "แผงขายอาหารริมทางในตลาดนิชิกิ",
        "credit": "ignis · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_Kyoto_JPN.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_Kyoto_JPN.jpg",
+       "bg": "#463324"
       },
       {
        "src": "img/d5-nishiki-4.webp",
        "caption": "ถนนตลาดนิชิกิที่มีหลังคาคลุม",
        "credit": "Pitan · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_kyoto.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_kyoto.jpg",
+       "bg": "#655034"
       }
      ]
     },
@@ -1040,25 +1129,29 @@
        "src": "img/d5-gion-1.webp",
        "caption": "โคมแดงและบ้านไม้ย่านกิออนยามค่ำ",
        "credit": "dconvertini · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Gion,_Kyoto,_Japan22.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Gion,_Kyoto,_Japan22.jpg",
+       "bg": "#492a1c"
       },
       {
        "src": "img/d5-gion-2.webp",
        "caption": "คลองชิราคาวะและบ้านไม้ริมน้ำ",
        "credit": "Moja · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_gion01.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_gion01.jpg",
+       "bg": "#6f6b4b"
       },
       {
        "src": "img/d5-gion-3.webp",
        "caption": "ถนนฮานามิโคจิปูหินและบ้านน้ำชา",
        "credit": "Christophe95 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Hanamikoji_Dori.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Hanamikoji_Dori.jpg",
+       "bg": "#575a60"
       },
       {
        "src": "img/d5-gion-4.webp",
        "caption": "ริมคลองชิราคาวะยามฤดูใบไม้ผลิ",
        "credit": "Hanahubuki · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Gion_Shinbashi_spring.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Gion_Shinbashi_spring.jpg",
+       "bg": "#8e8b7d"
       }
      ]
     },
@@ -1074,19 +1167,22 @@
        "src": "img/d5-hokusai-1.webp",
        "caption": "เนื้อวากิวเสิร์ฟในกล่องจูบาโกะสีดำ",
        "credit": "ภาพ: เว็บไซต์ทางการ Nikuju Hokusai",
-       "page": "https://www.nikujuhokusai.com/"
+       "page": "https://www.nikujuhokusai.com/",
+       "bg": "#6f3d22"
       },
       {
        "src": "img/d5-hokusai-2.webp",
        "caption": "เนื้อวากิวม้วนบนข้าวในกล่องจูบาโกะ",
        "credit": "ภาพ: เว็บไซต์ทางการ Nikuju Hokusai",
-       "page": "https://www.nikujuhokusai.com/"
+       "page": "https://www.nikujuhokusai.com/",
+       "bg": "#7b553b"
       },
       {
        "src": "img/d5-hokusai-3.webp",
        "caption": "เซ็ตเนื้อวากิวหน้าสดพร้อมไข่แดง",
        "credit": "ภาพ: เว็บไซต์ทางการ Nikuju Hokusai",
-       "page": "https://www.nikujuhokusai.com/"
+       "page": "https://www.nikujuhokusai.com/",
+       "bg": "#8c6344"
       }
      ],
      "meal": "มื้อค่ำ",
@@ -1151,19 +1247,22 @@
        "src": "img/d6-byodoin-1.webp",
        "caption": "หอฟีนิกซ์สะท้อนบนผิวน้ำสระ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Byodoin_Phoenix_Hall_Uji_2009.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Byodoin_Phoenix_Hall_Uji_2009.jpg",
+       "bg": "#6f7b84"
       },
       {
        "src": "img/d6-byodoin-3.webp",
        "caption": "ด้านหน้าหอฟีนิกซ์ใต้ท้องฟ้าสดใส",
        "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20210721-4.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20210721-4.jpg",
+       "bg": "#819293"
       },
       {
        "src": "img/d6-byodoin-4.webp",
        "caption": "หอฟีนิกซ์กับต้นไม้ดอกสีชมพู",
        "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20160728-2.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20160728-2.jpg",
+       "bg": "#9d9b8a"
       }
      ]
     },
@@ -1179,19 +1278,22 @@
        "src": "img/d6-tanaka-1.webp",
        "caption": "ราเมนซุปทงคตสึเข้มข้น (ภาพประกอบ)",
        "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg",
+       "bg": "#998b7c"
       },
       {
        "src": "img/d6-tanaka-2.webp",
        "caption": "ราเมนหมูหน้าไข่และผักโรยหน้า (ภาพประกอบ)",
        "credit": "Guilhem Vellut from Paris, France · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_Ramen_Special,_Hakata_Choten,_Paris_001.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_Ramen_Special,_Hakata_Choten,_Paris_001.jpg",
+       "bg": "#7a4424"
       },
       {
        "src": "img/d6-tanaka-3.webp",
        "caption": "ราเมนซุปใสหมูชาชู (ภาพประกอบ)",
        "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Clear_tonkotsu_ramen.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Clear_tonkotsu_ramen.jpg",
+       "bg": "#8c7d5f"
       }
      ],
      "meal": "มื้อกลางวัน"
@@ -1208,25 +1310,29 @@
        "src": "img/d6-omotesando-1.webp",
        "caption": "ร้านน้ำชาเก่าแก่ริมสะพานอุจิ",
        "credit": "Ctny · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg",
+       "bg": "#566c81"
       },
       {
        "src": "img/d6-omotesando-2.webp",
        "caption": "ร้านชาเก่าแก่นากามูระโทคิจิในอุจิ",
        "credit": "Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Tokichi_Honten,_Uji_Main_Store_(50910885401).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Tokichi_Honten,_Uji_Main_Store_(50910885401).jpg",
+       "bg": "#6b5e58"
       },
       {
        "src": "img/d6-omotesando-3.webp",
        "caption": "ซอฟต์ครีมมัทฉะ (ภาพประกอบ)",
        "credit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Serve_in_Miyajima_01.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Serve_in_Miyajima_01.jpg",
+       "bg": "#989b79"
       },
       {
        "src": "img/d6-omotesando-4.webp",
        "caption": "ไอศกรีมมัทฉะรสเข้มข้น (ภาพประกอบ)",
        "credit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Cream_in_Kochi.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Cream_in_Kochi.jpg",
+       "bg": "#979682"
       }
      ]
     },
@@ -1242,19 +1348,22 @@
        "src": "img/d6-nezameya-1.webp",
        "caption": "อินาริซูชิห่อเต้าหู้ทอดหวาน",
        "credit": "ภาพ: เว็บไซต์ทางการ Nezameya (祢ざめ家)",
-       "page": "https://nezameya.com/"
+       "page": "https://nezameya.com/",
+       "bg": "#987b57"
       },
       {
        "src": "img/d6-nezameya-2.webp",
        "caption": "ข้าวหน้าปลาไหลย่างเสิร์ฟพร้อมซุป",
        "credit": "ภาพ: เว็บไซต์ทางการ Nezameya (祢ざめ家)",
-       "page": "https://nezameya.com/"
+       "page": "https://nezameya.com/",
+       "bg": "#6f5c50"
       },
       {
        "src": "img/d6-nezameya-3.webp",
        "caption": "ซูชิปลาซาบะแบบเกียวโต",
        "credit": "ภาพ: เว็บไซต์ทางการ Nezameya (祢ざめ家)",
-       "page": "https://nezameya.com/"
+       "page": "https://nezameya.com/",
+       "bg": "#6f5543"
       }
      ],
      "meal": "ของว่าง",
@@ -1272,25 +1381,29 @@
        "src": "img/d6-inari-1.webp",
        "caption": "อุโมงค์โทริอิเซ็นบงสีแดงชาดหลายพันต้น",
        "credit": "Luka Peternel · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg",
+       "bg": "#8d290e"
       },
       {
        "src": "img/d6-inari-2.webp",
        "caption": "ทางโค้งของอุโมงค์โทริอิ",
        "credit": "ot0rip 604 from Japan · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Senbon_Torii_at_Fushimi_Inari_Taisha,_Kyoto;_September_2014.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Senbon_Torii_at_Fushimi_Inari_Taisha,_Kyoto;_September_2014.jpg",
+       "bg": "#9c583e"
       },
       {
        "src": "img/d6-inari-3.webp",
        "caption": "ประตูโรมอนยามพลบค่ำ",
        "credit": "DimiTalen · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Romon_at_dusk,_view_from_inside,_Fushimi_Inari-taisha,_Kyoto,_2016.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Romon_at_dusk,_view_from_inside,_Fushimi_Inari-taisha,_Kyoto,_2016.jpg",
+       "bg": "#685a5c"
       },
       {
        "src": "img/d6-inari-4.webp",
        "caption": "รูปปั้นจิ้งจอกคิตสึเนะหน้าศาลเจ้า",
        "credit": "Hyppolyte de Saint-Rambert · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_b%C3%A2timent_et_kitsune.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_b%C3%A2timent_et_kitsune.jpg",
+       "bg": "#a69892"
       }
      ]
     },
@@ -1306,25 +1419,29 @@
        "src": "img/d6-hikari-1.webp",
        "caption": "โปรเจกชันแมปปิงบนหอประชุมกลางโอซาก้า",
        "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance03.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance03.jpg",
+       "bg": "#44393e"
       },
       {
        "src": "img/d6-hikari-2.webp",
        "caption": "แสงสีโปรเจกชันบนผนังอาคารยามค่ำ",
        "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance02.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance02.jpg",
+       "bg": "#3e484a"
       },
       {
        "src": "img/d6-hikari-3.webp",
        "caption": "ซุ้มไฟเกล็ดหิมะริมนากาโนชิมะ",
        "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance05.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance05.jpg",
+       "bg": "#232626"
       },
       {
        "src": "img/d6-hikari-4.webp",
        "caption": "หอประชุมกลางยามค่ำคืน",
        "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance12.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance12.jpg",
+       "bg": "#29261e"
       }
      ],
      "season": "OSAKA Hikari Renaissance 2026 · 11–25 ธ.ค. · ฉายภาพ 17:30–21:30"
@@ -1341,19 +1458,22 @@
        "src": "img/d6-midosuji-1.webp",
        "caption": "แถวต้นไม้ประดับไฟสีฟ้าริมถนนมิโดสุจิ",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:MIDOSUJI_ILLUMINATION_2019_(9).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:MIDOSUJI_ILLUMINATION_2019_(9).jpg",
+       "bg": "#453d3e"
       },
       {
        "src": "img/d6-midosuji-2.webp",
        "caption": "ถนนมิโดสุจิยามค่ำคืนกับไฟประดับ",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:MIDOSUJI_ILLUMINATION_2019_(7).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:MIDOSUJI_ILLUMINATION_2019_(7).jpg",
+       "bg": "#4b4341"
       },
       {
        "src": "img/d6-midosuji-3.webp",
        "caption": "แสงไฟส่องสว่างเรียงรายตามต้นแปะก๊วย",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Midosuji_illumination_2022.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Midosuji_illumination_2022.jpg",
+       "bg": "#807660"
       }
      ],
      "season": "Midosuji Illumination 2026 · ถึง 31 ธ.ค. · ทุกคืนตั้งแต่ 17:00"
@@ -1370,19 +1490,22 @@
        "src": "img/d6-genroku-1.webp",
        "caption": "สายพานซูชิหมุนพร้อมจานหลากสี (ภาพประกอบ)",
        "credit": "JIP · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Conveyor_belt_sushi_at_Mashiro_Sushi.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Conveyor_belt_sushi_at_Mashiro_Sushi.jpg",
+       "bg": "#6d6148"
       },
       {
        "src": "img/d6-genroku-2.webp",
        "caption": "นิกิริทูน่าโอโทโรสุดฉ่ำ (ภาพประกอบ)",
        "credit": "Zheng Zhou · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tuna)_Nigiri.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tuna)_Nigiri.jpg",
+       "bg": "#81644c"
       },
       {
        "src": "img/d6-genroku-3.webp",
        "caption": "ซูชิหน้าปลาสดจัดจาน (ภาพประกอบ)",
        "credit": "Asok5 from Budapest, Hungary · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nigiri_Moriawase_(Sushi_Sei)_(42217840971).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nigiri_Moriawase_(Sushi_Sei)_(42217840971).jpg",
+       "bg": "#a78585"
       }
      ],
      "meal": "มื้อค่ำ",
@@ -1448,25 +1571,29 @@
        "src": "img/d7-yasaka-1.webp",
        "caption": "เวทีชิชิบุไตรูปหัวสิงโต",
        "credit": "KENPEI · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Namba-yasaka-jinja_shishibutai.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Namba-yasaka-jinja_shishibutai.jpg",
+       "bg": "#797872"
       },
       {
        "src": "img/d7-yasaka-2.webp",
        "caption": "เวทีหัวสิงโตยักษ์ที่ศาลเจ้านัมบะยาซากะ",
        "credit": "Hyppolyte de Saint-Rambert · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Namba_Yasaka_jinja_(Osaka_Naniwa-ku)_Shrine_hdsr_S5_l10.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Namba_Yasaka_jinja_(Osaka_Naniwa-ku)_Shrine_hdsr_S5_l10.jpg",
+       "bg": "#757976"
       },
       {
        "src": "img/d7-yasaka-3.webp",
        "caption": "หัวสิงโตยักษ์ ดวงตาโดดเด่น",
        "credit": "Ethan Doyle White · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Eye_of_the_Lion_at_Namba_Yasaka_Shrine,_Osaka.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Eye_of_the_Lion_at_Namba_Yasaka_Shrine,_Osaka.jpg",
+       "bg": "#847b75"
       },
       {
        "src": "img/d7-yasaka-4.webp",
        "caption": "บรรยากาศภายในศาลเจ้า",
        "credit": "Hyppolyte de Saint-Rambert · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Namba_Yasaka_jinja_(Osaka_Naniwa-ku)_Shrine_hdsr_S5_l05.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Namba_Yasaka_jinja_(Osaka_Naniwa-ku)_Shrine_hdsr_S5_l05.jpg",
+       "bg": "#65635c"
       }
      ]
     },
@@ -1482,19 +1609,22 @@
        "src": "img/d7-kuromon-1.webp",
        "caption": "อาหารทะเลสดๆ ที่ตลาดคุโรมง",
        "credit": "Choi2451 · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market,_Osaka_on_June_7th,_2017.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market,_Osaka_on_June_7th,_2017.jpg",
+       "bg": "#665244"
       },
       {
        "src": "img/d7-kuromon-2.webp",
        "caption": "บรรยากาศตลาดคุโรมง ร้านอาหารทะเลและของกิน",
        "credit": "ほっきー · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:黒門市場_2024(1).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:黒門市場_2024(1).jpg",
+       "bg": "#a39d99"
       },
       {
        "src": "img/d7-kuromon-3.webp",
        "caption": "แผงขายของกินในตลาดโอซาก้า",
        "credit": "SungMinSeung · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_market.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_market.jpg",
+       "bg": "#675f58"
       }
      ],
      "meal": "มื้อสาย",
@@ -1512,19 +1642,22 @@
        "src": "img/d7-shinsekai-1.webp",
        "caption": "ย่านชินเซไกและหอคอยสึเทนคาคุ",
        "credit": "Sakai Yayoi · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_and_Tsutenkaku_Tower.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_and_Tsutenkaku_Tower.jpg",
+       "bg": "#64555a"
       },
       {
        "src": "img/d7-shinsekai-2.webp",
        "caption": "ถนนชินเซไกยามค่ำคืน ป้ายไฟนีออน",
        "credit": "Dick Thomas Johnson · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_Tsutenkaku_at_night_2022-04-23.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_Tsutenkaku_at_night_2022-04-23.jpg",
+       "bg": "#776255"
       },
       {
        "src": "img/d7-shinsekai-4.webp",
        "caption": "บิลลิเคน เทพนำโชคแห่งชินเซไก",
        "credit": "Agnès Ching · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Billiken_in_downtown_Osaka.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Billiken_in_downtown_Osaka.jpg",
+       "bg": "#726257"
       }
      ]
     },
@@ -1540,25 +1673,29 @@
        "src": "img/d7-cafe-1.webp",
        "caption": "ถนนช้อปปิ้งชินไซบาชิสุจิ",
        "credit": "Louis Lo heyhayfoto · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji,_Osaka,_Japan_(Unsplash).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji,_Osaka,_Japan_(Unsplash).jpg",
+       "bg": "#718890"
       },
       {
        "src": "img/d7-cafe-2.webp",
        "caption": "ประตูชินไซบาชิสุจิยามค่ำ",
        "credit": "Wing1990hk · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji_Gate_Night_View_201407.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji_Gate_Night_View_201407.jpg",
+       "bg": "#594d4b"
       },
       {
        "src": "img/d7-cafe-3.webp",
        "caption": "ถนนช้อปปิ้งชินไซบาชิสุจิ แสงยามเย็น",
        "credit": "Don Ramey Logan · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg",
+       "bg": "#7a676e"
       },
       {
        "src": "img/d7-cafe-4.webp",
        "caption": "ร้านกาแฟสไตล์คิซซาเท็งญี่ปุ่น (ภาพประกอบ)",
        "credit": "Eugene Ormandy · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Cafe_Ramble.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Cafe_Ramble.jpg",
+       "bg": "#746e68"
       }
      ]
     },
@@ -1574,19 +1711,22 @@
        "src": "img/d7-rikimaru-1.webp",
        "caption": "เนื้อวากิวหั่นบางย่างบนเตา (ภาพประกอบ)",
        "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sankaku_beef_slice_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Sankaku_beef_slice_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg",
+       "bg": "#6a433d"
       },
       {
        "src": "img/d7-rikimaru-2.webp",
        "caption": "เนื้อสันในย่างยากินิกุ (ภาพประกอบ)",
        "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tomosankaku_beef_cut_on_a_yakiniku_grill_in_Shinjuku,_Tokyo.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tomosankaku_beef_cut_on_a_yakiniku_grill_in_Shinjuku,_Tokyo.jpg",
+       "bg": "#6a3f3d"
       },
       {
        "src": "img/d7-rikimaru-3.webp",
        "caption": "เนื้อสไลซ์ลายหินอ่อนย่างร้อนๆ (ภาพประกอบ)",
        "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tatebara_beef_slices_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tatebara_beef_slices_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg",
+       "bg": "#734c44"
       }
      ],
      "meal": "มื้อค่ำ",
@@ -1604,19 +1744,22 @@
        "src": "img/d7-lights-1.webp",
        "caption": "แสงไฟอิลลูมิเนชันที่นัมบะพาร์ค",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:The_illuminations_at_Namba_Parks_(1).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:The_illuminations_at_Namba_Parks_(1).jpg",
+       "bg": "#3b355c"
       },
       {
        "src": "img/d7-lights-2.webp",
        "caption": "สวนขั้นบันไดนัมบะพาร์คประดับไฟ",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:The_illuminations_at_Namba_Parks_(3).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:The_illuminations_at_Namba_Parks_(3).jpg",
+       "bg": "#4c5646"
       },
       {
        "src": "img/d7-lights-4.webp",
        "caption": "ไฟประดับสีสันสดใสในฤดูหนาว",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:The_illuminations_at_Namba_Parks_(6).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:The_illuminations_at_Namba_Parks_(6).jpg",
+       "bg": "#515d5f"
       }
      ],
      "season": "Namba Hikari Tabi 2026 · ถึง 14 ก.พ. 2027 · 17:00–24:00"
@@ -1667,19 +1810,22 @@
        "src": "img/d8-551-1.webp",
        "caption": "บุตะมันไส้หมูนุ่มๆ ของ 551 ฮอไร",
        "credit": "ภาพ: เว็บไซต์ทางการ 551 HORAI",
-       "page": "https://www.551horai.co.jp/"
+       "page": "https://www.551horai.co.jp/",
+       "bg": "#bc8c71"
       },
       {
        "src": "img/d8-551-2.webp",
        "caption": "ชีสเค้กนุ่มฟูของลุงริคุโร",
        "credit": "ノボホショコロトソ · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:りくろーおじさんのチーズケーキ(カット)1.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:りくろーおじさんのチーズケーキ(カット)1.jpg",
+       "bg": "#a38863"
       },
       {
        "src": "img/d8-551-3.webp",
        "caption": "ขนมจีบหมูนึ่งร้อนๆ",
        "credit": "ภาพ: เว็บไซต์ทางการ 551 HORAI",
-       "page": "https://www.551horai.co.jp/"
+       "page": "https://www.551horai.co.jp/",
+       "bg": "#d7aa75"
       }
      ],
      "meal": "ของฝาก",
@@ -1697,19 +1843,22 @@
        "src": "img/d8-kani-1.webp",
        "caption": "ซาชิมิปูสดหวานฉ่ำ (ภาพประกอบ)",
        "credit": "Nishimuraya Kinosaki Onsen · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Crab_Sashimi_(29578446944).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Crab_Sashimi_(29578446944).jpg",
+       "bg": "#af857f"
       },
       {
        "src": "img/d8-kani-2.webp",
        "caption": "ปูสดเสิร์ฟแบบซาชิมิ (ภาพประกอบ)",
        "credit": "Nishimuraya Kinosaki Onsen · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Matsuba_Crab_Sashimi_-_Kinosaki_Onsen_(30173177816).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Matsuba_Crab_Sashimi_-_Kinosaki_Onsen_(30173177816).jpg",
+       "bg": "#b09270"
       },
       {
        "src": "img/d8-kani-3.webp",
        "caption": "คอร์สปูเต็มรูปแบบสไตล์ไคเซกิ (ภาพประกอบ)",
        "credit": "Nishimuraya Kinosaki Onsen · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Fresh_Matsuba_Crab_Full_Course_Kaiseki_(22418491357).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Fresh_Matsuba_Crab_Full_Course_Kaiseki_(22418491357).jpg",
+       "bg": "#6e5857"
       }
      ],
      "meal": "มื้อกลางวัน",
@@ -1727,7 +1876,8 @@
        "src": "img/d8-bye-2.webp",
        "caption": "สนามบินคันไซยามพระอาทิตย์ตก",
        "credit": "Ken Eckert · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kansai_Airport_at_Sunset,_Osaka,_Japan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kansai_Airport_at_Sunset,_Osaka,_Japan.jpg",
+       "bg": "#654c40"
       }
      ]
     }
@@ -1777,7 +1927,8 @@
      "src": "img/e-ikayaki-1.webp",
      "caption": "อิกะยากิ ของเด็ดห้างฮันชิน",
      "credit": "経済特区 · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%E3%81%AE%E3%81%84%E3%81%8B%E7%84%BC%E3%81%8DIMG_20211230_113552.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E7%A5%9E%E7%99%BE%E8%B2%A8%E5%BA%97%E3%81%AE%E3%81%84%E3%81%8B%E7%84%BC%E3%81%8DIMG_20211230_113552.jpg",
+     "bg": "#8e8579"
     }
    ],
    "area": "Umeda · D1–2",
@@ -1793,19 +1944,22 @@
      "src": "img/e-mizuno-1.webp",
      "caption": "ยามาอิโมะยากิ เมนูซิกเนเจอร์",
      "credit": "ภาพ: เว็บไซต์ทางการ Mizuno",
-     "page": "https://www.mizuno-osaka.com/menu.html"
+     "page": "https://www.mizuno-osaka.com/menu.html",
+     "bg": "#b37c5d"
     },
     {
      "src": "img/e-mizuno-2.webp",
      "caption": "โอโคโนมิยากิหน้าตาน่ากิน",
      "credit": "ภาพ: เว็บไซต์ทางการ Mizuno",
-     "page": "https://www.mizuno-osaka.com/menu.html"
+     "page": "https://www.mizuno-osaka.com/menu.html",
+     "bg": "#846c3f"
     },
     {
      "src": "img/e-mizuno-3.webp",
      "caption": "โอโคโนมิยากิร้อนๆ จากเตา",
      "credit": "ภาพ: เว็บไซต์ทางการ Mizuno",
-     "page": "https://www.mizuno-osaka.com/menu.html"
+     "page": "https://www.mizuno-osaka.com/menu.html",
+     "bg": "#795837"
     }
    ],
    "area": "Dotonbori · D3, D7",
@@ -1821,19 +1975,22 @@
      "src": "img/e-jiyuken-1.webp",
      "caption": "แกงกะหรี่ผสมข้าวราดไข่ดิบ",
      "credit": "LoveIsAroundTheWorld · CC BY 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Jiyuken_curry_rice_20100320.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Jiyuken_curry_rice_20100320.jpg",
+     "bg": "#b5a078"
     },
     {
      "src": "img/e-jiyuken-2.webp",
      "caption": "เมอิบุตสึกะหรี่ของจิยูเก็น",
      "credit": "南宮博士 from Nanba, Osaka · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Jiyuken_curry_rice_by_%E5%8D%97%E5%AE%AE%E5%8D%9A%E5%A3%AB_in_Osaka.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Jiyuken_curry_rice_by_%E5%8D%97%E5%AE%AE%E5%8D%9A%E5%A3%AB_in_Osaka.jpg",
+     "bg": "#8c522c"
     },
     {
      "src": "img/e-jiyuken-3.webp",
      "caption": "ตู้โชว์เมนูหน้าร้าน",
      "credit": "くろふね · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:%E5%90%8D%E7%89%A9%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E8%87%AA%E7%94%B1%E8%BB%92%EF%BC%89.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:%E5%90%8D%E7%89%A9%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E8%87%AA%E7%94%B1%E8%BB%92%EF%BC%89.jpg",
+     "bg": "#b7a993"
     }
    ],
    "area": "Namba · D8",
@@ -1849,19 +2006,22 @@
      "src": "img/e-daruma-1.webp",
      "caption": "คุชิคัตสึทอดกรอบสไตล์ชินเซไก",
      "credit": "Aiko99ann · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:KushikatsuDaruma01.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:KushikatsuDaruma01.jpg",
+     "bg": "#6c5430"
     },
     {
      "src": "img/e-daruma-2.webp",
      "caption": "คุชิคัตสึกับซอสจิ้มหลายแบบ (ภาพประกอบ)",
      "credit": "chrisada · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kushikatsu_(3603151166).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Kushikatsu_(3603151166).jpg",
+     "bg": "#4a412f"
     },
     {
      "src": "img/e-daruma-3.webp",
      "caption": "ลุงดารุมะ ตัวแทนของร้าน",
      "credit": "ภาพ: เว็บไซต์ทางการ Kushikatsu Daruma",
-     "page": "https://www.kushikatu-daruma.com/"
+     "page": "https://www.kushikatu-daruma.com/",
+     "bg": "#70615d"
     }
    ],
    "area": "Shinsekai · D7",
@@ -1877,19 +2037,22 @@
      "src": "img/e-kurogin-1.webp",
      "caption": "มากุโระด้งหน้าทูน่าสด (ภาพประกอบ)",
      "credit": "Misei sen · CC BY 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Maguro_don.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Maguro_don.jpg",
+     "bg": "#814939"
     },
     {
      "src": "img/e-kurogin-2.webp",
      "caption": "โอโทโร ทูน่าติดมันละลายในปาก (ภาพประกอบ)",
      "credit": "Zheng Zhou · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tuna)_Nigiri.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Maguro_Otoro_(fatty_tuna)_Nigiri.jpg",
+     "bg": "#81644c"
     },
     {
      "src": "img/e-kurogin-3.webp",
      "caption": "อาหารทะเลสดที่ตลาดคุโรมง",
      "credit": "Choi2451 · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market,_Osaka_on_June_7th,_2017.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Seafood_in_Kuromon_Market,_Osaka_on_June_7th,_2017.jpg",
+     "bg": "#665244"
     }
    ],
    "area": "Kuromon · D7",
@@ -1905,19 +2068,22 @@
      "src": "img/e-kinopio-1.webp",
      "caption": "เมนูน่ารักที่ Kinopio's Cafe",
      "credit": "Avatar5991 · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Lunch_at_Kinopio%27s_Cafe.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Lunch_at_Kinopio%27s_Cafe.jpg",
+     "bg": "#b08e6f"
     },
     {
      "src": "img/e-kinopio-2.webp",
      "caption": "Super Nintendo World ยามเย็น",
      "credit": "Japanexperterna.se · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Super_Nintendo_World_Theme_Park_at_USJ_Osaka_Evening_Sky.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Super_Nintendo_World_Theme_Park_at_USJ_Osaka_Evening_Sky.jpg",
+     "bg": "#776355"
     },
     {
      "src": "img/e-kinopio-3.webp",
      "caption": "มุมกว้างของโซน Super Nintendo World",
      "credit": "Jpatokal · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:USJ_Super_Nintendo_World_overview.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:USJ_Super_Nintendo_World_overview.jpg",
+     "bg": "#71797f"
     }
    ],
    "area": "USJ · D4 กลุ่มเด็ก",
@@ -1933,19 +2099,22 @@
      "src": "img/e-broomsticks-1.webp",
      "caption": "บัตเตอร์เบียร์ เครื่องดื่มสุดฮิต (ภาพประกอบ)",
      "credit": "HarshLight from San Jose, CA, USA · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Butterbeer!_(29066680340).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Butterbeer!_(29066680340).jpg",
+     "bg": "#5c5841"
     },
     {
      "src": "img/e-broomsticks-2.webp",
      "caption": "บรรยากาศในร้านสไตล์พับเวทมนตร์ (ภาพประกอบ)",
      "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Wizarding_World_of_Harry_Potter_-_cauldron_inside_the_Three_Broomsticks_(5013551161).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Wizarding_World_of_Harry_Potter_-_cauldron_inside_the_Three_Broomsticks_(5013551161).jpg",
+     "bg": "#483320"
     },
     {
      "src": "img/e-broomsticks-3.webp",
      "caption": "โคมไฟและโถงร้านแบบมนตร์ขลัง (ภาพประกอบ)",
      "credit": "The Conmunity - Pop Culture Geek from Los Angeles, CA, USA · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Wizarding_World_of_Harry_Potter_-_inside_the_Three_Broomsticks_(5014152146).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Wizarding_World_of_Harry_Potter_-_inside_the_Three_Broomsticks_(5014152146).jpg",
+     "bg": "#4f4741"
     }
    ],
    "area": "USJ · D4 กลุ่มเด็ก",
@@ -1961,19 +2130,22 @@
      "src": "img/e-shizuka-1.webp",
      "caption": "คามาเมชิหม้อเหล็กหน้าเจ็ดอย่าง",
      "credit": "ภาพ: เว็บไซต์ทางการ Kamameshi Shizuka",
-     "page": "https://kamameshi-shizuka.jp/"
+     "page": "https://kamameshi-shizuka.jp/",
+     "bg": "#736261"
     },
     {
      "src": "img/e-shizuka-2.webp",
      "caption": "คามาเมชิหน้าหอยนางรม",
      "credit": "ภาพ: เว็บไซต์ทางการ Kamameshi Shizuka",
-     "page": "https://kamameshi-shizuka.jp/"
+     "page": "https://kamameshi-shizuka.jp/",
+     "bg": "#8c8271"
     },
     {
      "src": "img/e-shizuka-3.webp",
      "caption": "ชุดคามาเมชิพร้อมเครื่องเคียง",
      "credit": "ภาพ: เว็บไซต์ทางการ Kamameshi Shizuka",
-     "page": "https://kamameshi-shizuka.jp/"
+     "page": "https://kamameshi-shizuka.jp/",
+     "bg": "#a6797b"
     }
    ],
    "area": "Nara · D2",
@@ -1989,19 +2161,22 @@
      "src": "img/e-mikikeiran-1.webp",
      "caption": "ไข่ม้วนดาชิมากิหอมนุ่ม (ภาพประกอบ)",
      "credit": "june29 · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Dashimaki_tamago_by_june29.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Dashimaki_tamago_by_june29.jpg",
+     "bg": "#736733"
     },
     {
      "src": "img/e-mikikeiran-2.webp",
      "caption": "ไข่ม้วนเรียงถาดรอเสิร์ฟ (ภาพประกอบ)",
      "credit": "bangdoll · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Tamagoyaki_(33210964396).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tamagoyaki_(33210964396).jpg",
+     "bg": "#867a4c"
     },
     {
      "src": "img/e-mikikeiran-3.webp",
      "caption": "ตลาดนิชิกิ เกียวโต",
      "credit": "Kazutaka NAKANO · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_Kazutaka_NAKANO_in_Kyoto.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_Kazutaka_NAKANO_in_Kyoto.jpg",
+     "bg": "#745136"
     }
    ],
    "area": "Nishiki · D5",
@@ -2017,19 +2192,22 @@
      "src": "img/e-hisago-1.webp",
      "caption": "โอยาโกะด้ง ข้าวหน้าไก่ไข่ (ภาพประกอบ)",
      "credit": "Ocdp · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg",
+     "bg": "#8a7946"
     },
     {
      "src": "img/e-hisago-2.webp",
      "caption": "ชุดโอยาโกะด้งพร้อมซุป (ภาพประกอบ)",
      "credit": "Ocdp · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Oyakodon_004.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Oyakodon_004.jpg",
+     "bg": "#89693a"
     },
     {
      "src": "img/e-hisago-3.webp",
      "caption": "ไข่ฟูนุ่มราดข้าวร้อนๆ (ภาพประกอบ)",
      "credit": "Ocdp · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Oyakodon_005.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Oyakodon_005.jpg",
+     "bg": "#a78646"
     }
    ],
    "area": "Gion · D5",
@@ -2047,13 +2225,15 @@
      "src": "img/c-nakatanidou-1.webp",
      "caption": "ตำโมจิความเร็วสูงที่นารา",
      "credit": "https://www.flickr.com/people/marufish/ · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Sanjodori_Nakatanido.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Sanjodori_Nakatanido.jpg",
+     "bg": "#7f5c3f"
     },
     {
      "src": "img/c-nakatanidou-3.webp",
      "caption": "ตำโมจิสดๆ ต่อหน้าลูกค้า (ภาพประกอบ)",
      "credit": "Dimethylsulfoxid · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Mochi_Herstellung.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Mochi_Herstellung.jpg",
+     "bg": "#4b3a31"
     }
    ],
    "area": "Nara · D2",
@@ -2069,19 +2249,22 @@
      "src": "img/c-kitahama-1.webp",
      "caption": "อาคารอิฐสไตล์อังกฤษปี 1912",
      "credit": "Bittercup · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kitahama-Retro.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Kitahama-Retro.jpg",
+     "bg": "#585047"
     },
     {
      "src": "img/c-kitahama-2.webp",
      "caption": "สโคนและชาแบบอังกฤษ (ภาพประกอบ)",
      "credit": "AlphaLemur · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Scones_and_tea.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Scones_and_tea.jpg",
+     "bg": "#767165"
     },
     {
      "src": "img/c-kitahama-3.webp",
      "caption": "ชุดชายามบ่ายพร้อมครีม (ภาพประกอบ)",
      "credit": "(Liyster) · CC BY 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Devonshire_tea.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Devonshire_tea.jpg",
+     "bg": "#786a5d"
     }
    ],
    "area": "Kitahama · D6",
@@ -2097,19 +2280,22 @@
      "src": "img/c-meoto-1.webp",
      "caption": "เซ็นไซสองถ้วย ตำนานคู่รักแห่งโฮเซนจิ",
      "credit": "m-louis .® from Osaka, Japan · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%AB%E5%A9%A6%E5%96%84%E5%93%89_(40428301184).jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%AB%E5%A9%A6%E5%96%84%E5%93%89_(40428301184).jpg",
+     "bg": "#c98b41"
     },
     {
      "src": "img/c-meoto-2.webp",
      "caption": "ซอยโฮเซนจิยามค่ำคืน",
      "credit": "Choi2451 · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Hozenji_Yokocho_at_night.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Hozenji_Yokocho_at_night.jpg",
+     "bg": "#544133"
     },
     {
      "src": "img/c-meoto-3.webp",
      "caption": "เซ็นไซโมจิในซุปถั่วแดงหวาน (ภาพประกอบ)",
      "credit": "サフィル · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Japanese_zenzai_with_rice_cake.JPG"
+     "page": "https://commons.wikimedia.org/wiki/File:Japanese_zenzai_with_rice_cake.JPG",
+     "bg": "#9e9790"
     }
    ],
    "area": "Hozenji · D3",
@@ -2125,19 +2311,22 @@
      "src": "img/c-arabica-1.webp",
      "caption": "ร้าน % Arabica ฮิกาชิยามะ",
      "credit": "Takumi Ota · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:%25_Arabica_Kyoto_Higashiyama_by_Takumi_Ota.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:%25_Arabica_Kyoto_Higashiyama_by_Takumi_Ota.jpg",
+     "bg": "#827f7e"
     },
     {
      "src": "img/c-arabica-2.webp",
      "caption": "ถนนยาซากะกับเจดีย์ยาซากะ",
      "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+     "bg": "#7a6e66"
     },
     {
      "src": "img/c-arabica-3.webp",
      "caption": "ลาเต้หอมๆ แก้วสวย (ภาพประกอบ)",
      "credit": "Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:At_Kyoto_2024_273.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:At_Kyoto_2024_273.jpg",
+     "bg": "#95826f"
     }
    ],
    "area": "Higashiyama · D5",
@@ -2153,19 +2342,22 @@
      "src": "img/c-macchahouse-1.webp",
      "caption": "ขนมมัทฉะสไตล์ MACCHA HOUSE",
      "credit": "ภาพ: เว็บไซต์ทางการ MACCHA HOUSE",
-     "page": "https://maccha-house.com/"
+     "page": "https://maccha-house.com/",
+     "bg": "#cccab3"
     },
     {
      "src": "img/c-macchahouse-2.webp",
      "caption": "ทีรามิสุมัทฉะ (ภาพประกอบ)",
      "credit": "Gzzz · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Matcha_tiramisu.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Matcha_tiramisu.jpg",
+     "bg": "#bc9976"
     },
     {
      "src": "img/c-macchahouse-3.webp",
      "caption": "ถนนซันเน็นซากะ ใกล้ร้าน",
      "credit": "Aporon999 · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Sannenzaka-kyoto.JPG"
+     "page": "https://commons.wikimedia.org/wiki/File:Sannenzaka-kyoto.JPG",
+     "bg": "#64615f"
     }
    ],
    "area": "Sannenzaka · D5",
@@ -2181,19 +2373,22 @@
      "src": "img/c-konnamonja-1.webp",
      "caption": "โดนัทเต้าหู้นมถั่วเหลืองลูกเล็ก (ภาพประกอบ)",
      "credit": "円周率３パーセント · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:%E3%83%88%E3%83%83%E3%83%97%E3%83%AF%E3%83%B3_%E8%B1%86%E4%B9%B3%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84%E3%83%9C%E3%83%BC%E3%83%AB_c20250520.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:%E3%83%88%E3%83%83%E3%83%97%E3%83%AF%E3%83%B3_%E8%B1%86%E4%B9%B3%E3%83%89%E3%83%BC%E3%83%8A%E3%83%84%E3%83%9C%E3%83%BC%E3%83%AB_c20250520.jpg",
+     "bg": "#bd9a8f"
     },
     {
      "src": "img/c-konnamonja-2.webp",
      "caption": "ตลาดนิชิกิ ย่านกินของอร่อย",
      "credit": "ignis · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_Kyoto_JPN.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_Kyoto_JPN.jpg",
+     "bg": "#463324"
     },
     {
      "src": "img/c-konnamonja-3.webp",
      "caption": "เดินเล่นตลาดนิชิกิ",
      "credit": "江戸村のとくぞう · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba-1.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba-1.jpg",
+     "bg": "#605242"
     }
    ],
    "area": "Nishiki · D5",
@@ -2209,19 +2404,22 @@
      "src": "img/c-kagizen-1.webp",
      "caption": "คุซุคิริเส้นแป้งโปร่งใสราดน้ำตาลดำ (ภาพประกอบ)",
      "credit": "yajico from Gion, Higashiyama, Kyoto · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kudzu-kiri_by_yajico_in_Kyoto.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Kudzu-kiri_by_yajico_in_Kyoto.jpg",
+     "bg": "#555048"
     },
     {
      "src": "img/c-kagizen-2.webp",
      "caption": "คุซุคิริเสิร์ฟแบบดั้งเดิม (ภาพประกอบ)",
      "credit": "hirotomo from Yoshino, Nara · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kudzu-kiri_by_hirotomo_in_Nara.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Kudzu-kiri_by_hirotomo_in_Nara.jpg",
+     "bg": "#6d6253"
     },
     {
      "src": "img/c-kagizen-3.webp",
      "caption": "บรรยากาศร้านคาจิเซ็นสาขาหลัก",
      "credit": "ภาพ: เว็บไซต์ทางการ Kagizen Yoshifusa",
-     "page": "https://www.kagizen.co.jp/pages/shops-honten"
+     "page": "https://www.kagizen.co.jp/pages/shops-honten",
+     "bg": "#52311f"
     }
    ],
    "area": "Gion · D5",
@@ -2237,19 +2435,22 @@
      "src": "img/c-tsujiri-1.webp",
      "caption": "พาร์เฟต์มัทฉะกับถั่วแดง (ภาพประกอบ)",
      "credit": "先従隗始 · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Ogura_Maccha_Parfait_20230717.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Ogura_Maccha_Parfait_20230717.jpg",
+     "bg": "#574132"
     },
     {
      "src": "img/c-tsujiri-2.webp",
      "caption": "พาร์เฟต์มัทฉะซอฟต์เสิร์ฟ (ภาพประกอบ)",
      "credit": "Misaochan2 · CC BY 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Matcha_parfait_at_dessert_parlour_in_Brisbane.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Matcha_parfait_at_dessert_parlour_in_Brisbane.jpg",
+     "bg": "#816a52"
     },
     {
      "src": "img/c-tsujiri-3.webp",
      "caption": "ร้านชา Saryo Tsujiri กิออน",
      "credit": "ภาพ: เว็บไซต์ทางการ Gion Tsujiri",
-     "page": "https://www.giontsujiri.co.jp/store/saryotsujiri-honten/"
+     "page": "https://www.giontsujiri.co.jp/store/saryotsujiri-honten/",
+     "bg": "#93723b"
     }
    ],
    "area": "Gion · D5",
@@ -2265,19 +2466,22 @@
      "src": "img/c-tokichi-1.webp",
      "caption": "พาร์เฟต์มัทฉะที่อุจิ",
      "credit": "HAGAT hOMSZE · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_cafe_%E7%B6%A0%E8%8C%B6%E7%94%9C%E5%93%81_Matcha_cream_June_2026_N13P_06.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_cafe_%E7%B6%A0%E8%8C%B6%E7%94%9C%E5%93%81_Matcha_cream_June_2026_N13P_06.jpg",
+     "bg": "#7c7251"
     },
     {
      "src": "img/c-tokichi-2.webp",
      "caption": "เยลลี่ชาเขียวนามะฉะในกระบอกไม้ไผ่",
      "credit": "HAGAT hOMSZE · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_cafe_%E7%B6%A0%E8%8C%B6%E7%94%9C%E5%93%81_Matcha_cream_June_2026_N13P_13.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_cafe_%E7%B6%A0%E8%8C%B6%E7%94%9C%E5%93%81_Matcha_cream_June_2026_N13P_13.jpg",
+     "bg": "#7c7d52"
     },
     {
      "src": "img/c-tokichi-3.webp",
      "caption": "ห้องนั่งในร้านนากามูระ โทคิจิ",
      "credit": "HAGAT hOMSZE · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_Restaurant_June_2026_N13P_07.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E4%BA%AC%E9%83%BD_Kyoto_%E5%AE%87%E6%B2%BB%E5%9F%8E_Uji-shi_Uji_Myouraku_shop_Nakamura_Tokichi_Honten_Tea_House_Restaurant_June_2026_N13P_07.jpg",
+     "bg": "#6c5d56"
     }
    ],
    "area": "Uji · D6",
@@ -2293,19 +2497,22 @@
      "src": "img/c-tsuen-1.webp",
      "caption": "ร้านชาโบราณริมสะพานอุจิ",
      "credit": "Ctny · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg",
+     "bg": "#566c81"
     },
     {
      "src": "img/c-tsuen-2.webp",
      "caption": "ร้านชาซึเอ็นที่อุจิ",
      "credit": "Miya.m · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Tea_restrant_Tuu-en_01.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Tea_restrant_Tuu-en_01.jpg",
+     "bg": "#7f8181"
     },
     {
      "src": "img/c-tsuen-3.webp",
      "caption": "ของตกแต่งโบราณในร้าน",
      "credit": "Miya.m · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Old_turube_01.jpg"
+     "page": "https://commons.wikimedia.org/wiki/File:Old_turube_01.jpg",
+     "bg": "#96685e"
     }
    ],
    "area": "Uji · D6",
@@ -2330,19 +2537,22 @@
        "src": "img/d2-nintendo-1.webp",
        "caption": "ร้าน Nintendo OSAKA ป้ายสีแดงเด่น",
        "credit": "ภาพ: เว็บไซต์ทางการ Nintendo (Nintendo OSAKA)",
-       "page": "https://www.nintendo.com/jp/officialstore/"
+       "page": "https://www.nintendo.com/jp/officialstore/",
+       "bg": "#d4787b"
       },
       {
        "src": "img/d2-nintendo-2.webp",
        "caption": "โซนสินค้าเกมภายในร้าน",
        "credit": "ภาพ: เว็บไซต์ทางการ Nintendo (Nintendo OSAKA)",
-       "page": "https://www.nintendo.com/jp/officialstore/"
+       "page": "https://www.nintendo.com/jp/officialstore/",
+       "bg": "#dab1b3"
       },
       {
        "src": "img/d2-nintendo-3.webp",
        "caption": "ตัวพิกมินจัดแสดงในร้าน",
        "credit": "ภาพ: เว็บไซต์ทางการ Nintendo (Nintendo OSAKA)",
-       "page": "https://www.nintendo.com/jp/officialstore/"
+       "page": "https://www.nintendo.com/jp/officialstore/",
+       "bg": "#ccafae"
       }
      ],
      "kind": "shop"
@@ -2357,13 +2567,15 @@
        "src": "img/x-yodobashi-1.webp",
        "caption": "ห้างโยโดบาชิ อุเมดะ ตอนกลางวัน",
        "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yodobashi_Umeda_4.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Yodobashi_Umeda_4.JPG",
+       "bg": "#6d7074"
       },
       {
        "src": "img/x-yodobashi-2.webp",
        "caption": "อาคารโยโดบาชิและตึกสูงข้างเคียง",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:YODOBASHI_UMEDA_TOWER.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:YODOBASHI_UMEDA_TOWER.jpg",
+       "bg": "#697b88"
       }
      ],
      "area": "umeda",
@@ -2379,19 +2591,22 @@
        "src": "img/x-hankyu-1.webp",
        "caption": "อาคารห้างฮังคิวอุเมดะ",
        "credit": "Own work · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Hankyu.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Hankyu.JPG",
+       "bg": "#84837c"
       },
       {
        "src": "img/x-hankyu-2.webp",
        "caption": "ห้างฮังคิวข้างตึกกระจก",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Umeda_-_panoramio_-_DVMG_(4).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_-_panoramio_-_DVMG_(4).jpg",
+       "bg": "#626a67"
       },
       {
        "src": "img/x-hankyu-3.webp",
        "caption": "โถงทางเดินซุ้มโค้งที่ฮังคิวอุเมดะ",
        "credit": "Ogiyoshisan · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Xmas_from_Umeda_Hankyu1_DSCN3954_20121123.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Xmas_from_Umeda_Hankyu1_DSCN3954_20121123.JPG",
+       "bg": "#765e42"
       }
      ],
      "area": "umeda",
@@ -2407,19 +2622,22 @@
        "src": "img/x-hepfive-1.webp",
        "caption": "ชิงช้าสวรรค์แดง HEP FIVE ยามค่ำคืน",
        "credit": "Mc681 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:HEP_at_Night_in_201408.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:HEP_at_Night_in_201408.JPG",
+       "bg": "#776a6b"
       },
       {
        "src": "img/x-hepfive-2.webp",
        "caption": "HEP FIVE และชิงช้าสวรรค์ยามกลางวัน",
        "credit": "Mc681 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:HEP-FIVE_in_201409_001.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:HEP-FIVE_in_201409_001.JPG",
+       "bg": "#7d8ea1"
       },
       {
        "src": "img/x-hepfive-3.webp",
        "caption": "ชิงช้าสวรรค์บนดาดฟ้าห้าง",
        "credit": "Mc681 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:HEP_Five_in_201411.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:HEP_Five_in_201411.JPG",
+       "bg": "#93979d"
       }
      ],
      "area": "umeda",
@@ -2435,19 +2653,22 @@
        "src": "img/x-grandgreen-1.webp",
        "caption": "สนามหญ้ากว้างอุเมะคิตะพาร์ค",
        "credit": "Aos.1905 · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Umekita_Park_South_Park,_Rohto_Heart_Square_Umekita,_and_Grand_Green_Osaka_South_Building.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Umekita_Park_South_Park,_Rohto_Heart_Square_Umekita,_and_Grand_Green_Osaka_South_Building.jpg",
+       "bg": "#80826a"
       },
       {
        "src": "img/x-grandgreen-2.webp",
        "caption": "สวนหญ้ากับตึกสูงรอบสวน",
        "credit": "掬茶 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_from_Grand_Green_Osaka_20250831.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building_from_Grand_Green_Osaka_20250831.jpg",
+       "bg": "#6f9ebb"
       },
       {
        "src": "img/x-grandgreen-3.webp",
        "caption": "ตึกกระจกใต้ฟ้าสดใส",
        "credit": "掬茶 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Grand_Green_Osaka_20250831.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Grand_Green_Osaka_20250831.jpg",
+       "bg": "#3f86b7"
       }
      ],
      "area": "umeda",
@@ -2472,19 +2693,22 @@
        "src": "img/x-higashimuki-1.webp",
        "caption": "ถนนช้อปปิ้งฮิงาชิมุกิในนารา",
        "credit": "shankar s. · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kintetsu-Nara_Station_plaza_and_Higashimuki_Shotengai_2019-04-20.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kintetsu-Nara_Station_plaza_and_Higashimuki_Shotengai_2019-04-20.jpg",
+       "bg": "#646363"
       },
       {
        "src": "img/x-higashimuki-2.webp",
        "caption": "ซุ้มโลหะรูปกวางสัญลักษณ์นารา",
        "credit": "AEONseven&amp;i · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Higashimuki-arcade.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Higashimuki-arcade.JPG",
+       "bg": "#8a8685"
       },
       {
        "src": "img/x-higashimuki-3.webp",
        "caption": "ซุ้มทางเข้าถนนช้อปปิ้งฝั่งเหนือ",
        "credit": "Kochizufan · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Higashimuki_Kita_Mall_in_Nara.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Higashimuki_Kita_Mall_in_Nara.jpg",
+       "bg": "#656560"
       }
      ],
      "area": "nara",
@@ -2500,13 +2724,15 @@
        "src": "img/x-nigatsudo-1.webp",
        "caption": "ห้องโถงนิกัตสึโดบนเนินเหนือวัดโทไดจิ",
        "credit": "Christophe95 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nigatsu-dō_at_Todaiji_1.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nigatsu-dō_at_Todaiji_1.jpg",
+       "bg": "#787c76"
       },
       {
        "src": "img/x-nigatsudo-2.webp",
        "caption": "รายละเอียดลวดลายบนหลังคาวัด",
        "credit": "Hyppolyte de Saint-Rambert · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nigatsu-dō_Todaiji_HDSR_IMG_3710.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nigatsu-dō_Todaiji_HDSR_IMG_3710.jpg",
+       "bg": "#595655"
       }
      ],
      "area": "nara",
@@ -2522,19 +2748,22 @@
        "src": "img/x-kasuga-1.webp",
        "caption": "อาคารแดงชาดกับโคมที่แขวนอยู่",
        "credit": "Gzzz · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Lanterns_Kasuga-taisha_Nara.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Lanterns_Kasuga-taisha_Nara.jpg",
+       "bg": "#8c4835"
       },
       {
        "src": "img/x-kasuga-2.webp",
        "caption": "โคมหินเรียงรายในป่าศาลเจ้าคาสุงะ",
        "credit": "Cun Cun · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kasuga_Taisha_stone_lanterns.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kasuga_Taisha_stone_lanterns.jpg",
+       "bg": "#5a6446"
       },
       {
        "src": "img/x-kasuga-3.webp",
        "caption": "กวางนาราท่ามกลางโคมหิน",
        "credit": "Zairon · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nara_Kasuga-taisha_Lanterns_&_Deer_01.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nara_Kasuga-taisha_Lanterns_&_Deer_01.jpg",
+       "bg": "#746a5b"
       }
      ],
      "area": "nara",
@@ -2550,19 +2779,22 @@
        "src": "img/x-isuien-1.webp",
        "caption": "สระน้ำและเนินเขาในสวนอิซุยเอ็น",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Isuien_Nara02bs4592.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Isuien_Nara02bs4592.jpg",
+       "bg": "#72775a"
       },
       {
        "src": "img/x-isuien-2.webp",
        "caption": "ทางหินสำหรับเดินข้ามสระ",
        "credit": "KimonBerlin · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Isuien_garden_in_Nara_(11140589226).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Isuien_garden_in_Nara_(11140589226).jpg",
+       "bg": "#5b5940"
       },
       {
        "src": "img/x-isuien-3.webp",
        "caption": "ใบไม้เปลี่ยนสีริมสระในสวน",
        "credit": "KimonBerlin · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Isuien_garden_in_Nara_(11140584654).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Isuien_garden_in_Nara_(11140584654).jpg",
+       "bg": "#685134"
       }
      ],
      "area": "nara",
@@ -2587,13 +2819,15 @@
        "src": "img/x-joterrace-1.webp",
        "caption": "มิไรซะ โอซาก้าโจ อาคารเก่าใกล้ปราสาท",
        "credit": "Mc681 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:MIRAIZA_OSAKA-JO_201909_001.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:MIRAIZA_OSAKA-JO_201909_001.jpg",
+       "bg": "#748088"
       },
       {
        "src": "img/x-joterrace-2.webp",
        "caption": "มิไรซะ โอซาก้าโจ ยามค่ำคืน",
        "credit": "Mc681 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:MIRAIZA_OSAKA-JO_201909_002.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:MIRAIZA_OSAKA-JO_201909_002.jpg",
+       "bg": "#29231e"
       }
      ],
      "area": "castle",
@@ -2609,19 +2843,22 @@
        "src": "img/x-hokoku-1.webp",
        "caption": "ศาลเจ้าโฮโคกุในปราสาทโอซาก้า",
        "credit": "Qian2007 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Hōkoku_Shrine_2024.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Hōkoku_Shrine_2024.jpg",
+       "bg": "#708897"
       },
       {
        "src": "img/x-hokoku-2.webp",
        "caption": "ประตูโทริอิหน้าศาลเจ้าโฮโคกุ",
        "credit": "POHAN CHEN · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Torii_of_Hōkoku_Shrine_in_Osaka,_Japan_-_Apr_29,_2010.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Torii_of_Hōkoku_Shrine_in_Osaka,_Japan_-_Apr_29,_2010.jpg",
+       "bg": "#838d9c"
       },
       {
        "src": "img/x-hokoku-3.webp",
        "caption": "ศาลหลักสีเขียวหลังคาโค้ง",
        "credit": "Jakub Hałun · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:20100715_Osaka_Hokoku_Shrine_2043.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:20100715_Osaka_Hokoku_Shrine_2043.jpg",
+       "bg": "#90908b"
       }
      ],
      "area": "castle",
@@ -2637,19 +2874,22 @@
        "src": "img/x-historymuseum-1.webp",
        "caption": "พิพิธภัณฑ์ประวัติศาสตร์โอซาก้า",
        "credit": "Sakai Yayoi · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Museum_of_History_ao.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Museum_of_History_ao.jpg",
+       "bg": "#5c6d7c"
       },
       {
        "src": "img/x-historymuseum-2.webp",
        "caption": "อาคารพิพิธภัณฑ์ข้างตึก NHK",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Museum_of_History_and_NHK_Osaka_Broadcasting_Center_Building.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Museum_of_History_and_NHK_Osaka_Broadcasting_Center_Building.jpg",
+       "bg": "#8a8b87"
       },
       {
        "src": "img/x-historymuseum-3.webp",
        "caption": "แบบจำลองพระราชวังโบราณนานิวะ",
        "credit": "Mauricio V. Genta · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ōsaka_Rekishi_Hakubutsukan_2023-09-01_(03).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Ōsaka_Rekishi_Hakubutsukan_2023-09-01_(03).jpg",
+       "bg": "#7c6655"
       }
      ],
      "area": "castle",
@@ -2674,19 +2914,22 @@
        "src": "img/d3-shinsaibashi-1.webp",
        "caption": "ถนนช้อปปิ้งมีหลังคาชินไซบาชิสุจิ",
        "credit": "Francisco Restivo from Porto, Portugal · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi-suji_(4793145349).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi-suji_(4793145349).jpg",
+       "bg": "#766c5e"
       },
       {
        "src": "img/d3-shinsaibashi-2.webp",
        "caption": "ป้ายไฟและซุ้มหลังคาถนนช้อปปิ้ง",
        "credit": "Don Ramey Logan · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg",
+       "bg": "#7a676e"
       },
       {
        "src": "img/d3-shinsaibashi-3.webp",
        "caption": "ย่านชินไซบาชิยามค่ำ",
        "credit": "そらみみ (Soramimi) · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji.JPG",
+       "bg": "#594f48"
       }
      ],
      "kind": "shop"
@@ -2701,19 +2944,22 @@
        "src": "img/x-parco-1.webp",
        "caption": "ชินไซบาชิ PARCO ยามค่ำ",
        "credit": "Mr.ちゅらさん · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:PARCO_Shinsaibashi_(2).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:PARCO_Shinsaibashi_(2).jpg",
+       "bg": "#4b443c"
       },
       {
        "src": "img/x-parco-2.webp",
        "caption": "ทางเข้าร้านชั้นล่าง PARCO",
        "credit": "Mr.ちゅらさん · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:PARCO_Shinsaibashi_(3).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:PARCO_Shinsaibashi_(3).jpg",
+       "bg": "#686f6b"
       },
       {
        "src": "img/x-parco-3.webp",
        "caption": "ทางเดินหน้าอาคาร PARCO",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:SHINSAIBASHI_PARCO_on_30th_September_2020.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:SHINSAIBASHI_PARCO_on_30th_September_2020.jpg",
+       "bg": "#716e6d"
       }
      ],
      "area": "namba",
@@ -2729,19 +2975,22 @@
        "src": "img/x-nambaparks-1.webp",
        "caption": "สวนระเบียงกลางห้างนัมบะพาร์ค",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Namba_parks04s3872.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Namba_parks04s3872.jpg",
+       "bg": "#586973"
       },
       {
        "src": "img/x-nambaparks-2.webp",
        "caption": "ขั้นบันไดสีเขียวสไตล์หุบเขา",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:150328_Namba_Parks_Osaka_Japan02s5.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:150328_Namba_Parks_Osaka_Japan02s5.jpg",
+       "bg": "#4b5555"
       },
       {
        "src": "img/x-nambaparks-3.webp",
        "caption": "ทางเดินและระเบียงชั้นบนของนัมบะพาร์ค",
        "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:NAMBA_PARKS.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:NAMBA_PARKS.jpg",
+       "bg": "#737370"
       }
      ],
      "area": "namba",
@@ -2757,19 +3006,22 @@
        "src": "img/x-donki-1.webp",
        "caption": "ดองกิโฮเต้ โดทงโบริ ริมคลอง",
        "credit": "kanesue · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:ドンキホーテ道頓堀店_-_panoramio_(2).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:ドンキホーテ道頓堀店_-_panoramio_(2).jpg",
+       "bg": "#716752"
       },
       {
        "src": "img/x-donki-2.webp",
        "caption": "ดองกิโฮเต้ยามค่ำริมคลองโดทงโบริ",
        "credit": "Laika ac from USA · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Laika_ac_Dotonbori_(8642499822).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Laika_ac_Dotonbori_(8642499822).jpg",
+       "bg": "#4c3f33"
       },
       {
        "src": "img/x-donki-3.webp",
        "caption": "วงล้อรูปไข่เหนือร้านดองกิ",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Don_Quijote,_Nanba_-_panoramio_(2).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Don_Quijote,_Nanba_-_panoramio_(2).jpg",
+       "bg": "#726e62"
       }
      ],
      "area": "namba",
@@ -2785,13 +3037,15 @@
        "src": "img/x-tombori-1.webp",
        "caption": "เรือล่องคลองโดทงโบริยามค่ำ",
        "credit": "そらみみ · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Dotomborigawa_River_from_Dotomboribashi_Bridge_at_night_(east).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Dotomborigawa_River_from_Dotomboribashi_Bridge_at_night_(east).jpg",
+       "bg": "#57545d"
       },
       {
        "src": "img/x-tombori-2.webp",
        "caption": "เรือแล่นผ่านคลองใต้สะพาน",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori_-_panoramio_(17).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori_-_panoramio_(17).jpg",
+       "bg": "#827e7a"
       }
      ],
      "area": "namba",
@@ -2807,19 +3061,22 @@
        "src": "img/x-amemura-1.webp",
        "caption": "ถนนอเมริกามุระยามเย็น",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Amemura_-_panoramio_(2).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Amemura_-_panoramio_(2).jpg",
+       "bg": "#575244"
       },
       {
        "src": "img/x-amemura-2.webp",
        "caption": "สี่แยกกลางย่านอเมริกามุระ",
        "credit": "Wpcpey · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Amerikamura_2014.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Amerikamura_2014.jpg",
+       "bg": "#7f817d"
       },
       {
        "src": "img/x-amemura-3.webp",
        "caption": "แสงไฟร้านค้ายามค่ำ",
        "credit": "Mr.ちゅらさん · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kushikatsu_Tanaka_America-Mura.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kushikatsu_Tanaka_America-Mura.jpg",
+       "bg": "#5f5549"
       }
      ],
      "area": "namba",
@@ -2844,19 +3101,22 @@
        "src": "img/x-centergai-1.webp",
        "caption": "ถนนช้อปปิ้งซันโนมิยะเซนเตอร์ไก",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sannomiya_Center-Gai_-_panoramio.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Sannomiya_Center-Gai_-_panoramio.jpg",
+       "bg": "#706d60"
       },
       {
        "src": "img/x-centergai-2.webp",
        "caption": "อาร์เคดคึกคักย่านซันโนมิยะ",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sannomiya_Center-gai_-_panoramio_(6).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Sannomiya_Center-gai_-_panoramio_(6).jpg",
+       "bg": "#504b4c"
       },
       {
        "src": "img/x-centergai-3.webp",
        "caption": "ทางเดินหลังคาโปร่งแสง",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sannomiya_Center-gai_-_panoramio_-_DVMG.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Sannomiya_Center-gai_-_panoramio_-_DVMG.jpg",
+       "bg": "#525851"
       }
      ],
      "area": "kobe",
@@ -2872,19 +3132,22 @@
        "src": "img/x-motomachi-1.webp",
        "caption": "อาร์เคดหลังคาโค้งกระจกย่านโมโตมาจิ",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio.jpg",
+       "bg": "#45453f"
       },
       {
        "src": "img/x-motomachi-2.webp",
        "caption": "ถนนช้อปปิ้งโมโตมาจิจากมุมสูง",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio_(13).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio_(13).jpg",
+       "bg": "#797a72"
       },
       {
        "src": "img/x-motomachi-3.webp",
        "caption": "ร้านค้าเรียงรายใต้หลังคาอาร์เคด",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio_(6).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio_(6).jpg",
+       "bg": "#645e54"
       }
      ],
      "area": "kobe",
@@ -2900,19 +3163,22 @@
        "src": "img/x-umie-1.webp",
        "caption": "ชิงช้าสวรรค์โมเสกยามค่ำ สะท้อนน้ำ",
        "credit": "Brett Fagan · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe's_Harborland,_Hyogo,_Japan_--_Night_View_of_Mosaic_Ferris_Wheel.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe's_Harborland,_Hyogo,_Japan_--_Night_View_of_Mosaic_Ferris_Wheel.jpg",
+       "bg": "#2e2122"
       },
       {
        "src": "img/x-umie-2.webp",
        "caption": "ทางเดินริมอ่าวฮาร์เบอร์แลนด์",
        "credit": "そらみみ (Soramimi) · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Harborland_(Port_of_Kobe)_20150920-3.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Harborland_(Port_of_Kobe)_20150920-3.JPG",
+       "bg": "#798c9b"
       },
       {
        "src": "img/x-umie-3.webp",
        "caption": "สวนหน้าห้างโมเสก",
        "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:MOSAIC,_Kobe_Harborland_-_panoramio_(5).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:MOSAIC,_Kobe_Harborland_-_panoramio_(5).jpg",
+       "bg": "#86877a"
       }
      ],
      "area": "kobe",
@@ -2937,19 +3203,22 @@
        "src": "img/d5-sannenzaka-1.webp",
        "caption": "ถนนซันเน็นซากะสองข้างทางเป็นร้านไม้เก่า",
        "credit": "Andrea Schaffer from Sydney, Australia · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sannenzaka_street,_Kyoto_(3811257874).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Sannenzaka_street,_Kyoto_(3811257874).jpg",
+       "bg": "#887b6e"
       },
       {
        "src": "img/d5-sannenzaka-2.webp",
        "caption": "ถนนหินยามเช้ากับร่มกระดาษ",
        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements_and_paper_umbrellas,_Higashiyama-ku,_Kyoto,_Japan,_early_morning.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements_and_paper_umbrellas,_Higashiyama-ku,_Kyoto,_Japan,_early_morning.jpg",
+       "bg": "#85786b"
       },
       {
        "src": "img/d5-sannenzaka-3.webp",
        "caption": "ถนนนิเน็นซากะเรียงรายด้วยร้านค้า",
        "credit": "fw42 from Germany · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ninenzaka_(30613009603).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Ninenzaka_(30613009603).jpg",
+       "bg": "#867f7e"
       }
      ],
      "kind": "shop"
@@ -2964,19 +3233,22 @@
        "src": "img/x-aritsugu-1.webp",
        "caption": "ย่านตลาดนิชิกิ เมืองเกียวโต (ภาพประกอบ)",
        "credit": "Pitan · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_kyoto.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_kyoto.jpg",
+       "bg": "#655034"
       },
       {
        "src": "img/x-aritsugu-2.webp",
        "caption": "ร้านดองผักในตลาดนิชิกิ (ภาพประกอบ)",
        "credit": "collinox · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsukemono_shop_by_collinox_in_Nishiki_Ichiba,_Kyoto.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tsukemono_shop_by_collinox_in_Nishiki_Ichiba,_Kyoto.jpg",
+       "bg": "#4a3c2e"
       },
       {
        "src": "img/x-aritsugu-3.webp",
        "caption": "ตลาดนิชิกิยามค่ำคืน (ภาพประกอบ)",
        "credit": "ignis · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_Kyoto_JPN.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nishiki_ichiba_Kyoto_JPN.jpg",
+       "bg": "#463324"
       }
      ],
      "area": "kyoto",
@@ -2992,19 +3264,22 @@
        "src": "img/x-takashimaya-1.webp",
        "caption": "อาคารห้างทาคาชิมายะ เกียวโต",
        "credit": "inunami · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya_Kyoto_20200405120216.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya_Kyoto_20200405120216.jpg",
+       "bg": "#7c858d"
       },
       {
        "src": "img/x-takashimaya-2.webp",
        "caption": "มุมอาคารห้างทาคาชิมายะจากถนน",
        "credit": "J o · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya-Kyoto-01.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya-Kyoto-01.jpg",
+       "bg": "#858b96"
       },
       {
        "src": "img/x-takashimaya-3.webp",
        "caption": "ภาพอาคารห้างอีกมุมหนึ่ง",
        "credit": "Shrr · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya_Kyoto.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya_Kyoto.jpg",
+       "bg": "#7c817d"
       }
      ],
      "area": "kyoto",
@@ -3020,7 +3295,8 @@
        "src": "img/x-yojiya-1.webp",
        "caption": "ชุดชาและขนมที่คาเฟ่โยจิยะ",
        "credit": "Laika ac from UK · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yojiya_Cafe_Gion_(24915305226).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Yojiya_Cafe_Gion_(24915305226).jpg",
+       "bg": "#847660"
       }
      ],
      "area": "kyoto",
@@ -3036,19 +3312,22 @@
        "src": "img/x-kodaiji-1.webp",
        "caption": "ซุ้มน้ำชามุงหลังคาฟางในวัดโคไดจิ",
        "credit": "No machine-readable author provided. Fg2 assumed (based on c · Public domain · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kodaiji_Teahouse_Dimage_0159.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kodaiji_Teahouse_Dimage_0159.jpg",
+       "bg": "#88826a"
       },
       {
        "src": "img/x-kodaiji-2.webp",
        "caption": "สวนหินกรวดลายวงกลมของวัดโคไดจิ",
        "credit": "663highland · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:170923_Kodaiji_Kyoto_Japan06n.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:170923_Kodaiji_Kyoto_Japan06n.jpg",
+       "bg": "#7d7f76"
       },
       {
        "src": "img/x-kodaiji-3.webp",
        "caption": "สวนหินและเรือนไม้ของวัดโคไดจิ",
        "credit": "663highland · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:170923_Kodaiji_Kyoto_Japan09n.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:170923_Kodaiji_Kyoto_Japan09n.jpg",
+       "bg": "#898f57"
       }
      ],
      "area": "kyoto",
@@ -3064,13 +3343,15 @@
        "src": "img/x-kenninji-2.webp",
        "caption": "อาคารหลักของวัดเคนนินจิ",
        "credit": "HAGAT hOMSZE · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:JP_日本_Japan_京都_Kyoto_tourism_中京區_Nakagyo-ku_建仁寺_Kennin-ji_Temple_June_2026_N13P_109.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:JP_日本_Japan_京都_Kyoto_tourism_中京區_Nakagyo-ku_建仁寺_Kennin-ji_Temple_June_2026_N13P_109.jpg",
+       "bg": "#7c7772"
       },
       {
        "src": "img/x-kenninji-3.webp",
        "caption": "เสาหินศาลมาริชิเท็นในเขตวัดเคนนินจิ",
        "credit": "HAGAT hOMSZE · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:JP_日本_Japan_京都_Kyoto_tourism_中京區_Nakagyo-ku_建仁寺_Kennin-ji_Temple_June_2026_N13P_126.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:JP_日本_Japan_京都_Kyoto_tourism_中京區_Nakagyo-ku_建仁寺_Kennin-ji_Temple_June_2026_N13P_126.jpg",
+       "bg": "#65615f"
       }
      ],
      "area": "kyoto",
@@ -3086,19 +3367,22 @@
        "src": "img/x-pontocho-1.webp",
        "caption": "ตรอกโคมไฟยามค่ำคืนในปอนโตโจ",
        "credit": "Sergiy Galyonkin from Raleigh, USA · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Pontocho_Alley,_Kyoto_-_Flickr_-_Sergiy_Galyonkin.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Pontocho_Alley,_Kyoto_-_Flickr_-_Sergiy_Galyonkin.jpg",
+       "bg": "#3e3f3c"
       },
       {
        "src": "img/x-pontocho-2.webp",
        "caption": "ประตูไม้และหน้าร้านในปอนโตโจ",
        "credit": "Daderot · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Pontocho_Kaburenjo_Theater_-_Kyoto,_Japan_-_DSC07304.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Pontocho_Kaburenjo_Theater_-_Kyoto,_Japan_-_DSC07304.jpg",
+       "bg": "#817c73"
       },
       {
        "src": "img/x-pontocho-3.webp",
        "caption": "ตรอกปอนโตโจยามเช้าหลังฝน",
        "credit": "Wolfiewolf from Pontocho street in Nakagyo, Kyoto · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Pontocho_by_Wolfiewolf_in_Nabeyacho,_Kyoto.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Pontocho_by_Wolfiewolf_in_Nabeyacho,_Kyoto.jpg",
+       "bg": "#696c6c"
       }
      ],
      "area": "kyoto",
@@ -3114,19 +3398,22 @@
        "src": "img/x-yasui-1.webp",
        "caption": "หินเอนคิริคลุมด้วยเครื่องรางกระดาษ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yasui_Kompira-gu_Kyoto_Japan_paper_charm_sculpture.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Yasui_Kompira-gu_Kyoto_Japan_paper_charm_sculpture.jpg",
+       "bg": "#747675"
       },
       {
        "src": "img/x-yasui-2.webp",
        "caption": "ผนังแผ่นเอมะคำอธิษฐาน",
        "credit": "Yanajin33 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yasui_Kompira-gū_-_Ema2.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Yasui_Kompira-gū_-_Ema2.jpg",
+       "bg": "#71726c"
       },
       {
        "src": "img/x-yasui-3.webp",
        "caption": "ประตูโทริอิและทางเข้าศาลเจ้า",
        "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Yasui_Kompira-gu_torii.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Yasui_Kompira-gu_torii.jpg",
+       "bg": "#5a5b59"
       }
      ],
      "area": "kyoto",
@@ -3151,19 +3438,22 @@
        "src": "img/d6-omotesando-1.webp",
        "caption": "ร้านน้ำชาเก่าแก่ริมสะพานอุจิ",
        "credit": "Ctny · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg",
+       "bg": "#566c81"
       },
       {
        "src": "img/d6-omotesando-2.webp",
        "caption": "ร้านชาเก่าแก่นากามูระโทคิจิในอุจิ",
        "credit": "Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Tokichi_Honten,_Uji_Main_Store_(50910885401).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Tokichi_Honten,_Uji_Main_Store_(50910885401).jpg",
+       "bg": "#6b5e58"
       },
       {
        "src": "img/d6-omotesando-3.webp",
        "caption": "ซอฟต์ครีมมัทฉะ (ภาพประกอบ)",
        "credit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Serve_in_Miyajima_01.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Serve_in_Miyajima_01.jpg",
+       "bg": "#989b79"
       }
      ],
      "kind": "shop"
@@ -3178,19 +3468,22 @@
        "src": "img/x-itohkyuemon-1.webp",
        "caption": "ขนมมัทฉะลูกกลมในถ้วยแก้ว",
        "credit": "ภาพ: เว็บไซต์ทางการ อิโตะ คิวเอมอน",
-       "page": "https://www.itohkyuemon.co.jp/"
+       "page": "https://www.itohkyuemon.co.jp/",
+       "bg": "#91947a"
       },
       {
        "src": "img/x-itohkyuemon-2.webp",
        "caption": "ขนมโมจิชาเขียว",
        "credit": "ภาพ: เว็บไซต์ทางการ อิโตะ คิวเอมอน",
-       "page": "https://www.itohkyuemon.co.jp/"
+       "page": "https://www.itohkyuemon.co.jp/",
+       "bg": "#8f5024"
       },
       {
        "src": "img/x-itohkyuemon-3.webp",
        "caption": "ถั่วแดงกับเยลลี่มัทฉะและแป้งโมจิลูกกลม",
        "credit": "ภาพ: เว็บไซต์ทางการ อิโตะ คิวเอมอน",
-       "page": "https://www.itohkyuemon.co.jp/"
+       "page": "https://www.itohkyuemon.co.jp/",
+       "bg": "#6f5b42"
       }
      ],
      "area": "uji",
@@ -3206,19 +3499,22 @@
        "src": "img/x-kitsune-1.webp",
        "caption": "อุโมงค์ประตูโทริอิที่ฟุชิมิ อินาริ",
        "credit": "Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+       "bg": "#985137"
       },
       {
        "src": "img/x-kitsune-2.webp",
        "caption": "ทางเดินโทริอิสีแดงส้มต่อเนื่อง",
        "credit": "Paul Vlaar · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
+       "bg": "#7b3820"
       },
       {
        "src": "img/x-kitsune-3.webp",
        "caption": "อาคารศาลเจ้าสีแดงกับผู้มาเยือน",
        "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tamayama_Inarisha,_Fushimi_Inari-taisha,_Kyoto,_20240818_1343_4410.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Tamayama_Inarisha,_Fushimi_Inari-taisha,_Kyoto,_20240818_1343_4410.jpg",
+       "bg": "#7d6a59"
       }
      ],
      "area": "uji",
@@ -3234,19 +3530,22 @@
        "src": "img/x-ujigami-1.webp",
        "caption": "ด้านหน้าอาคารศาลเจ้าอุจิกามิ",
        "credit": "Jim Gateley · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ujigami_Shrine,_Uji_City,_Japan_-_panoramio.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Ujigami_Shrine,_Uji_City,_Japan_-_panoramio.jpg",
+       "bg": "#74685e"
       },
       {
        "src": "img/x-ujigami-2.webp",
        "caption": "หลังคาอาคารศาลเจ้าโบราณ",
        "credit": "Jim G · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:DSC21849,_Ujigami_Shrine,_Uji_City,_Japan.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:DSC21849,_Ujigami_Shrine,_Uji_City,_Japan.jpg",
+       "bg": "#78735f"
       },
       {
        "src": "img/x-ujigami-3.webp",
        "caption": "อาคารหลักกับทางเดินไม้",
        "credit": "Hyppolyte de Saint-Rambert · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Uji_kami_Jinja_(Uji,_Kyoto)_Shrine_hdsr_S5_09.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Uji_kami_Jinja_(Uji,_Kyoto)_Shrine_hdsr_S5_09.jpg",
+       "bg": "#6e6b64"
       }
      ],
      "area": "uji",
@@ -3262,19 +3561,22 @@
        "src": "img/x-ujiriver-1.webp",
        "caption": "สะพานอุจิพร้อมดอกซากุระ",
        "credit": "N yotarou · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Uji-bashi_06.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Uji-bashi_06.jpg",
+       "bg": "#6b7472"
       },
       {
        "src": "img/x-ujiriver-2.webp",
        "caption": "มุมมองแม่น้ำอุจิจากริมสะพาน",
        "credit": "掬茶 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:View_of_Uji_River_from_Uji_Bridge_20260922a.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:View_of_Uji_River_from_Uji_Bridge_20260922a.jpg",
+       "bg": "#879db5"
       },
       {
        "src": "img/x-ujiriver-3.webp",
        "caption": "สะพานอุจิราวไม้เหนือแม่น้ำ",
        "credit": "suri · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Uji-bashi_(5709198691).jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Uji-bashi_(5709198691).jpg",
+       "bg": "#717269"
       }
      ],
      "area": "uji",
@@ -3290,19 +3592,22 @@
        "src": "img/x-fushimisake-1.webp",
        "caption": "อาคารโรงสาเกทรงโบราณในฟุชิมิ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Matsumoto_Sake_Brewing02st3200.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Matsumoto_Sake_Brewing02st3200.jpg",
+       "bg": "#8a9079"
       },
       {
        "src": "img/x-fushimisake-2.webp",
        "caption": "โรงเก็บสาเกผนังไม้ดำ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Matsumoto_Sake_Brewing04st3200.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Matsumoto_Sake_Brewing04st3200.jpg",
+       "bg": "#6a6e64"
       },
       {
        "src": "img/x-fushimisake-3.webp",
        "caption": "ริมคลองกับโรงสาเกในฟุชิมิ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Horikawa05s4592.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Kyoto_Fushimi_Horikawa05s4592.jpg",
+       "bg": "#545c44"
       }
      ],
      "area": "uji",
@@ -3327,19 +3632,22 @@
        "src": "img/d7-shinsekai-1.webp",
        "caption": "ย่านชินเซไกและหอคอยสึเทนคาคุ",
        "credit": "Sakai Yayoi · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_and_Tsutenkaku_Tower.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_and_Tsutenkaku_Tower.jpg",
+       "bg": "#64555a"
       },
       {
        "src": "img/d7-shinsekai-2.webp",
        "caption": "ถนนชินเซไกยามค่ำคืน ป้ายไฟนีออน",
        "credit": "Dick Thomas Johnson · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_Tsutenkaku_at_night_2022-04-23.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_Tsutenkaku_at_night_2022-04-23.jpg",
+       "bg": "#776255"
       },
       {
        "src": "img/d7-shinsekai-4.webp",
        "caption": "บิลลิเคน เทพนำโชคแห่งชินเซไก",
        "credit": "Agnès Ching · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Billiken_in_downtown_Osaka.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Billiken_in_downtown_Osaka.jpg",
+       "bg": "#726257"
       }
      ],
      "kind": "see"
@@ -3354,13 +3662,15 @@
        "src": "img/x-denden-1.webp",
        "caption": "ถนนนิปปงบาชิ เดนเดนทาวน์",
        "credit": "Clemens Vasters · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Den-Den_Town,_Nipponbashi,_Osaka_-_Jul_12,_2023.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Den-Den_Town,_Nipponbashi,_Osaka_-_Jul_12,_2023.jpg",
+       "bg": "#727172"
       },
       {
        "src": "img/x-denden-2.webp",
        "caption": "ถนนสายเดนเดนทาวน์มองไกล",
        "credit": "Kansai explorer · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nipponbashi-3S_south_view20100320.JPG"
+       "page": "https://commons.wikimedia.org/wiki/File:Nipponbashi-3S_south_view20100320.JPG",
+       "bg": "#69696a"
       }
      ],
      "area": "shinsekai",
@@ -3376,7 +3686,8 @@
        "src": "img/x-harukas-1.webp",
        "caption": "ฮารุคาสกับเจดีย์ชิเท็นโนจิยามพลบค่ำ",
        "credit": "Laitche · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:View_of_Abeno_Harukas_and_Shitennō-ji_five-storied_pagoda_at_dusk,_January_2024_(clone_version)_-_9978.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:View_of_Abeno_Harukas_and_Shitennō-ji_five-storied_pagoda_at_dusk,_January_2024_(clone_version)_-_9978.jpg",
+       "bg": "#132b45"
       }
      ],
      "area": "shinsekai",
@@ -3392,19 +3703,22 @@
        "src": "img/x-shitennoji-1.webp",
        "caption": "เจดีย์ห้าชั้นและลานวัดชิเท็นโนจิ",
        "credit": "Hyppolyte de Saint-Rambert · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shitennoji_Osaka_Tennoji-ku)_hdsr_S5_07.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shitennoji_Osaka_Tennoji-ku)_hdsr_S5_07.jpg",
+       "bg": "#7b8c8d"
       },
       {
        "src": "img/x-shitennoji-2.webp",
        "caption": "เจดีย์มองผ่านเสาศาลา",
        "credit": "Hyppolyte de Saint-Rambert · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shi_Tennō-ji_pagode_9290.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shi_Tennō-ji_pagode_9290.jpg",
+       "bg": "#817776"
       },
       {
        "src": "img/x-shitennoji-3.webp",
        "caption": "รายละเอียดชายคาเจดีย์ห้าชั้น",
        "credit": "Hyppolyte de Saint-Rambert · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shi_Tennō-ji_détail_pagode_9315.jpg"
+       "page": "https://commons.wikimedia.org/wiki/File:Shi_Tennō-ji_détail_pagode_9315.jpg",
+       "bg": "#573d3b"
       }
      ],
      "area": "shinsekai",
