@@ -1,6 +1,7 @@
 # Source workbooks and raw reference videos — never publish them.
 source/*.xlsx
 source/*.mp4
+*.mp4
 *.xlsx
 *.docx
 __pycache__/
