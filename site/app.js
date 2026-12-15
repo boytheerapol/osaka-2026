@@ -37,14 +37,6 @@
     )
       ? u
       : "";
-  const yen = (n) => (n ? `¥${Number(n).toLocaleString("en-US")}` : "");
-  const ICON = { walk: "🚶", train: "🚆", bus: "🚌", other: "➡️" };
-  const KIND = {
-    walk: "เดิน",
-    train: "รถไฟ/รถใต้ดิน",
-    bus: "รถบัส",
-    other: "เดินทาง",
-  };
   const PATHS = {
     home: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/>',
     calendar:
@@ -280,10 +272,10 @@
     {};
   const XMAS = { "2026-12-24": "คริสต์มาสอีฟ", "2026-12-25": "คริสต์มาส" };
   const THAI_N = ["", "หนึ่ง", "สอง", "สาม", "สี่", "ห้า"];
-  // Highlighted meals: ones the whole group eats (not D4 Kobe beef: the kids are at USJ).
+  // Highlighted meals: ones the whole group eats (not the D4 meals: the group is split).
   const FEATURED = [
     ["Genroku", "Genroku Sushi", "ต้นตำรับซูชิสายพาน"],
-    ["Rikimaru", "Yakiniku Rikimaru", "ฉลองคืนคริสต์มาส"],
+    ["Rikimaru", "Yakiniku Rikimaru", "ปิ้งเนื้อเองบนเตา"],
     [
       "Kani Doraku",
       "Kani Doraku",
@@ -295,6 +287,71 @@
     p?.src
       ? `<img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="${eager ? "eager" : "lazy"}"${eager ? ' fetchpriority="high"' : ""} decoding="async" onload="this.classList.add('in')" onerror="this.classList.add('in')">`
       : "";
+  /* ---------- countdown + forecast (Open-Meteo, optional: the strip works without it) ---------- */
+  const dayNum = (iso) => Math.round(Date.parse(iso + "T00:00:00Z") / 864e5);
+  function pulseHtml() {
+    const first = T.days[0].iso,
+      last = T.days[T.days.length - 1].iso,
+      now = params.get("today") || nowJst().iso,
+      left = dayNum(first) - dayNum(now);
+    let big, small;
+    if (left > 0) {
+      big = `อีก <b>${left}</b> วัน`;
+      small = `ถึงวันออกเดินทาง ${esc(T.days[0].dateLabel.replace(/^\S+\s/, ""))}`;
+    } else if (now <= last) {
+      const d = todayDay();
+      big = `วันนี้ <b>Day ${d ? d.n : ""}</b>`;
+      small = d ? esc(d.title) : "";
+    } else return "";
+    return `<section class="pulse"><div class="wrap">
+      <div class="pulse-count"><p class="pulse-big">${big}</p><p class="pulse-small">${small}</p></div>
+      <div class="pulse-wx" id="pulseWx" aria-live="polite"></div>
+    </div></section>`;
+  }
+  const WX = (c) =>
+    c === 0 ? "☀️" : c <= 2 ? "🌤️" : c === 3 ? "☁️" : c <= 48 ? "🌫️" : c <= 57 ? "🌦️" : c <= 67 ? "🌧️" : c <= 77 ? "❄️" : c <= 82 ? "🌧️" : c <= 86 ? "🌨️" : "⛈️";
+  function initPulse() {
+    const box = $("#pulseWx");
+    if (!box) return;
+    const draw = (j, stamp) => {
+      const dd = j.daily;
+      const rows = T.days
+        .map((d) => {
+          const i = dd.time.indexOf(d.iso);
+          return i < 0
+            ? ""
+            : `<li><span>D${d.n}</span><u>${esc(d.date.split(" ").slice(0, 2).join(" "))}</u><i aria-hidden="true">${WX(dd.weather_code[i])}</i><b>${Math.round(dd.temperature_2m_max[i])}°</b><small>${Math.round(dd.temperature_2m_min[i])}°</small><em>${dd.precipitation_probability_max[i] ?? "–"}%</em></li>`;
+        })
+        .join("");
+      if (!rows) return;
+      box.innerHTML = `<p class="pulse-title">พยากรณ์อากาศโอซาก้า <small>${stamp} · อุณหภูมิสูง/ต่ำ · โอกาสฝน</small></p><ul class="pulse-days">${rows}</ul>`;
+    };
+    const KEY = "osaka26-wx",
+      stampOf = (t) =>
+        new Date(t).toLocaleString("th-TH", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Bangkok" });
+    let cached = null;
+    try {
+      cached = JSON.parse(localStorage.getItem(KEY) || "null");
+    } catch {}
+    if (cached) draw(cached.j, "อัปเดต " + stampOf(cached.t));
+    if (!navigator.onLine) return;
+    const url =
+      "https://api.open-meteo.com/v1/forecast?latitude=34.69&longitude=135.50&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=16";
+    const ctl = new AbortController();
+    const to = setTimeout(() => ctl.abort(), 6000);
+    fetch(url, { signal: ctl.signal })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((j) => {
+        if (!j.daily || !j.daily.time) throw 0;
+        draw(j, "อัปเดต " + stampOf(Date.now()));
+        try {
+          localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), j }));
+        } catch {}
+      })
+      .catch(() => {})
+      .finally(() => clearTimeout(to));
+  }
+
   function viewHome() {
     const all = T.days.flatMap((d) =>
       (d.stops || []).map((s) => ({ ...s, day: d })),
@@ -330,6 +387,7 @@
       <div><b>${lights.length} คืนชมไฟ</b><span>รวมคืนคริสต์มาสอีฟและคริสต์มาส</span></div>
       <div><b>${meals.length} มื้อ</b><span>จัดร้านไว้ให้แล้ว</span></div>
     </div></section>
+    ${pulseHtml()}
 
     <section class="about wrap">
       <div><p class="kicker">เกี่ยวกับทริปนี้</p><h2>${phrases("ฤดูหนาวที่คันไซ ในแบบชิลล์ๆ")}</h2></div>
@@ -576,16 +634,6 @@
     return out ? `<div class="stops">${out}</div>` : "";
   }
 
-  function dayBar(kind, cur) {
-    const td = todayDay();
-    return `<nav class="daybar" aria-label="เลือกวัน">${T.days
-      .map(
-        (d) =>
-          `<a href="#/${kind === "go" ? "go" : "day"}/${d.n}" class="${d.n === +cur ? "on" : ""} ${td && td.n === d.n ? "today" : ""}">D${d.n} · ${esc(d.date.split(" ")[0])}</a>`,
-      )
-      .join("")}</nav>`;
-  }
-
   /* ---------- EAT & EXPLORE (curated, photo cards) ---------- */
   function card(it, eyebrow, extra = "") {
     return `<article class="pcard">
@@ -805,7 +853,9 @@
     const other = rest.filter(
       (g) => !GUIDE_GROUPS.some(([, re]) => re.test(g.title)),
     );
-    const checklist = `<details class="acc"><summary>✅ สิ่งที่ต้องจอง/เตรียม</summary><ul>${T.checklist.map((c) => `<li><strong>${esc(c.item)}</strong>${c.due ? ` <span class="chip">${esc(c.due)}</span>` : ""}<div class="muted">${esc(c.note)}</div></li>`).join("")}</ul></details>`;
+    const checklist = (T.prep || []).length
+      ? `<details class="acc"><summary>✅ ควรเตรียมก่อนบิน</summary><ul>${T.prep.map((c) => `<li><strong>${esc(c.title)}</strong><div class="muted">${esc(c.text)}</div></li>`).join("")}</ul></details>`
+      : "";
     const big = sos ? sos.rows.filter((r) => /^\d{3}$/.test(tel(r.v))) : [];
     const small = sos ? sos.rows.filter((r) => !big.includes(r)) : [];
     return `${phead("ก่อนออกเดินทาง", "คู่มือ & ควรรู้", "เรื่องที่ควรรู้ก่อนบิน และระหว่างเที่ยว เปิดอ่านทีละหัวข้อได้")}
@@ -813,7 +863,7 @@
     <h2 class="gsec">ก่อนเดินทาง</h2>
     ${inGroup(GUIDE_GROUPS[0][1]).map(acc).join("")}${checklist}
     <h2 class="gsec">ระหว่างทริป</h2>
-    ${howtoBlock(T.howto)}${inGroup(GUIDE_GROUPS[1][1]).map(acc).join("")}${other.map(acc).join("")}
+    ${inGroup(GUIDE_GROUPS[1][1]).map(acc).join("")}${other.map(acc).join("")}
     ${
       sos
         ? `<h2 class="gsec">ฉุกเฉิน</h2>
@@ -866,106 +916,223 @@
     () => `<footer class="foot"><div class="foot-brand"><span class="brand-logo"><img class="logo-light" src="icons/cheer-logo.webp" alt="" width="240" height="179" loading="lazy"><img class="logo-dark" src="icons/cheer-logo-dark.webp" alt="" width="240" height="179" loading="lazy"></span><b>CHEER Holidays</b></div>
     <p>โปรแกรมอาจปรับตามสภาพอากาศและเวลาเปิดจริง</p></footer>`;
 
-  /* ---------- TRAVEL MODE ---------- */
-  function viewGoIndex() {
+  /* ---------- HIDDEN MODE (tour leader): travel pages, place stories, private notes ---------- */
+  // Data lives in data/private.json (built by scripts/build_private.py) and loads only when this mode opens.
+  let P = null,
+    pPromise = null;
+  function loadPrivate() {
+    if (P) return Promise.resolve(P);
+    if (!pPromise) {
+      if (!$("#pvCss")) {
+        const l = document.createElement("link");
+        l.id = "pvCss";
+        l.rel = "stylesheet";
+        l.href = "private.css";
+        document.head.appendChild(l);
+      }
+      pPromise = fetch("data/private.json")
+        .then((r) => {
+          if (!r.ok) throw new Error(r.status);
+          return r.json();
+        })
+        .then((j) => (P = j))
+        .catch((e) => {
+          pPromise = null;
+          throw e;
+        });
+    }
+    return pPromise;
+  }
+  const goSeg = (n, kind) =>
+    `<div class="pv-seg" role="tablist" aria-label="เลือกหน้า">
+      <a role="tab" href="#/go/${n}" aria-selected="${kind === "travel"}" class="${kind === "travel" ? "on" : ""}">🧭 การเดินทาง</a>
+      <a role="tab" href="#/go/${n}/story" aria-selected="${kind === "story"}" class="${kind === "story" ? "on" : ""}">📖 เรื่องเล่า</a>
+    </div>`;
+  function goDayBar(cur, kind) {
+    const td = todayDay(),
+      sfx = kind === "story" ? "/story" : "";
+    return `<nav class="daybar pv-days" aria-label="เลือกวัน">${T.days
+      .map(
+        (d) =>
+          `<a href="#/go/${d.n}${sfx}" class="${d.n === +cur ? "on" : ""} ${td && td.n === d.n ? "today" : ""}"${d.n === +cur ? ' aria-current="page"' : ""}>D${d.n} · ${esc(d.date.split(" ")[0])}</a>`,
+      )
+      .join(
+        "",
+      )}<a href="#/go/doc" class="${cur === "doc" ? "on" : ""}">🔒 เอกสารลับ</a></nav>`;
+  }
+  const pvHead = (kick, title, sub) =>
+    `<header class="pv-head"><p class="pv-kick">${esc(kick)}</p><h1>${phrases(title)}</h1>${sub ? `<p class="pv-sub">${esc(sub)}</p>` : ""}</header>`;
+
+  // previous day / next day / back to top, shared by the travel and story pages
+  const pvPager = (n, sfx) =>
+    `<nav class="daynav pv-pager" aria-label="เปลี่ยนวัน">${+n > 1 ? `<a href="#/go/${+n - 1}${sfx}"><small>‹ วันก่อนหน้า</small>D${+n - 1}</a>` : "<span></span>"}${+n < 8 ? `<a class="nx" href="#/go/${+n + 1}${sfx}"><small>วันถัดไป ›</small>D${+n + 1}</a>` : "<span></span>"}</nav>
+    <button class="btn pv-top" type="button" data-top>↑ กลับขึ้นบนสุด</button>`;
+
+  function viewGoMenu() {
     const td = todayDay();
-    return `<h1>🚆 โหมดเดินทาง</h1>
-    <p class="muted">เลือกวัน แล้วดูทีละ step: เดินหรือนั่งอะไร สายไหน ขึ้น-ลงที่ไหน ทางออกไหน พร้อมปุ่มเปิด Google Maps</p>
+    const first = td ? td.n : 1;
+    return `${pvHead("โหมดหัวหน้าทัวร์", "เครื่องมือหน้างาน", "เห็นเฉพาะคนที่รู้ลิงก์นี้ · ลูกค้าไม่เห็นเมนูนี้")}
+    <div class="pv-menu">
+      <a href="#/go/${first}"><span class="mi">🧭</span><b>การเดินทาง</b><span>เดิน/รถไฟ/รถบัส ทีละช่วง พร้อมสถานี ทางออก และปุ่มแผนที่</span></a>
+      <a href="#/go/${first}/story"><span class="mi">📖</span><b>เรื่องเล่า</b><span>เรื่องเล่าประจำสถานที่ สำหรับเล่าให้ทุกคนฟังหน้างาน</span></a>
+      <a href="#/go/doc"><span class="mi">🔒</span><b>เอกสารลับ</b><span>คู่มือบัตรคิว LUCUA ข้อมูลช่วงคนแน่น กติกากลุ่ม และงานที่ต้องทำ</span></a>
+    </div>
+    <h2 class="gsec">เลือกวัน</h2>
     <div class="grid">${T.days
-      .map((d) => {
-        const parts = d.tabs[0].parts;
-        return `<a class="daycard" href="#/go/${d.n}"><div class="body"><div class="dn">${esc(dayLabel(d))}${td && td.n === d.n ? " · <span class='chip solid'>วันนี้</span>" : ""}</div>
-      <strong>${esc(d.goTitle || d.title)}</strong><div class="hl">${parts.length} จุดหมาย · ${d.tabs[0].parts.reduce((a, p) => a + p.steps.length, 0)} step · ${esc(d.fare || "")}</div></div></a>`;
-      })
+      .map(
+        (d) =>
+          `<a class="daycard" href="#/go/${d.n}"><div class="body"><div class="dn">${esc(dayLabel(d))}${td && td.n === d.n ? " · <span class='chip solid'>วันนี้</span>" : ""}</div><strong>${esc(P.days[d.n]?.title || d.title)}</strong></div></a>`,
+      )
       .join("")}</div>${footer()}`;
   }
 
-  function stepHtml(s) {
-    const rows = [
-      ["สาย/ขบวน", s.line],
-      ["ขึ้นที่", s.board],
-      ["เปลี่ยน", s.transfer],
-      ["ลงที่/Exit", s.exit],
-      ["เดินต่อ", s.walk],
-    ].filter((r) => r[1]);
-    const badge =
-      s.group === "เด็ก (USJ)"
-        ? `<span class="badge kids">🎢 กลุ่มเด็ก USJ</span>`
-        : s.group === "ผู้ใหญ่ (Kobe)"
-          ? `<span class="badge adults">🥩 กลุ่มผู้ใหญ่ Kobe</span>`
-          : "";
-    return `<article class="step ${s.kind}">
-      <div class="top"><span aria-hidden="true">${ICON[s.kind]}</span><span class="time">${esc(s.time)}</span><span class="ttl">${esc(s.title)}</span></div>
-      <ul class="how">${rows.map(([k, v]) => `<li><b>${k}</b> ${esc(v)}</li>`).join("")}</ul>
-      <div class="meta"><span class="badge">${KIND[s.kind]}</span>${s.min ? `<span class="badge">⏱ ${s.min} นาที</span>` : ""}${s.walkM ? `<span class="badge">👣 ${s.walkM.toLocaleString("en-US")} ม.</span>` : ""}${s.yen ? `<span class="badge">${yen(s.yen)}/คน</span>` : ""}${badge}</div>
-      <div class="row">${mapBtn(s.map)}</div>
-      ${s.tip ? `<details><summary>💡 เคล็ดลับ</summary><p>${esc(s.tip)}</p></details>` : ""}
-    </article>`;
+  function viewGoTravel(n) {
+    const g = P.days[n];
+    if (!g) return viewGoMenu();
+    return `${goDayBar(n, "travel")}${goSeg(n, "travel")}
+    ${pvHead(g.kicker, g.title, g.sub)}
+    <nav class="pv-jump" aria-label="ข้ามไปช่วง">${g.nav.map(([label, id]) => `<a href="#/go/${n}" data-pv="${esc(id)}">${esc(label)}</a>`).join("")}</nav>
+    <div class="pv-body">${g.html}</div>${pvPager(n, "")}${footer()}`;
   }
 
-  function viewGoDay(n, tabKey) {
-    const d = T.days.find((x) => x.n === +n) || T.days[0];
-    const tab = d.tabs.find((t) => t.key === tabKey) || d.tabs[0];
-    const td = todayDay(),
-      isToday = td && td.n === d.n;
-    const nowMin = params.get("now") ? mins(params.get("now")) : nowJst().min;
-    let openIdx = 0;
-    if (isToday)
-      tab.parts.forEach((p, i) => {
-        if (mins(p.start) <= nowMin) openIdx = i;
-      });
-    return `
-    ${dayBar("go", d.n)}
-    <h1>${esc(dayLabel(d))}${isToday ? ` <span class="chip solid">วันนี้</span>` : ""}</h1>
-    <p class="muted" style="margin-top:-4px">${esc(d.goTitle || d.title)}</p>
-    <div class="row">${mapBtn(d.routeUrl, "🗺 เส้นทางทั้งวัน", "btn-primary")}<a class="btn btn-sm" href="#/day/${d.n}">ดูหน้าลูกค้าของวันนี้</a></div>
-    ${d.tabs.length > 1 ? `<div class="tabs">${d.tabs.map((t) => `<button class="${t.key === tab.key ? "on" : ""}" data-tab="${t.key}">${esc(t.label)}</button>`).join("")}</div>` : ""}
-    <div class="partnav">
-      <select id="partSel" aria-label="เลือกช่วงการเดินทาง (${tab.parts.length} ช่วง)">
-        ${tab.parts.map((p, i) => `<option value="${i}">${i + 1}. ${esc(p.start)} · ${esc(p.from)} → ${esc(p.to)} (${p.steps.length} step)</option>`).join("")}
-      </select>
-      <button class="btn btn-sm" id="openAll" type="button" title="เปิดทั้งหมด" aria-label="เปิดทั้งหมด">⤢</button>
-      <button class="btn btn-sm" id="closeAll" type="button" title="พับทั้งหมด" aria-label="พับทั้งหมด">⤡</button>
-    </div>
-    ${tab.parts
+  // Story text carries ⟦😄 …⟧ marks around the jokes: show them as orange highlights so the guide doesn't lose the beat.
+  const jk = (s) =>
+    esc(s).replace(/⟦(.*?)⟧/gs, '<mark class="pv-joke">$1</mark>');
+  const para = (s) =>
+    String(s || "")
+      .split("\n")
+      .filter(Boolean)
+      .map((x) => `<p>${jk(x)}</p>`)
+      .join("");
+  // Walking effort 1-3 from the guide's own wording (flat/short = 1, stairs/slope/crowd = 2, long/steep = 3).
+  function walkLevel(t) {
+    const x = String(t || "").replace(/ไม่(?:ต้อง)?(?:มี)?(?:ขึ้น)?บันได(?:สำคัญ)?/g, "");
+    if (/ชัน|ต่อเนื่อง|เดินเยอะ|กม\./.test(x)) return 3;
+    if (/บันได|ขึ้นเนิน|ลงเนิน|ลื่น|ระยะไกล|ราบแต่ไกล|แน่น|แคบ/.test(x)) return 2;
+    return 1;
+  }
+  const WALK = [null, ["เดินสบาย", "ok"], ["เดินปานกลาง", "mid"], ["เดินเยอะ", "hard"]];
+  function placeHtml(pl, i, open) {
+    const wl = pl.walk ? walkLevel(pl.walk) : 0;
+    const m = pl.name.match(/^(.*?)\s*\((.+)\)\s*(.*)$/);
+    const en = m ? m[1] + (m[3] ? " " + m[3] : "") : pl.name;
+    const jp = m ? m[2] : "";
+    return `<details class="pv-place" id="pv-pl${i}" ${open ? "open" : ""}>
+      <summary><span class="pn">${pl.no}</span><span class="ptitle">${esc(en)}${jp ? `<small class="jp">${esc(jp)}</small>` : ""}</span>${wl ? `<span class="pv-wlk pv-w-${WALK[wl][1]}" title="ระดับการเดิน: ${WALK[wl][0]}"><i aria-hidden="true">${"●".repeat(wl)}<s>${"●".repeat(3 - wl)}</s></i><b>${WALK[wl][0]}</b></span>` : ""}<span class="caret">›</span></summary>
+      <div class="pv-pbody">
+        <p class="pv-hook">${jk(pl.hook)}</p>
+        ${pl.story.map((p) => `<p>${jk(p)}</p>`).join("")}
+        ${pl.highlights.length ? `<section class="pv-card2 hl"><h3>⭐ ไฮไลต์</h3><ul>${pl.highlights.map((x) => `<li>${jk(x)}</li>`).join("")}</ul></section>` : ""}
+        ${pl.arrive.length ? `<section class="pv-card2 ar"><h3>📍 ถึงแล้วทำอะไร</h3><ol>${pl.arrive.map((x) => `<li>${jk(x)}</li>`).join("")}</ol></section>` : ""}
+        ${pl.etiquette ? `<div class="pv-note"><b>มารยาท / ข้อควรระวัง</b>${para(pl.etiquette)}</div>` : ""}
+        ${pl.walk ? `<div class="pv-note pv-wn pv-w-${WALK[wl][1]}"><b>🚶 ระดับการเดิน · ${WALK[wl][0]}</b>${para(pl.walk)}</div>` : ""}
+        ${pl.fun ? `<div class="pv-note fun"><b>✨ เกร็ดน่าเล่า</b>${para(pl.fun)}</div>` : ""}
+        ${
+          pl.faq.length
+            ? `<h3>คำถามที่น่าจะโดนถาม</h3>${pl.faq.map((f) => `<details class="pv-faq"><summary>${jk(f.q || "ถาม-ตอบ")}</summary><p>${jk(f.a)}</p></details>`).join("")}`
+            : ""
+        }
+        <p class="pv-src"><b>สถานะข้อมูล</b> ${esc(pl.status)}<br><b>แหล่งอ้างอิง</b> ${esc(pl.sources)}</p>
+      </div></details>`;
+  }
+  function viewGoStory(n) {
+    const s = P.stories[n];
+    const d = T.days.find((x) => x.n === +n);
+    if (!s || !d) return viewGoMenu();
+    return `${goDayBar(n, "story")}${goSeg(n, "story")}
+    ${pvHead("เรื่องเล่า · " + dayLabel(d), P.days[n]?.title || d.title, `${s.places.length} สถานที่ · แตะชื่อสถานที่เพื่อเปิดอ่าน`)}
+    <p class="pv-legend"><mark class="pv-joke">😄 ส่วนที่ไฮไลต์สีส้ม = มุกเล็กๆ</mark> ตัดทิ้งได้ถ้าบรรยากาศไม่เหมาะ · ✅ ตรวจแล้ว · ℹ️ ความรู้ทั่วไป · ตามตำนานเล่าว่า = เรื่องเล่าสืบกันมา</p>
+    <div class="row pv-ctl"><button class="btn btn-sm" id="pvOpen" type="button">เปิดทั้งหมด</button><button class="btn btn-sm" id="pvClose" type="button">พับทั้งหมด</button></div>
+    ${s.places.map((pl, i) => placeHtml(pl, i, i === 0)).join("")}
+    ${pvPager(n, "/story")}${footer()}`;
+  }
+
+  function viewGoDoc() {
+    const todo = P.todo
       .map(
-        (p, i) => `
-      <details class="part" id="part${i}" ${i === openIdx ? "open" : ""}>
-        <summary><span class="pn">${i + 1}</span>
-          <span class="ptitle">${esc(p.from)} → ${esc(p.to)}<small>${esc(p.start)} · ${p.steps.length} step${p.totalMin ? ` · ~${p.totalMin} นาที` : ""}${p.yen ? ` · ${yen(p.yen)}/คน` : ""}</small></span>
-          <span class="caret">›</span></summary>
-        <div class="steps">${p.steps.map(stepHtml).join("")}</div>
-      </details>`,
+        (c) =>
+          `<li><strong>${esc(c.item)}</strong>${c.due ? ` <span class="chip">${esc(c.due)}</span>` : ""}<div class="muted">${esc(c.note)}</div></li>`,
       )
-      .join("")}
-    <div class="muted" style="margin-top:10px">รวมค่ารถ/คน (ผู้ใหญ่ ICOCA): ${yen(tab.yen) || "—"}</div>
+      .join("");
+    return `${goDayBar("doc", "travel")}
+    ${pvHead("เอกสารลับ", "ข้อมูลหัวหน้าทัวร์", "ข้อมูลที่ไม่ควรอยู่ในหน้าลูกค้า · ไม่มีเลขจอง เบอร์โทร หรือค่าใช้จ่ายของกลุ่ม")}
+    ${howtoBlock(P.howto)}
+    ${P.guide.map(acc).join("")}
+    <details class="acc"><summary>✅ งานที่ต้องจอง/เตรียม</summary><ul>${todo}</ul></details>
     ${footer()}`;
   }
-  function initGoDay(n) {
-    const sel = $("#partSel");
-    sel?.addEventListener("change", () => {
-      const el = $("#part" + sel.value);
-      if (!el) return;
-      el.open = true;
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-    $$("details.part").forEach((el, i) =>
-      el.addEventListener("toggle", () => {
-        if (el.open && sel) sel.value = i;
+
+  function initGo(r) {
+    const jump = $(".pv-jump");
+    $$("[data-top]", $("#main")).forEach((b) =>
+      b.addEventListener("click", () => scrollTo({ top: 0, behavior: calm.matches ? "auto" : "smooth" })),
+    );
+    $$("[data-pv]", $("#main")).forEach((a) =>
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const el = document.getElementById(a.dataset.pv);
+        if (!el) return;
+        const off = topbar.offsetHeight + (jump ? jump.offsetHeight : 0) + 10;
+        scrollTo({
+          top: el.getBoundingClientRect().top + scrollY - off,
+          behavior: calm.matches ? "auto" : "smooth",
+        });
       }),
     );
-    $("#openAll")?.addEventListener("click", () =>
-      $$("details.part").forEach((e) => (e.open = true)),
+    // highlight the section in view
+    if (jump && "IntersectionObserver" in window) {
+      const links = new Map($$("a[data-pv]", jump).map((a) => [a.dataset.pv, a]));
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((en) => {
+            if (!en.isIntersecting) return;
+            links.forEach((a) => a.removeAttribute("aria-current"));
+            const a = links.get(en.target.id);
+            if (a) {
+              a.setAttribute("aria-current", "true");
+              jump.scrollTo({
+                left: a.offsetLeft - (jump.clientWidth - a.offsetWidth) / 2,
+                behavior: "smooth",
+              });
+            }
+          }),
+        { rootMargin: "-30% 0px -60% 0px" },
+      );
+      links.forEach((_, id) => {
+        const el = document.getElementById(id);
+        if (el) io.observe(el);
+      });
+    }
+    $("#pvOpen")?.addEventListener("click", () =>
+      $$("details.pv-place").forEach((e) => (e.open = true)),
     );
-    $("#closeAll")?.addEventListener("click", () =>
-      $$("details.part").forEach((e) => (e.open = false)),
-    );
-    $$(".tabs button[data-tab]").forEach((b) =>
-      b.addEventListener("click", () => {
-        location.hash = `#/go/${n}/${b.dataset.tab}`;
-      }),
+    $("#pvClose")?.addEventListener("click", () =>
+      $$("details.pv-place").forEach((e) => (e.open = false)),
     );
     $(".daybar a.on")?.scrollIntoView({ inline: "center", block: "nearest" });
+    if (r.name === "go" && r.a && r.a !== "doc") store.set("osaka26-go-day", r.a);
+  }
+  function renderGo(r, main) {
+    main.innerHTML = `<p class="loading">กำลังโหลดโหมดหัวหน้าทัวร์…</p>`;
+    loadPrivate()
+      .then(() => {
+        const cur = route();
+        if (cur.name !== "go" || cur.a !== r.a || cur.b !== r.b) return;
+        main.innerHTML =
+          r.a === "doc"
+            ? viewGoDoc()
+            : r.a && r.b === "story"
+              ? viewGoStory(r.a)
+              : r.a
+                ? viewGoTravel(r.a)
+                : viewGoMenu();
+        initGo(r);
+        initCarousels(main);
+        if (!(r.a && r.a !== "doc")) scrollTo(0, 0);
+      })
+      .catch(() => {
+        main.innerHTML = `<p class="loading">โหลดข้อมูลโหมดหัวหน้าทัวร์ไม่สำเร็จ (ต้องออนไลน์ครั้งแรก) ลองใหม่อีกครั้ง</p>`;
+      });
   }
 
   /* ---------- router ---------- */
@@ -980,8 +1147,7 @@
     let tab = "home";
     switch (r.name) {
       case "go":
-        main.innerHTML = r.a ? viewGoDay(r.a, r.b) : viewGoIndex();
-        if (r.a) initGoDay(r.a);
+        renderGo(r, main);
         break;
       case "day":
         main.innerHTML = viewDay(r.a || 1);
@@ -1057,6 +1223,7 @@
     v.play().catch(() => {});
   }
   function initHome() {
+    initPulse();
     $$("[data-video]").forEach((b) => b.addEventListener("click", openVideo));
     $$("[data-to]").forEach((b) =>
       b.addEventListener("click", () => {

@@ -3,8 +3,9 @@
 
 Usage: python3 scripts/build_data.py path/to/Osaka2026_CHEER_Itinerary_vX.xlsx
 
-Never read: Budget sheet, change-log sheets, restaurant-feasibility sheet,
-money columns (group totals, THB). Only per-person fares (JPY) are kept.
+Customer data only. Never read: Budget sheet, change-log sheets, restaurant-feasibility
+sheet, money columns. Travel steps, fares, booking details, checklists and the day timeline
+are NOT published here: the tour leader's private pages come from scripts/build_private.py.
 """
 import json
 import re
@@ -250,20 +251,46 @@ def parse_sectioned(ws, keys):
     return out
 
 
-def parse_guide(ws):
+PRIVATE_GROUPS = re.compile(r"ช่วงคนแน่น|กติกากลุ่ม|ช่วงคริสต์มาส")
+PRIVATE_ROW = re.compile(r"สำรอง|แผน A|7 คน|ใบจอง|RESPIRE|Monterey|ย้ายโรงแรม|\bD\d\b|\bBoy\b")
+TAGS = re.compile(r"\s*(?:ℹ️|✅|⚠️)\s*")
+
+
+def cust_text(x):
+    x = nomoney(scrub(x))
+    x = re.sub(r"\(\s*\)", "", TAGS.sub(" ", x))
+    x = re.sub(r"\(\s+", "(", x)
+    x = re.sub(r"\s+\)", ")", x)
+    return re.sub(r"\s{2,}", " ", x).strip(" ·")
+
+
+def parse_guide(ws, private=False):
+    """private=False -> customer-safe guide groups; private=True -> the groups/rows held back."""
     groups, cur = [], None
     for r in range(4, ws.max_row + 1):
         v = [s(ws.cell(r, c).value) for c in range(1, 5)]
         if not any(v):
             continue
         if v[0] and not any(v[1:]):
-            cur = {"title": v[0], "rows": []}
+            cur = {"title": v[0], "rows": [], "_priv": bool(PRIVATE_GROUPS.search(v[0]))}
             if not v[0].startswith("🎫"):  # the LUCUA ticket section is the guide-tab "howto" block (day_meta.json)
                 groups.append(cur)
             continue
         if cur is not None:
-            cur["rows"].append({"k": scrub(v[0]), "v": scrub(v[1]), "when": scrub(v[2])})
-    return groups
+            raw = {"k": v[0], "v": v[1], "when": v[2]}
+            hold = cur["_priv"] or bool(PRIVATE_ROW.search(v[0] + " " + v[1]))
+            if private:
+                cur["rows"].append({"k": scrub(v[0]), "v": scrub(v[1]), "when": scrub(v[2]), "_hold": hold})
+            elif not hold:
+                cur["rows"].append({"k": cust_text(v[0]), "v": cust_text(v[1]), "when": ""})
+    out = []
+    for g in groups:
+        rows = g["rows"]
+        if private:
+            rows = [r for r in rows if r.pop("_hold")]
+        if rows:
+            out.append({"title": g["title"], "rows": rows})
+    return out
 
 
 def parse_checklist(ws):
@@ -284,87 +311,48 @@ def main():
     if not src.exists():
         sys.exit(f"workbook not found: {src}")
     wb = openpyxl.load_workbook(src)
-    for need in (S_SUMMARY, S_DAILY, S_STEPS, S_GUIDE, S_MORE, S_FOOD, S_CAFE, S_SHOP, S_CHECK):
+    for need in (S_SUMMARY, S_GUIDE):
         if need not in wb.sheetnames:
             sys.exit(f"sheet '{need}' missing; found {wb.sheetnames}")
 
     meta = json.loads(META.read_text(encoding="utf-8")) if META.exists() else {}
     ov, flights, hotels, sections = parse_overview(wb[S_SUMMARY])
-    steps_days = parse_steps(wb[S_STEPS])
-    daily = parse_daily(wb[S_DAILY])
 
     days = []
-    for sd in steps_days:
-        n = sd["n"]
-        o = ov.get(n, {})
+    for n in sorted(ov):
+        o = ov[n]
         dm = meta.get("days", {}).get(str(n), {})
-        steps = sd["steps"]
-        day = {
+        days.append({
             "n": n,
             "date": f"{18 + n} ธ.ค. 2026",
             "iso": f"2026-12-{18 + n:02d}",
             "dateLabel": o.get("date", ""),
-            "title": dm.get("title") or o.get("theme", sd["heading"]),
-            "goTitle": o.get("theme", sd["heading"]),
+            "title": dm.get("title") or o.get("theme", ""),
             "intro": dm.get("intro", ""),
             "tip": dm.get("tip"),
             "depart": dm.get("depart", ""),
             "places": dm.get("places", []),
             "stops": dm.get("stops", []),
-            "highlight": o.get("highlight", ""),
-            "hotel": o.get("hotel", ""),
-            "routeUrl": o.get("routeUrl", ""),
-            "travel": o.get("travel", ""),
-            "fare": o.get("fare", ""),
             "photos": dm.get("photos", []),
-            "timeline": daily.get(n, []),
-            "tabs": [],
-        }
-        if n == 4:
-            variants = [("all", "ทุกคน", steps),
-                        ("kids", "🎢 เด็ก USJ", [x for x in steps if x["group"] in (GROUP_ALL, GROUP_KIDS)]),
-                        ("adults", "🥩 ผู้ใหญ่ Kobe", [x for x in steps if x["group"] in (GROUP_ALL, GROUP_ADULTS)])]
-        else:
-            variants = [("all", "ทั้งวัน", steps)]
-        for key, label, lst in variants:
-            day["tabs"].append({"key": key, "label": label, "parts": make_parts(lst),
-                                "yen": sum(x["yen"] for x in lst)})
-        days.append(day)
+        })
 
     trip = {
         "title": "Osaka 2026",
         "subtitle": "Osaka · Kyoto · Nara · Uji",
         "range": "19–26 ธ.ค. 2026",
-        "travellers": 7,
-        "flights": flights,
-        "hotels": hotels,
+        "flights": [{k: f[k] for k in ("dir", "flight", "date", "route")} for f in flights],
+        "hotels": [{k: h[k] for k in ("nights", "name", "jp")} for h in hotels],
         "days": days,
         "guide": parse_guide(wb[S_GUIDE]),
-        "checklist": parse_checklist(wb[S_CHECK]),
-        "food": parse_sectioned(wb[S_FOOD], ["name", "jp", "type", "menu", "_price", "note", "near", "_status"]),
-        "cafe": parse_sectioned(wb[S_CAFE], ["name", "jp", "menu", "vibe", "_price", "note", "near", "_status"]),
-        "shop": parse_sectioned(wb[S_SHOP], ["name", "jp", "type", "highlight", "fit", "note", "near", "_status"]),
-        "more": parse_sectioned(wb[S_MORE], ["name", "jp", "why", "time", "_price", "near", "_status"]),
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
     }
-    # Customer lists never carry prices: drop price columns, strip money from the rest.
-    for k in ("food", "cafe", "shop", "more"):
-        for it in trip[k]:
-            for f in ("_status", "_price"):
-                it.pop(f, None)
-            for f in it:
-                if f not in ("map", "area"):
-                    it[f] = nomoney(it[f])
-    # Hand-written customer content (tips cards, shopping areas) lives in source/day_meta.json.
-    for key in ("tagline", "overview", "tipCards", "eatPicks", "cafePicks", "areas", "howto"):
+    # Hand-written customer content (tips cards, shopping areas, prep list) lives in source/day_meta.json.
+    for key in ("tagline", "tipCards", "prep", "eatPicks", "cafePicks", "areas"):
         if key in meta:
             trip[key] = meta[key]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(trip, ensure_ascii=False, indent=1), encoding="utf-8")
-    nsteps = sum(len(t["parts"]) and sum(len(p["steps"]) for p in t["parts"]) for d in days for t in d["tabs"][:1])
-    print(f"wrote {OUT} · {len(days)} days · {nsteps} steps · {len(generated_links)} maps links generated")
-    for g in generated_links:
-        print("  generated:", g)
+    print(f"wrote {OUT} · {len(days)} days · {sum(len(d['stops']) for d in days)} stops")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 /* Offline support: shell stale-while-revalidate, trip.json network-first, Wikimedia photos cached on first view. */
-const VERSION = "osaka26-v21";
-const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json", "icons/icon.svg", "icons/cheer-logo.webp", "icons/cheer-logo-dark.webp", "icons/icon-192.png", "qr.svg"];
+const VERSION = "osaka26-v23";
+const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/trip.json", "private.css", "icons/icon.svg", "icons/cheer-logo.webp", "icons/cheer-logo-dark.webp", "icons/icon-192.png", "qr.svg"];
 
 self.addEventListener("install", (e) => {
   // cache: "reload" skips the browser cache, so a new version never stores an older copy of a file.
@@ -19,7 +19,7 @@ self.addEventListener("fetch", (e) => {
   if (!same && !photo && !font) return;
   // Video streams in byte ranges; the cache can't store those, and 16 MB shouldn't be saved offline anyway.
   if (same && url.pathname.endsWith(".mp4")) return;
-  if (same && url.pathname.endsWith("/data/trip.json")) {
+  if (same && /\/data\/(trip|private)\.json$/.test(url.pathname)) {
     e.respondWith(fetch(req).then((r) => { const c = r.clone(); caches.open(VERSION).then((x) => x.put(req, c)); return r; })
       .catch(() => caches.match(req, { ignoreSearch: true })));
     return;
