@@ -540,3 +540,5 @@ body.travel .fab{bottom:20px}
 @media(min-width:760px){.pulse .wrap{grid-template-columns:auto 1fr;align-items:center;gap:32px}}
 :root[data-theme=dark] .stop.light .stop-time{color:#e3a15a}
 .areapick button[aria-current]{color:#fff}
+.pulse .wrap>*{min-width:0}
+.pulse-wx{max-width:100%;overflow:hidden}
