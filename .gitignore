@@ -9,3 +9,6 @@ __pycache__/
 
 # API keys for the video (Google TTS)
 .env
+
+# Local HyperFrames working directory for Story 2 (raw audio, cache, drafts)
+story2/
