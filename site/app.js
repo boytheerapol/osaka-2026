@@ -395,9 +395,9 @@
     </section>
 
     <section class="wrap vsec">
-      <button class="vcard" type="button" data-video aria-label="เล่นคลิปแนะนำทริป 4 นาที">
+      <button class="vcard" type="button" data-video aria-label="เล่นคลิปการ์ตูนแนะนำทริป 4 นาที">
         <span class="vposter"><img src="media/trip-story.jpg" alt="" width="540" height="960" loading="lazy" decoding="async"><span class="vplay">${ico("play")}</span></span>
-        <span class="vtxt"><span class="kicker">คลิปแนะนำทริป</span><b>ดูทริปนี้ใน 4 นาที</b><span class="muted">การ์ตูนพาเที่ยวโอซาก้า เกียวโต นารา · เสียงพากย์ไทย</span><span class="vbtn">${ico("play")} เล่นคลิป</span></span>
+        <span class="vtxt"><span class="kicker">คลิปการ์ตูนแนะนำทริป</span><b>เที่ยวคันไซ 8 วัน ใน 4 นาที</b><span class="muted">พี่คานิ &amp; น้องชิกะ พาเที่ยวโอซาก้า เกียวโต นารา อูจิ โกเบ · พากย์ไทย</span><span class="vbtn">${ico("play")} เล่นคลิป</span></span>
       </button>
     </section>
 
