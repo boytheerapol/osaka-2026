@@ -91,6 +91,7 @@ def convert_infographic(path, n):
     body = soup.body
     head = body.find("header", class_="top")
     kick = head.find("div", class_="d").get_text(" ", strip=True)
+    kick = re.sub(r"\s*·\s*(?:7 คน[^·]*|แยกกลุ่ม[^·]*)$", "", kick)
     title = head.find("h1").get_text(" ", strip=True)
     sub = head.find("p").get_text(" ", strip=True) if head.find("p") else ""
     nav = []
@@ -106,7 +107,7 @@ def convert_infographic(path, n):
                 new = scrub_text(str(t))
                 if new != str(t):
                     t.replace_with(new)
-        for tag in el.find_all(True):
+        for tag in [el, *el.find_all(True)]:
             for k in list(tag.attrs):
                 if k not in KEEP_ATTR:
                     del tag.attrs[k]
@@ -120,6 +121,8 @@ def convert_infographic(path, n):
                     tag["data-pv"] = "pv-" + href.lstrip("#")
                     tag["href"] = f"#/go/{n}"
                 elif HTTPS_OK.match(href):
+                    # waypoints made some Maps links open blank: send plain origin->destination
+                    tag["href"] = re.sub(r"&waypoints=[^&]*", "", href)
                     tag["target"] = "_blank"
                     tag["rel"] = "noopener noreferrer"
                 else:
@@ -217,7 +220,12 @@ def main():
                 r[k] = scrub_text(r[k])
     todo = []
     for it in bd.parse_checklist(wb[bd.S_CHECK]):
-        todo.append({k: scrub_text(it[k]) for k in ("item", "due", "note")})
+        row = {k: scrub_text(it[k]) for k in ("item", "due", "note")}
+        if "Express Pass" in row["item"]:  # Boy: USJ passes already bought
+            row["item"] = "USJ Studio Pass ×3 + Express Pass (22 ธ.ค.)"
+            row["due"] = "ซื้อแล้ว"
+            row["note"] = re.sub(r"^ซื้อที่ usj\.co\.jp\s*·\s*", "", row["note"])
+        todo.append(row)
     out = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "days": days,

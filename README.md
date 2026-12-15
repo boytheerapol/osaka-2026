@@ -48,3 +48,7 @@ cd site && python3 -m http.server 8000   # เปิด http://localhost:8000
 
 ## ตั้งค่า GitHub Pages (ครั้งเดียว)
 Settings → Pages → Build and deployment → Source: **GitHub Actions** แล้ว merge เข้า `main`
+
+## Share pages and forecast strip
+- `python3 scripts/build_og.py` writes `site/share/N.html` and `site/og/dN.jpg`: one link per day with its own preview picture (LINE/Facebook ignore `#/day/N`). Re-run after `build_data.py` or when a day's first photo changes.
+- The home page shows a countdown and a 16-day Open-Meteo forecast (Osaka). If the forecast cannot load, the countdown still shows and the last forecast is kept in the browser.

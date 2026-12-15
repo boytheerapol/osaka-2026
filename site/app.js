@@ -287,6 +287,71 @@
     p?.src
       ? `<img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="${eager ? "eager" : "lazy"}"${eager ? ' fetchpriority="high"' : ""} decoding="async" onload="this.classList.add('in')" onerror="this.classList.add('in')">`
       : "";
+  /* ---------- countdown + forecast (Open-Meteo, optional: the strip works without it) ---------- */
+  const dayNum = (iso) => Math.round(Date.parse(iso + "T00:00:00Z") / 864e5);
+  function pulseHtml() {
+    const first = T.days[0].iso,
+      last = T.days[T.days.length - 1].iso,
+      now = params.get("today") || nowJst().iso,
+      left = dayNum(first) - dayNum(now);
+    let big, small;
+    if (left > 0) {
+      big = `อีก <b>${left}</b> วัน`;
+      small = `ถึงวันออกเดินทาง ${esc(T.days[0].dateLabel.replace(/^\S+\s/, ""))}`;
+    } else if (now <= last) {
+      const d = todayDay();
+      big = `วันนี้ <b>Day ${d ? d.n : ""}</b>`;
+      small = d ? esc(d.title) : "";
+    } else return "";
+    return `<section class="pulse"><div class="wrap">
+      <div class="pulse-count"><p class="pulse-big">${big}</p><p class="pulse-small">${small}</p></div>
+      <div class="pulse-wx" id="pulseWx" aria-live="polite"></div>
+    </div></section>`;
+  }
+  const WX = (c) =>
+    c === 0 ? "☀️" : c <= 2 ? "🌤️" : c === 3 ? "☁️" : c <= 48 ? "🌫️" : c <= 57 ? "🌦️" : c <= 67 ? "🌧️" : c <= 77 ? "❄️" : c <= 82 ? "🌧️" : c <= 86 ? "🌨️" : "⛈️";
+  function initPulse() {
+    const box = $("#pulseWx");
+    if (!box) return;
+    const draw = (j, stamp) => {
+      const dd = j.daily;
+      const rows = T.days
+        .map((d) => {
+          const i = dd.time.indexOf(d.iso);
+          return i < 0
+            ? ""
+            : `<li><span>D${d.n}</span><i aria-hidden="true">${WX(dd.weather_code[i])}</i><b>${Math.round(dd.temperature_2m_max[i])}°</b><small>${Math.round(dd.temperature_2m_min[i])}°</small><em>${dd.precipitation_probability_max[i] ?? "–"}%</em></li>`;
+        })
+        .join("");
+      if (!rows) return;
+      box.innerHTML = `<p class="pulse-title">พยากรณ์อากาศโอซาก้า <small>${stamp} · อุณหภูมิสูง/ต่ำ · โอกาสฝน</small></p><ul class="pulse-days">${rows}</ul>`;
+    };
+    const KEY = "osaka26-wx",
+      stampOf = (t) =>
+        new Date(t).toLocaleString("th-TH", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Bangkok" });
+    let cached = null;
+    try {
+      cached = JSON.parse(localStorage.getItem(KEY) || "null");
+    } catch {}
+    if (cached) draw(cached.j, "อัปเดต " + stampOf(cached.t));
+    if (!navigator.onLine) return;
+    const url =
+      "https://api.open-meteo.com/v1/forecast?latitude=34.69&longitude=135.50&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=16";
+    const ctl = new AbortController();
+    const to = setTimeout(() => ctl.abort(), 6000);
+    fetch(url, { signal: ctl.signal })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((j) => {
+        if (!j.daily || !j.daily.time) throw 0;
+        draw(j, "อัปเดต " + stampOf(Date.now()));
+        try {
+          localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), j }));
+        } catch {}
+      })
+      .catch(() => {})
+      .finally(() => clearTimeout(to));
+  }
+
   function viewHome() {
     const all = T.days.flatMap((d) =>
       (d.stops || []).map((s) => ({ ...s, day: d })),
@@ -322,6 +387,7 @@
       <div><b>${lights.length} คืนชมไฟ</b><span>รวมคืนคริสต์มาสอีฟและคริสต์มาส</span></div>
       <div><b>${meals.length} มื้อ</b><span>จัดร้านไว้ให้แล้ว</span></div>
     </div></section>
+    ${pulseHtml()}
 
     <section class="about wrap">
       <div><p class="kicker">เกี่ยวกับทริปนี้</p><h2>${phrases("ฤดูหนาวที่คันไซ ในแบบชิลล์ๆ")}</h2></div>
@@ -897,6 +963,11 @@
   const pvHead = (kick, title, sub) =>
     `<header class="pv-head"><p class="pv-kick">${esc(kick)}</p><h1>${phrases(title)}</h1>${sub ? `<p class="pv-sub">${esc(sub)}</p>` : ""}</header>`;
 
+  // previous day / next day / back to top, shared by the travel and story pages
+  const pvPager = (n, sfx) =>
+    `<nav class="daynav pv-pager" aria-label="เปลี่ยนวัน">${+n > 1 ? `<a href="#/go/${+n - 1}${sfx}"><small>‹ วันก่อนหน้า</small>D${+n - 1}</a>` : "<span></span>"}${+n < 8 ? `<a class="nx" href="#/go/${+n + 1}${sfx}"><small>วันถัดไป ›</small>D${+n + 1}</a>` : "<span></span>"}</nav>
+    <button class="btn pv-top" type="button" data-top>↑ กลับขึ้นบนสุด</button>`;
+
   function viewGoMenu() {
     const td = todayDay();
     const first = td ? td.n : 1;
@@ -921,7 +992,7 @@
     return `${goDayBar(n, "travel")}${goSeg(n, "travel")}
     ${pvHead(g.kicker, g.title, g.sub)}
     <nav class="pv-jump" aria-label="ข้ามไปช่วง">${g.nav.map(([label, id]) => `<a href="#/go/${n}" data-pv="${esc(id)}">${esc(label)}</a>`).join("")}</nav>
-    <div class="pv-body">${g.html}</div>${footer()}`;
+    <div class="pv-body">${g.html}</div>${pvPager(n, "")}${footer()}`;
   }
 
   // Story text carries ⟦😄 …⟧ marks around the jokes: show them as orange highlights so the guide doesn't lose the beat.
@@ -933,19 +1004,28 @@
       .filter(Boolean)
       .map((x) => `<p>${jk(x)}</p>`)
       .join("");
+  // Walking effort 1-3 from the guide's own wording (flat/short = 1, stairs/slope/crowd = 2, long/steep = 3).
+  function walkLevel(t) {
+    const x = String(t || "").replace(/ไม่(?:ต้อง)?(?:มี)?(?:ขึ้น)?บันได(?:สำคัญ)?/g, "");
+    if (/ชัน|ต่อเนื่อง|เดินเยอะ|กม\./.test(x)) return 3;
+    if (/บันได|ขึ้นเนิน|ลงเนิน|ลื่น|ระยะไกล|ราบแต่ไกล|แน่น|แคบ/.test(x)) return 2;
+    return 1;
+  }
+  const WALK = [null, ["เดินสบาย", "ok"], ["เดินปานกลาง", "mid"], ["เดินเยอะ", "hard"]];
   function placeHtml(pl, i, open) {
+    const wl = pl.walk ? walkLevel(pl.walk) : 0;
     const m = pl.name.match(/^(.*?)\s*\((.+)\)\s*(.*)$/);
     const en = m ? m[1] + (m[3] ? " " + m[3] : "") : pl.name;
     const jp = m ? m[2] : "";
     return `<details class="pv-place" id="pv-pl${i}" ${open ? "open" : ""}>
-      <summary><span class="pn">${pl.no}</span><span class="ptitle">${esc(en)}${jp ? `<small class="jp">${esc(jp)}</small>` : ""}</span>${pl.walk ? `<span class="pv-chip">🚶 ${esc(pl.walk.split("·")[0].split("(")[0].trim().slice(0, 28))}</span>` : ""}<span class="caret">›</span></summary>
+      <summary><span class="pn">${pl.no}</span><span class="ptitle">${esc(en)}${jp ? `<small class="jp">${esc(jp)}</small>` : ""}</span>${wl ? `<span class="pv-wlk pv-w-${WALK[wl][1]}" title="ระดับการเดิน: ${WALK[wl][0]}"><i aria-hidden="true">${"●".repeat(wl)}<s>${"●".repeat(3 - wl)}</s></i><b>${WALK[wl][0]}</b></span>` : ""}<span class="caret">›</span></summary>
       <div class="pv-pbody">
         <p class="pv-hook">${jk(pl.hook)}</p>
         ${pl.story.map((p) => `<p>${jk(p)}</p>`).join("")}
-        ${pl.highlights.length ? `<h3>ไฮไลต์</h3><ul>${pl.highlights.map((x) => `<li>${jk(x)}</li>`).join("")}</ul>` : ""}
-        ${pl.arrive.length ? `<h3>ถึงแล้วทำอะไร</h3><ol>${pl.arrive.map((x) => `<li>${jk(x)}</li>`).join("")}</ol>` : ""}
+        ${pl.highlights.length ? `<section class="pv-card2 hl"><h3>⭐ ไฮไลต์</h3><ul>${pl.highlights.map((x) => `<li>${jk(x)}</li>`).join("")}</ul></section>` : ""}
+        ${pl.arrive.length ? `<section class="pv-card2 ar"><h3>📍 ถึงแล้วทำอะไร</h3><ol>${pl.arrive.map((x) => `<li>${jk(x)}</li>`).join("")}</ol></section>` : ""}
         ${pl.etiquette ? `<div class="pv-note"><b>มารยาท / ข้อควรระวัง</b>${para(pl.etiquette)}</div>` : ""}
-        ${pl.walk ? `<div class="pv-note"><b>ระดับการเดิน</b>${para(pl.walk)}</div>` : ""}
+        ${pl.walk ? `<div class="pv-note pv-wn pv-w-${WALK[wl][1]}"><b>🚶 ระดับการเดิน · ${WALK[wl][0]}</b>${para(pl.walk)}</div>` : ""}
         ${pl.fun ? `<div class="pv-note fun"><b>✨ เกร็ดน่าเล่า</b>${para(pl.fun)}</div>` : ""}
         ${
           pl.faq.length
@@ -964,7 +1044,7 @@
     <p class="pv-legend"><mark class="pv-joke">😄 ส่วนที่ไฮไลต์สีส้ม = มุกเล็กๆ</mark> ตัดทิ้งได้ถ้าบรรยากาศไม่เหมาะ · ✅ ตรวจแล้ว · ℹ️ ความรู้ทั่วไป · ตามตำนานเล่าว่า = เรื่องเล่าสืบกันมา</p>
     <div class="row pv-ctl"><button class="btn btn-sm" id="pvOpen" type="button">เปิดทั้งหมด</button><button class="btn btn-sm" id="pvClose" type="button">พับทั้งหมด</button></div>
     ${s.places.map((pl, i) => placeHtml(pl, i, i === 0)).join("")}
-    <nav class="daynav">${+n > 1 ? `<a href="#/go/${+n - 1}/story"><small>‹ ก่อนหน้า</small>D${+n - 1}</a>` : "<span></span>"}${+n < 8 ? `<a class="nx" href="#/go/${+n + 1}/story"><small>ถัดไป ›</small>D${+n + 1}</a>` : ""}</nav>${footer()}`;
+    ${pvPager(n, "/story")}${footer()}`;
   }
 
   function viewGoDoc() {
@@ -984,6 +1064,9 @@
 
   function initGo(r) {
     const jump = $(".pv-jump");
+    $$("[data-top]", $("#main")).forEach((b) =>
+      b.addEventListener("click", () => scrollTo({ top: 0, behavior: calm.matches ? "auto" : "smooth" })),
+    );
     $$("[data-pv]", $("#main")).forEach((a) =>
       a.addEventListener("click", (e) => {
         e.preventDefault();
@@ -1140,6 +1223,7 @@
     v.play().catch(() => {});
   }
   function initHome() {
+    initPulse();
     $$("[data-video]").forEach((b) => b.addEventListener("click", openVideo));
     $$("[data-to]").forEach((b) =>
       b.addEventListener("click", () => {

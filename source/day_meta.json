@@ -45,6 +45,13 @@
        "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
        "page": "https://commons.wikimedia.org/wiki/File:Illumination_at_GRAND_FRONT_OSAKA_at_2014_Christmas.JPG",
        "bg": "#3d3a36"
+      },
+      {
+       "src": "img/d1-kix-air.webp",
+       "caption": "สนามบินคันไซมองจากมุมสูง (ภาพประกอบ)",
+       "credit": "cdn.sanity.io · ภาพจากอินเทอร์เน็ต สิทธิ์เป็นของเจ้าของภาพ",
+       "page": "https://cdn.sanity.io/images/zi3g9jaq/production/c7d74d8a645bdc8fcfc2d78164458e33f4517fdb-2105x1614.jpg",
+       "bg": "#54464f"
       }
      ]
     },
@@ -88,7 +95,15 @@
      "name": "Kofuku-ji",
      "jp": "興福寺",
      "text": "วัดนี้เป็นวัดประจำตระกูล Fujiwara ตระกูลที่ทรงอำนาจที่สุดของญี่ปุ่นยุคโบราณ และย้ายมาตั้งที่นาราตั้งแต่ปี 710 เมื่อที่นี่เป็นเมืองหลวง\nเจดีย์ห้าชั้นสูงราว 50 เมตรเป็นสัญลักษณ์ของเมือง ช่วงนี้มีผ้าคลุมซ่อมแซมบางส่วน วันนี้เดินชมจากภายนอกและถ่ายรูปกับสระ Sarusawa-ike ที่อยู่ใกล้ๆ",
-     "photos": []
+     "photos": [
+      {
+       "src": "img/d1-kofukuji-1.webp",
+       "caption": "จูกอนโดและเจดีย์ห้าชั้นของ Kofuku-ji",
+       "credit": "japan-guide.com · ภาพจากอินเทอร์เน็ต สิทธิ์เป็นของเจ้าของภาพ",
+       "page": "https://www.japan-guide.com/g18/4101_03.jpg",
+       "bg": "#858b94"
+      }
+     ]
     },
     {
      "id": "d2-narapark",
@@ -173,7 +188,15 @@
      "name": "Naniwa Menjiro Zen",
      "jp": "なにわ麺次郎 善",
      "text": "ร้านราเมนในห้าง Hanshin Umeda ชั้นใต้ดิน เดินจากโรงแรมไม่ไกล กลับจากนาราแล้วนั่งกินราเมนร้อนๆ ในอากาศหนาว เสร็จแล้วเดินกลับไปพักได้สบาย",
-     "photos": [],
+     "photos": [
+      {
+       "src": "img/d1-menjiro-1.webp",
+       "caption": "ราเมนซุปใสของ Naniwa Menjiro Zen (ภาพประกอบ)",
+       "credit": "ผู้ใช้ Ameba Blog (toshikun0316) · ภาพจากอินเทอร์เน็ต สิทธิ์เป็นของเจ้าของภาพ",
+       "page": "https://stat.ameba.jp/user_images/20220719/06/toshikun0316/4d/1b/j/o1080081015148669174.jpg",
+       "bg": "#99744a"
+      }
+     ],
      "meal": "มื้อค่ำ",
      "signature": "ราเมนร้อนๆ ในห้าง Hanshin Umeda"
     }
@@ -1141,6 +1164,20 @@
      "text": "สองร้านกีฬาที่อยู่บนถนนช้อปปิ้ง Shinsaibashi-suji เดินถึงกันได้ Mizuno มีรองเท้าฟุตบอลหลายรุ่น ส่วน Salomon มีรองเท้าเทรล เสื้อผ้า และอุปกรณ์เดินป่า\nระหว่างทางเดินดูร้านขายยาและเครื่องสำอางญี่ปุ่นริมถนนได้เพลินๆ",
      "photos": [
       {
+       "src": "img/d6-shoes-1.webp",
+       "caption": "Salomon Store ย่าน Shinsaibashi (ภาพประกอบ)",
+       "credit": "media.salomon.hanasake.jp · ภาพจากอินเทอร์เน็ต สิทธิ์เป็นของเจ้าของภาพ",
+       "page": "https://media.salomon.hanasake.jp/uploads/2025/05/20240514_064.png",
+       "bg": "#919398"
+      },
+      {
+       "src": "img/d6-shoes-2.webp",
+       "caption": "ร้านรองเท้ากีฬาของ Mizuno (ภาพประกอบ)",
+       "credit": "space-tokyo.co.jp · ภาพจากอินเทอร์เน็ต สิทธิ์เป็นของเจ้าของภาพ",
+       "page": "https://www.space-tokyo.co.jp/uploads/mizuno_01-scaled.jpg",
+       "bg": "#78787d"
+      },
+      {
        "src": "img/d3-shinsaibashi-1.webp",
        "caption": "ถนนช้อปปิ้งมีหลังคาชินไซบาชิสุจิ",
        "credit": "Francisco Restivo from Porto, Portugal · CC BY 2.0 · Wikimedia Commons",
@@ -1311,7 +1348,15 @@
      "name": "Tempura Makino Namba Sennichimae",
      "jp": "天ぷらまきの 難波千日前",
      "text": "ร้านเทมปุระใกล้สถานี JR Namba ทอดร้อนๆ เสิร์ฟทีละชิ้น กินคู่ข้าวสวยและซอสเทนสึยุ เป็นมื้อค่ำอุ่นท้องหลังเดินชมไฟ",
-     "photos": [],
+     "photos": [
+      {
+       "src": "img/d6-makino-1.webp",
+       "caption": "หน้าร้าน Tempura Makino (ภาพประกอบ)",
+       "credit": "osaka-shotengai-info.com · ภาพจากอินเทอร์เน็ต สิทธิ์เป็นของเจ้าของภาพ",
+       "page": "https://osaka-shotengai-info.com/wp-content/uploads/2023/01/makino002.jpg",
+       "bg": "#6b645b"
+      }
+     ],
      "meal": "มื้อค่ำ",
      "signature": "เทมปุระทอดใหม่ร้อนๆ"
     }
