@@ -2,42 +2,28 @@
  "tagline": "19–26 ธ.ค. 2026 · 8 วัน 7 คืน",
  "days": {
   "1": {
-   "intro": "เครื่องลงคันไซตอนฟ้าเริ่มมืด รถบัสพาเข้าเมืองไปจอดหน้าโรงแรมใจกลางอุเมดะ คืนแรกเริ่มเบาๆ ด้วยราเมนชามร้อนในสถานีรถไฟ แล้วพักให้เต็มที่สำหรับวันพรุ่งนี้",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Grand_Front_Osaka_interior_2022-12-24.jpg/960px-Grand_Front_Osaka_interior_2022-12-24.jpg",
-     "caption": "Grand Front Osaka · บรรยากาศคริสต์มาส Umeda",
-     "credit": "Wei-Te Wong · CC BY-SA 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Grand_Front_Osaka_interior_2022-12-24.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Night_view_out_of_the_Umeda_Sky_Building.jpg/960px-Night_view_out_of_the_Umeda_Sky_Building.jpg",
-     "caption": "Umeda ยามค่ำ",
-     "credit": "Calvinkulit · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Night_view_out_of_the_Umeda_Sky_Building.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Midosuji_illumination_at_24th_December_2014_%282%29.JPG/960px-Midosuji_illumination_at_24th_December_2014_%282%29.JPG",
-     "caption": "ไฟ Midosuji Illumination (24 ธ.ค.)",
-     "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Midosuji_illumination_at_24th_December_2014_(2).JPG"
-    }
-   ],
-   "title": "สวัสดีโอซาก้า",
-   "depart": "ถึง 18:15",
+   "title": "ถึงคันไซ แล้วไปไหว้พระที่นารา",
+   "depart": "ถึง 09:15",
+   "intro": "เครื่องลงคันไซตั้งแต่เช้า รถบัสพาเข้าเมืองไปฝากกระเป๋าที่โรงแรมกลางอุเมดะ บ่ายนั่งรถไฟไปเมืองหลวงเก่านารา กินทงคัตสึ เดินชมเจดีย์ ทักทายกวาง และเข้าไปดูพระพุทธรูปองค์ใหญ่ที่ Todai-ji ก่อนกลับมาพักและกินราเมนร้อนๆ ที่อุเมดะ",
+   "tip": {
+    "place": "สนามบินคันไซ",
+    "text": "ขึ้นรถ Limousine Bus กระเป๋าใบใหญ่จะเก็บไว้ใต้ท้องรถ พนักงานจะให้ป้ายรับกระเป๋า เก็บป้ายไว้ให้ดี และหยิบเสื้อกันหนาวออกมาไว้กับตัวก่อนฝาก อากาศปลายเดือนธันวาคมเหลือราว 2–10 องศา"
+   },
    "places": [
     "สนามบินคันไซ",
     "Umeda",
-    "ราเมนสึเกะเมน Menya Takei"
+    "Kofuku-ji",
+    "Nara Park",
+    "Todai-ji"
    ],
    "stops": [
     {
      "id": "d1-kix",
      "kind": "place",
-     "time": "18:15",
+     "time": "09:15",
      "name": "สนามบินคันไซ สู่อุเมดะ",
      "jp": "関西国際空港・梅田",
-     "text": "สนามบินคันไซสร้างอยู่บนเกาะที่ถมขึ้นกลางอ่าวโอซาก้า อาคารผู้โดยสารออกแบบโดยสถาปนิก Renzo Piano หลังคาโค้งยาวคล้ายปีกเครื่องบิน\nจากที่นี่รถ Limousine Bus พาข้ามสะพานยาวเข้าเมือง ไปจอดหน้าโรงแรมที่อุเมดะ ย่านที่ตึกและทางเดินประดับไฟคริสต์มาสตลอดเดือนธันวาคม",
+     "text": "สนามบินคันไซสร้างอยู่บนเกาะที่ถมขึ้นกลางอ่าวโอซาก้า อาคารผู้โดยสารออกแบบโดยสถาปนิก Renzo Piano หลังคาโค้งยาวคล้ายปีกเครื่องบิน\nจากที่นี่รถ Limousine Bus พาข้ามสะพานยาวเข้าเมือง ไปจอดหน้าโรงแรมที่อุเมดะ ฝากกระเป๋าไว้ก่อนแล้วเที่ยวต่อได้เลย ไม่ต้องรอเช็กอิน",
      "photos": [
       {
        "src": "img/d1-kix-1.webp",
@@ -63,94 +49,51 @@
      ]
     },
     {
-     "id": "d1-takei",
+     "id": "d2-ganko",
      "kind": "meal",
-     "time": "20:45",
-     "name": "Kyoto Menya Takei (Hankyu Umeda)",
-     "jp": "京都 麺屋たけ井 阪急梅田店",
-     "text": "สึเกะเมนคือราเมนที่เสิร์ฟเส้นกับน้ำซุปแยกกัน คีบเส้นหนานุ่มจุ่มลงซุปเข้มข้นแล้วกินทีละคำ ร้านนี้มาจากเกียวโต ขึ้นชื่อเรื่องน้ำซุปไก่ผสมปลาที่ข้นจนเกาะเส้น และอยู่ในสถานีฮังคิวอุเมดะ ใกล้โรงแรม",
+     "time": "14:00",
+     "name": "Tonkatsu Ganko Nara",
+     "jp": "とんかつ がんこ 奈良店",
+     "text": "ร้านทงคัตสึบนถนนฮิงาชิมุกิ เดินจากสถานี Kintetsu Nara ไม่กี่นาที หมูชุบเกล็ดขนมปังทอดจนกรอบฟู ตัดแล้วเห็นเนื้อชุ่มฉ่ำด้านใน กินคู่กะหล่ำปลีซอย ข้าวสวย และซุปมิโซะ เติมพลังก่อนเดินชมวัด",
      "photos": [
       {
-       "src": "img/d1-takei-1.webp",
-       "caption": "สึเกะเมนเส้นหนานุ่มกับน้ำซุปเข้มข้น (ภาพประกอบ)",
-       "credit": "ayu oshimi from japan · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsukemen_with_a_dense_broth.jpg",
-       "bg": "#664a2b"
+       "src": "img/d2-ganko-2.webp",
+       "caption": "ทงคัตสึหั่นชิ้นกับกะหล่ำปลี (ภาพประกอบ)",
+       "credit": "ayustety from Tokyo, Japan · CC BY-SA 2.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg",
+       "bg": "#7d6150"
       },
       {
-       "src": "img/d1-takei-2.webp",
-       "caption": "ชามเส้นและชามน้ำซุปจิ้ม (ภาพประกอบ)",
-       "credit": "Douglas Perkins · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsukemen_bowls.jpg",
-       "bg": "#6f654f"
+       "src": "img/d2-ganko-3.webp",
+       "caption": "หมูทอดกรอบเสิร์ฟบนตะแกรง (ภาพประกอบ)",
+       "credit": "Minseong Kim · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_of_Kimukatsu.jpg",
+       "bg": "#5c3c21"
       },
       {
-       "src": "img/d1-takei-3.webp",
-       "caption": "สึเกะเมนจุ่มน้ำซุปร้อนๆ (ภาพประกอบ)",
-       "credit": "Ocdp · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tsuke-men_001.jpg",
-       "bg": "#948973"
+       "src": "img/d2-ganko-1.webp",
+       "caption": "ชุดทงคัตสึกรอบนอกนุ่มใน",
+       "credit": "ภาพ: เว็บไซต์ทางการ GANKO (がんこフードサービス)",
+       "page": "https://www.gankofood.co.jp/cuisine/tonkatsu",
+       "bg": "#7b6c53"
       }
      ],
-     "meal": "มื้อค่ำ",
-     "signature": "สึเกะเมนเส้นหนา จุ่มซุปไก่และปลาเข้มข้น"
-    }
-   ],
-   "tip": {
-    "place": "สนามบินคันไซ",
-    "text": "ขึ้นรถ Limousine Bus กระเป๋าใบใหญ่จะเก็บไว้ใต้ท้องรถ พนักงานจะให้ป้ายรับกระเป๋า เก็บป้ายไว้ให้ดี และหยิบเสื้อกันหนาวออกมาไว้กับตัวก่อนฝาก ลงรถตอนค่ำปลายเดือนธันวาคม อากาศเหลือราว 2–5 องศา"
-   }
-  },
-  "2": {
-   "intro": "เช้านี้นั่งรถไฟไปเมืองหลวงเก่านารา ทักทายกวางที่เดินเล่นอยู่ทั่วสวน แล้วเข้าไปยืนต่อหน้าพระพุทธรูปองค์ใหญ่ในวิหารไม้โบราณ ช่วงบ่ายกลับมาช้อปที่อุเมดะ และปิดวันบนหอชมวิว Umeda Sky ตอนพระอาทิตย์ตก",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/003_Nara_deer_in_Japan_-_deer_of_Nara_Park_under_autumn_leaves.jpg/960px-003_Nara_deer_in_Japan_-_deer_of_Nara_Park_under_autumn_leaves.jpg",
-     "caption": "กวาง Nara Park ใต้ใบไม้เปลี่ยนสี",
-     "credit": "Marek Ślusarczyk (Tupungato) P · CC BY 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:003_Nara_deer_in_Japan_-_deer_of_Nara_Park_under_autumn_leaves.jp"
+     "meal": "มื้อกลางวัน",
+     "signature": "ชุดทงคัตสึหมูทอดกรอบ"
     },
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/T%C5%8Ddai-ji_Daibutsuden%2C_June_2019.jpg/960px-T%C5%8Ddai-ji_Daibutsuden%2C_June_2019.jpg",
-     "caption": "Todai-ji · Daibutsuden",
-     "credit": "Cun Cun · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Tōdai-ji_Daibutsuden,_June_2019.jpg"
+     "id": "d1-kofukuji",
+     "kind": "place",
+     "time": "14:55",
+     "name": "Kofuku-ji",
+     "jp": "興福寺",
+     "text": "วัดนี้เป็นวัดประจำตระกูล Fujiwara ตระกูลที่ทรงอำนาจที่สุดของญี่ปุ่นยุคโบราณ และย้ายมาตั้งที่นาราตั้งแต่ปี 710 เมื่อที่นี่เป็นเมืองหลวง\nเจดีย์ห้าชั้นสูงราว 50 เมตรเป็นสัญลักษณ์ของเมือง ช่วงนี้มีผ้าคลุมซ่อมแซมบางส่วน วันนี้เดินชมจากภายนอกและถ่ายรูปกับสระ Sarusawa-ike ที่อยู่ใกล้ๆ",
+     "photos": []
     },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sika_deer_in_Nara_Park%2C_November_2016.jpg/960px-Sika_deer_in_Nara_Park%2C_November_2016.jpg",
-     "caption": "กวางใน Nara Park",
-     "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Sika_deer_in_Nara_Park,_November_2016.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Umeda_Sky_Building%2C_Osaka%2C_November_2016_-01.jpg/960px-Umeda_Sky_Building%2C_Osaka%2C_November_2016_-01.jpg",
-     "caption": "Umeda Sky Building",
-     "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Umeda_Sky_Building,_Osaka,_November_2016_-01.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Night_in_Osaka%28Umeda_Sky_Building-West%29.jpg/960px-Night_in_Osaka%28Umeda_Sky_Building-West%29.jpg",
-     "caption": "Umeda Sky ยามค่ำ",
-     "credit": "KENPEI · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Night_in_Osaka(Umeda_Sky_Building-West).jpg"
-    }
-   ],
-   "title": "กวางนารา และพระอาทิตย์ตกที่ Umeda Sky",
-   "depart": "ออก 08:00",
-   "places": [
-    "Nara Park",
-    "Todai-ji",
-    "Higashimuki",
-    "UNIQLO Umeda",
-    "Nintendo & Pokémon Center",
-    "Umeda Sky Building",
-    "Christmas Market"
-   ],
-   "stops": [
     {
      "id": "d2-narapark",
      "kind": "place",
-     "time": "09:30",
+     "time": "15:15",
      "name": "Nara Park",
      "jp": "奈良公園",
      "text": "สวนนาราเป็นบ้านของกวางกว่าพันตัว ชาวนารานับถือกวางเป็นผู้ส่งสารของเทพเจ้ามาตั้งแต่โบราณ และวันนี้กวางเหล่านี้เป็นมรดกทางธรรมชาติของญี่ปุ่น\nซื้อขนมกวาง ชิกะเซ็มเบ้ แล้วลองโค้งให้ดู กวางหลายตัวจะโค้งตอบก่อนขอขนม เป็นภาพน่ารักที่ทำให้ใครๆ ก็อยากกลับมานาราอีก",
@@ -188,7 +131,7 @@
     {
      "id": "d2-todaiji",
      "kind": "place",
-     "time": "09:45",
+     "time": "15:45",
      "name": "Todai-ji",
      "jp": "東大寺",
      "text": "วัดโทไดจิสร้างขึ้นในศตวรรษที่ 8 ตามพระราชประสงค์ของจักรพรรดิโชมุ วิหารไดบุตสึเด็นเคยเป็นอาคารไม้ที่ใหญ่ที่สุดในโลกมาหลายร้อยปี ข้างในประดิษฐานพระพุทธรูปสำริดองค์มหึมาสูงราว 15 เมตร\nก่อนถึงวิหารจะผ่านประตูนันไดมง ที่มีรูปสลักไม้เทพผู้พิทักษ์สูงกว่า 8 เมตรยืนเฝ้าอยู่สองข้าง",
@@ -224,45 +167,42 @@
      ]
     },
     {
-     "id": "d2-ganko",
+     "id": "d1-menjiro",
      "kind": "meal",
-     "time": "11:00",
-     "name": "Tonkatsu Ganko Nara",
-     "jp": "とんかつ がんこ 奈良店",
-     "text": "ร้านทงคัตสึบนถนนฮิงาชิมุกิ ระหว่างสวนนารากับสถานีรถไฟ หมูชุบเกล็ดขนมปังทอดจนกรอบฟู ตัดแล้วเห็นเนื้อชุ่มฉ่ำด้านใน กินคู่กะหล่ำปลีซอย ข้าวสวย และซุปมิโซะ เติมพลังก่อนกลับโอซาก้า",
-     "photos": [
-      {
-       "src": "img/d2-ganko-2.webp",
-       "caption": "ทงคัตสึหั่นชิ้นกับกะหล่ำปลี (ภาพประกอบ)",
-       "credit": "ayustety from Tokyo, Japan · CC BY-SA 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg",
-       "bg": "#7d6150"
-      },
-      {
-       "src": "img/d2-ganko-3.webp",
-       "caption": "หมูทอดกรอบเสิร์ฟบนตะแกรง (ภาพประกอบ)",
-       "credit": "Minseong Kim · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_of_Kimukatsu.jpg",
-       "bg": "#5c3c21"
-      },
-      {
-       "src": "img/d2-ganko-1.webp",
-       "caption": "ชุดทงคัตสึกรอบนอกนุ่มใน",
-       "credit": "ภาพ: เว็บไซต์ทางการ GANKO (がんこフードサービス)",
-       "page": "https://www.gankofood.co.jp/cuisine/tonkatsu",
-       "bg": "#7b6c53"
-      }
-     ],
-     "meal": "มื้อกลางวัน",
-     "signature": "ชุดทงคัตสึหมูทอดกรอบ"
-    },
+     "time": "19:15",
+     "name": "Naniwa Menjiro Zen",
+     "jp": "なにわ麺次郎 善",
+     "text": "ร้านราเมนในห้าง Hanshin Umeda ชั้นใต้ดิน เดินจากโรงแรมไม่ไกล กลับจากนาราแล้วนั่งกินราเมนร้อนๆ ในอากาศหนาว เสร็จแล้วเดินกลับไปพักได้สบาย",
+     "photos": [],
+     "meal": "มื้อค่ำ",
+     "signature": "ราเมนร้อนๆ ในห้าง Hanshin Umeda"
+    }
+   ],
+   "photos": []
+  },
+  "2": {
+   "title": "อุเมดะสบายๆ โปเกมอน นินเทนโด และพระอาทิตย์ตก",
+   "depart": "ออก 10:30",
+   "intro": "เช้านี้ตื่นสบายๆ เพราะเพิ่งมาถึงเมื่อวาน สายๆ ไปเดินที่ LUCUA South ร้านนินเทนโดและโปเกมอน เลือกซื้อเสื้อกันหนาวที่ UNIQLO แล้วเดินห้างฮังคิวและฮันชินที่ตกแต่งคริสต์มาสแบบในร่ม ปิดวันบนหอชมวิว Umeda Sky ตอนพระอาทิตย์ตก",
+   "tip": {
+    "place": "Umeda Sky Building",
+    "text": "ดาดฟ้าเปิดโล่ง ลมแรงและหนาวกว่าข้างล่างมาก เตรียมผ้าพันคอและถุงมือขึ้นไปด้วย พระอาทิตย์ตกราว 16:50"
+   },
+   "places": [
+    "Nintendo & Pokémon Center",
+    "UNIQLO Umeda",
+    "Hankyu Umeda",
+    "Umeda Sky Building",
+    "Christmas Market"
+   ],
+   "stops": [
     {
      "id": "d2-nintendo",
      "kind": "place",
-     "time": "14:50",
+     "time": "10:30",
      "name": "Nintendo OSAKA & Pokémon Center OSAKA",
      "jp": "ルクア サウス 13F",
-     "text": "ชั้น 13 ของห้าง LUCUA South (เดิมเป็นชั้นบนของห้างไดมารุอุเมดะ) คือสวรรค์ของแฟนเกม Nintendo OSAKA มีของสะสมจากมาริโอ เซลด้า และแอนิมอลครอสซิง ติดกันคือ Pokémon Center OSAKA ที่มีตุ๊กตาโปเกมอนนับร้อยแบบ บางชิ้นขายเฉพาะที่ญี่ปุ่น\nก่อนขึ้นมาแวะ UNIQLO สาขาใหญ่ในตึกโรงแรม เลือกเสื้อกันหนาวเพิ่มได้ด้วย\nวันนี้ต้องมีบัตรคิวทางเว็บของ LUCUA ถึงจะขึ้นโซนนี้ได้ ทีมงานจะกดรับให้ตอน 08:00",
+     "text": "ชั้น 13 ของห้าง LUCUA South (เดิมเป็นชั้นบนของห้างไดมารุอุเมดะ) คือสวรรค์ของแฟนเกม Nintendo OSAKA มีของสะสมจากมาริโอ เซลด้า และแอนิมอลครอสซิง ติดกันคือ Pokémon Center OSAKA ที่มีตุ๊กตาโปเกมอนนับร้อยแบบ บางชิ้นขายเฉพาะที่ญี่ปุ่น\nก่อนหรือหลังแวะ UNIQLO สาขาใหญ่ในตึกโรงแรม เลือกเสื้อกันหนาวเพิ่มได้ด้วย\nวันนี้เข้าโซนนี้ด้วยบัตรคิวทางเว็บของ LUCUA ทีมงานจัดการให้เรียบร้อยแล้ว",
      "photos": [
       {
        "src": "img/d2-nintendo-1.webp",
@@ -291,6 +231,37 @@
        "credit": "ภาพ: เว็บไซต์ทางการ Pokémon Center OSAKA",
        "page": "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osaka/",
        "bg": "#aea993"
+      }
+     ]
+    },
+    {
+     "id": "d2-hankyu",
+     "kind": "place",
+     "time": "14:15",
+     "name": "Hankyu Umeda & Hanshin Umeda",
+     "jp": "阪急うめだ本店・阪神梅田本店",
+     "text": "สองห้างใหญ่ของอุเมดะที่เดินถึงกันได้ ชั้นใต้ดินเป็นแหล่งขนมกล่องสวยจากร้านดังทั่วญี่ปุ่น เหมาะเลือกของฝาก ช่วงธันวาคมห้างตกแต่งธีมคริสต์มาสทั้งหลัง เดินในร่มได้ตลอด วันฝนก็ไม่เสียอารมณ์",
+     "photos": [
+      {
+       "src": "img/x-hankyu-1.webp",
+       "caption": "อาคารห้างฮังคิวอุเมดะ",
+       "credit": "Own work · CC BY-SA 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_Hankyu.JPG",
+       "bg": "#84837c"
+      },
+      {
+       "src": "img/x-hankyu-2.webp",
+       "caption": "ห้างฮังคิวข้างตึกกระจก",
+       "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Umeda_-_panoramio_-_DVMG_(4).jpg",
+       "bg": "#626a67"
+      },
+      {
+       "src": "img/x-hankyu-3.webp",
+       "caption": "โถงทางเดินซุ้มโค้งที่ฮังคิวอุเมดะ",
+       "credit": "Ogiyoshisan · CC BY-SA 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Xmas_from_Umeda_Hankyu1_DSCN3954_20121123.JPG",
+       "bg": "#765e42"
       }
      ]
     },
@@ -398,284 +369,218 @@
      "signature": "ซูชิหน้าอาหารทะเลฮอกไกโด เช่น หอยเชลล์ แซลมอน และไข่ปลาอิคุระ"
     }
    ],
-   "tip": {
-    "place": "Nara Park",
-    "text": "กวางบางตัวจะรุกเข้ามาเมื่อเห็นขนม ถือขนมไว้ด้านหลังแล้วยื่นให้ทีละแผ่น พอหมดแล้วแบมือทั้งสองข้างให้กวางเห็น กวางจะเลิกเดินตาม"
-   }
+   "photos": []
   },
   "3": {
-   "intro": "ย้ายมาพักย่านนัมบะ แล้วออกไปเยือนปราสาทโอซาก้าตอนเช้าที่อากาศยังสดชื่น บ่ายเดินช้อปบนถนนชินไซบาชิ แล้วรอให้ฟ้ามืดเพื่อดูแสงนีออนริมคลองโดทงโบริ",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Osaka_Castle_11.JPG/960px-Osaka_Castle_11.JPG",
-     "caption": "ต้นไม้ในสวน Osaka Castle",
-     "credit": "Terence Ong · CC BY 2.5 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_11.JPG"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Osaka_Castle_Park_28.JPG/960px-Osaka_Castle_Park_28.JPG",
-     "caption": "Osaka Castle Park ต้นเดือน ธ.ค.",
-     "credit": "Terence Ong · CC BY 2.5 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Park_28.JPG"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/At_Osaka_Castle.JPG/960px-At_Osaka_Castle.JPG",
-     "caption": "Osaka Castle ปลาย ธ.ค.",
-     "credit": " · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:At_Osaka_Castle.JPG"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Dotombori_at_night_1.jpg/960px-Dotombori_at_night_1.jpg",
-     "caption": "Dotonbori ยามค่ำ ธ.ค.",
-     "credit": "そらみみ · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Dotombori_at_night_1.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Giant_Crab_in_Dotonbori%2C_Osaka.jpg/960px-Giant_Crab_in_Dotonbori%2C_Osaka.jpg",
-     "caption": "ป้ายปู Kani Doraku",
-     "credit": "Ethan Doyle White · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Giant_Crab_in_Dotonbori,_Osaka.jpg"
-    }
-   ],
-   "title": "ปราสาทโอซาก้า และแสงไฟ Dotonbori",
+   "title": "มัทฉะที่อุจิ และประตูแดงฟุชิมิ อินาริ",
    "depart": "ออก 08:30",
+   "intro": "ย้ายโรงแรมมาย่านนัมบะ แล้วนั่งรถไฟไปอุจิ เมืองชาเขียว ชมศาลาหงส์ Byodo-in กินราเมนร้านเล็กๆ แล้วจิบมัทฉะบนถนนหน้าวัด บ่ายต่อรถไฟไปฟุชิมิ อินาริ เดินลอดประตูโทริอิสีแดง ก่อนกลับมากินยากินิกุเป็นมื้อค่ำ",
+   "tip": {
+    "place": "Fushimi Inari Taisha",
+    "text": "ช่วงต้นทางของอุโมงค์โทริอิคนแน่นที่สุด เดินขึ้นต่ออีกราว 10–15 นาที คนจะบางลง และถ่ายรูปอุโมงค์ได้โดยไม่ติดคน"
+   },
    "places": [
-    "Osaka Castle",
-    "Shinsaibashi-suji",
-    "Dotonbori",
-    "Hozenji Yokocho",
-    "Ichiran Ramen"
+    "Byodo-in",
+    "Byodo-in Omotesando",
+    "Fushimi Inari Taisha",
+    "Yakiniku Rikimaru"
    ],
    "stops": [
     {
-     "id": "d3-castle",
+     "id": "d6-byodoin",
      "kind": "place",
-     "time": "09:30",
-     "name": "Osaka Castle",
-     "jp": "大阪城天守閣",
-     "text": "ปราสาทโอซาก้าสร้างครั้งแรกในปี 1583 โดยโทโยโทมิ ฮิเดโยชิ ขุนพลผู้รวมแผ่นดินญี่ปุ่น หอคอยสีขาวหลังคาเขียวประดับลายทองตั้งอยู่บนกำแพงหินมหึมา ล้อมด้วยคูน้ำกว้างสองชั้น\nข้างในเป็นพิพิธภัณฑ์เล่าเรื่องยุคซามูไร และชั้นบนสุดมีระเบียงให้ชมวิวเมืองโอซาก้าได้รอบทิศ",
+     "time": "10:45",
+     "name": "Byodo-in",
+     "jp": "平等院鳳凰堂",
+     "text": "วัดเบียวโดอินเดิมเป็นวิลล่าของตระกูลฟูจิวาระผู้ทรงอำนาจ ก่อนเปลี่ยนเป็นวัดในปี 1052 และเป็นมรดกโลก\nศาลาหงส์ (Phoenix Hall) กางปีกสองข้างเหนือสระน้ำ จนเงาสะท้อนดูเหมือนนกกำลังจะบินขึ้น ภาพนี้คือภาพเดียวกับที่ปรากฏบนเหรียญ 10 เยนของญี่ปุ่น",
      "photos": [
       {
-       "src": "img/d3-castle-1.webp",
-       "caption": "คูเมืองสะท้อนปราสาทโอซาก้า",
-       "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Outer_Moat_and_Osaka_Business_Park,_November_2016.jpg",
-       "bg": "#8b9392"
-      },
-      {
-       "src": "img/d3-castle-2.webp",
-       "caption": "หออาคารหลักปราสาทโอซาก้า",
-       "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_castle_7.jpg",
-       "bg": "#6d797f"
-      },
-      {
-       "src": "img/d3-castle-3.webp",
-       "caption": "ปราสาทกับกำแพงหินและย่านธุรกิจ",
+       "src": "img/d6-byodoin-1.webp",
+       "caption": "หอฟีนิกซ์สะท้อนบนผิวน้ำสระ",
        "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_02bs3200.jpg",
-       "bg": "#687269"
+       "page": "https://commons.wikimedia.org/wiki/File:Byodoin_Phoenix_Hall_Uji_2009.jpg",
+       "bg": "#6f7b84"
       },
       {
-       "src": "img/d3-castle-4.webp",
-       "caption": "ปราสาทโอซาก้ายามเย็น",
-       "credit": "Mr.ちゅらさん · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka-jo_Castle_Evening_2024-07.jpg",
-       "bg": "#62697f"
+       "src": "img/d6-byodoin-3.webp",
+       "caption": "ด้านหน้าหอฟีนิกซ์ใต้ท้องฟ้าสดใส",
+       "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20210721-4.jpg",
+       "bg": "#819293"
+      },
+      {
+       "src": "img/d6-byodoin-4.webp",
+       "caption": "หอฟีนิกซ์กับต้นไม้ดอกสีชมพู",
+       "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20160728-2.jpg",
+       "bg": "#9d9b8a"
       }
      ]
     },
     {
-     "id": "d3-kinnobuta",
+     "id": "d6-tanaka",
      "kind": "meal",
-     "time": "12:00",
-     "name": "Kinno Buta PREMIUM Shinsaibashi",
-     "jp": "きんのぶた PREMIUM 心斎橋",
-     "text": "ชาบูหมูแบบบุฟเฟต์ในชินไซบาชิ ลวกหมูสไลซ์บางในน้ำซุปร้อนเพียงไม่กี่วินาทีจนเนื้อนุ่ม จิ้มซอสตามชอบ เติมผักและเส้นได้ไม่อั้น อิ่มอุ่นท้องก่อนออกไปเดินเล่นต่อ",
+     "time": "11:45",
+     "name": "Ramen Tanaka Kyu Shoten",
+     "jp": "ラーメン 田中九商店",
+     "text": "ร้านราเมนเล็กๆ ติดกับวัดเบียวโดอิน น้ำซุปเข้มข้นกับเส้นเหนียวนุ่ม ชามร้อนๆ ที่อุ่นท้องได้ดีในอากาศหนาวของเมืองอุจิ",
      "photos": [
       {
-       "src": "img/d3-kinnobuta-1.webp",
-       "caption": "หม้อชาบูน้ำซุปพร้อมน้ำจิ้ม (ภาพประกอบ)",
-       "credit": "NORTLAUKAU 26088 JP · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8_Naha_%E5%AE%89%E9%87%8C%E5%AE%B6_Asatoya_ShabuShabu_Hotpot_Restaurant_%E5%AE%89%E9%87%8C1%E4%B8%81%E7%9B%AE_3%E2%88%9213_MK_February_2026_N13P_113.jpg",
-       "bg": "#7d6552"
+       "src": "img/d6-tanaka-1.webp",
+       "caption": "ราเมนซุปทงคตสึเข้มข้น (ภาพประกอบ)",
+       "credit": "Syced · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg",
+       "bg": "#998b7c"
       },
       {
-       "src": "img/d3-kinnobuta-2.webp",
-       "caption": "เนื้อสไลซ์และผักสำหรับชาบู (ภาพประกอบ)",
-       "credit": "Teacher83 · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:A_portion_of_Korean_Shabu-Shabu.jpg",
-       "bg": "#8a5f53"
+       "src": "img/d6-tanaka-2.webp",
+       "caption": "ราเมนหมูหน้าไข่และผักโรยหน้า (ภาพประกอบ)",
+       "credit": "Guilhem Vellut from Paris, France · CC BY 2.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_Ramen_Special,_Hakata_Choten,_Paris_001.jpg",
+       "bg": "#7a4424"
+      },
+      {
+       "src": "img/d6-tanaka-3.webp",
+       "caption": "ราเมนซุปใสหมูชาชู (ภาพประกอบ)",
+       "credit": "Syced · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Clear_tonkotsu_ramen.jpg",
+       "bg": "#8c7d5f"
       }
      ],
-     "meal": "มื้อกลางวัน",
-     "signature": "ชาบูหมูสไลซ์บาง"
+     "meal": "มื้อกลางวัน"
     },
     {
-     "id": "d3-shinsaibashi",
+     "id": "d6-omotesando",
      "kind": "place",
-     "time": "13:30",
-     "name": "Shinsaibashi-suji",
-     "jp": "心斎橋筋商店街",
-     "text": "ถนนช้อปปิ้งที่มีหลังคาคลุมยาวราว 600 เมตร และมีประวัติย้อนไปถึงยุคเอโดะ ร้านแฟชั่น ร้านขายยา และเครื่องสำอางญี่ปุ่นเรียงกันตลอดสองฝั่ง เดินสบายแม้อากาศหนาว\nปลายถนนพาออกไปถึงสะพานเอบิสึบาชิริมคลองโดทงโบริพอดี",
+     "time": "12:30",
+     "name": "Byodo-in Omotesando",
+     "jp": "平等院表参道",
+     "text": "ถนนสายสั้นที่นำไปสู่ประตูวัด เรียงรายด้วยร้านชาเก่าแก่ของอุจิ เมืองที่ปลูกชาชั้นดีมาหลายร้อยปี\nลองซอฟต์ครีมมัทฉะเนื้อเนียนรสเข้ม หรือเลือกผงมัทฉะกลับไปชงเองที่บ้าน",
      "photos": [
       {
-       "src": "img/d3-shinsaibashi-1.webp",
-       "caption": "ถนนช้อปปิ้งมีหลังคาชินไซบาชิสุจิ",
-       "credit": "Francisco Restivo from Porto, Portugal · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi-suji_(4793145349).jpg",
-       "bg": "#766c5e"
+       "src": "img/d6-omotesando-1.webp",
+       "caption": "ร้านน้ำชาเก่าแก่ริมสะพานอุจิ",
+       "credit": "Ctny · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg",
+       "bg": "#566c81"
       },
       {
-       "src": "img/d3-shinsaibashi-2.webp",
-       "caption": "ป้ายไฟและซุ้มหลังคาถนนช้อปปิ้ง",
-       "credit": "Don Ramey Logan · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg",
-       "bg": "#7a676e"
+       "src": "img/d6-omotesando-2.webp",
+       "caption": "ร้านชาเก่าแก่นากามูระโทคิจิในอุจิ",
+       "credit": "Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Tokichi_Honten,_Uji_Main_Store_(50910885401).jpg",
+       "bg": "#6b5e58"
       },
       {
-       "src": "img/d3-shinsaibashi-3.webp",
-       "caption": "ย่านชินไซบาชิยามค่ำ",
-       "credit": "そらみみ (Soramimi) · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji.JPG",
-       "bg": "#594f48"
+       "src": "img/d6-omotesando-3.webp",
+       "caption": "ซอฟต์ครีมมัทฉะ (ภาพประกอบ)",
+       "credit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Serve_in_Miyajima_01.jpg",
+       "bg": "#989b79"
       },
       {
-       "src": "img/d3-shinsaibashi-4.webp",
-       "caption": "ร้านค้าสองข้างทางยามเย็น",
-       "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji_-_panoramio_(2).jpg",
-       "bg": "#4e453b"
+       "src": "img/d6-omotesando-4.webp",
+       "caption": "ไอศกรีมมัทฉะรสเข้มข้น (ภาพประกอบ)",
+       "credit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Cream_in_Kochi.jpg",
+       "bg": "#979682"
       }
      ]
     },
     {
-     "id": "d3-dotonbori",
+     "id": "d6-inari",
      "kind": "place",
-     "time": "17:30",
-     "name": "Dotonbori & Hozenji Yokocho",
-     "jp": "道頓堀・法善寺横丁",
-     "text": "คลองโดทงโบริขุดขึ้นเมื่อราว 400 ปีก่อน ปัจจุบันคือหัวใจยามค่ำคืนของโอซาก้า ป้ายไฟยักษ์สะท้อนลงผิวน้ำ ร้านอาหารเรียงรายจนคนท้องถิ่นพูดกันว่าเป็นย่านที่กินจนหมดตัว (kuidaore)\nเลี้ยวเข้าซอยโฮเซนจิโยโกโจที่ปูหินและเงียบสงบ ชมรูปปั้นฟุโดเมียวโอที่มีมอสเขียวขึ้นคลุมทั้งองค์ เพราะผู้คนตักน้ำราดขอพรมานานหลายสิบปี",
+     "time": "13:35",
+     "name": "Fushimi Inari Taisha",
+     "jp": "伏見稲荷大社",
+     "text": "ศาลเจ้าใหญ่ของเทพอินาริ เทพแห่งการเพาะปลูกและความรุ่งเรือง ก่อตั้งในปี 711 ไฮไลต์คืออุโมงค์โทริอิสีชาดนับพันต้นที่ผู้ศรัทธาบริจาคเรียงต่อกันขึ้นภูเขาอินาริ\nระหว่างทางมีรูปปั้นสุนัขจิ้งจอก ผู้ส่งสารของเทพ คาบกุญแจหรือรวงข้าวยืนเฝ้าอยู่",
      "photos": [
       {
-       "src": "img/d3-dotonbori-1.webp",
-       "caption": "ป้ายไฟโดทงโบริริมคลอง",
-       "credit": "Sakai Yayoi · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru_00.jpg",
-       "bg": "#4e4d61"
+       "src": "img/d6-inari-1.webp",
+       "caption": "อุโมงค์โทริอิเซ็นบงสีแดงชาดหลายพันต้น",
+       "credit": "Luka Peternel · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg",
+       "bg": "#8d290e"
       },
       {
-       "src": "img/d3-dotonbori-2.webp",
-       "caption": "ทางเดินริมคลองโดทงโบริ",
-       "credit": "Emma0mb · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori_river_night.jpg",
-       "bg": "#484547"
+       "src": "img/d6-inari-2.webp",
+       "caption": "ทางโค้งของอุโมงค์โทริอิ",
+       "credit": "ot0rip 604 from Japan · CC BY 2.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Senbon_Torii_at_Fushimi_Inari_Taisha,_Kyoto;_September_2014.jpg",
+       "bg": "#9c583e"
       },
       {
-       "src": "img/d3-dotonbori-3.webp",
-       "caption": "คลองโดทงโบริยามค่ำคืน",
-       "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori,_Osaka,_at_night,_November_2016.jpg",
-       "bg": "#5c5456"
+       "src": "img/d6-inari-3.webp",
+       "caption": "ประตูโรมอนยามพลบค่ำ",
+       "credit": "DimiTalen · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Romon_at_dusk,_view_from_inside,_Fushimi_Inari-taisha,_Kyoto,_2016.jpg",
+       "bg": "#685a5c"
       },
       {
-       "src": "img/d3-dotonbori-4.webp",
-       "caption": "ซอยโฮเซนจิโยโกโจยามค่ำ",
-       "credit": "Choi2451 · CC BY-SA 3.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Hozenji_Yokocho_at_night.jpg",
-       "bg": "#544134"
-      },
-      {
-       "src": "img/d3-dotonbori-5.webp",
-       "caption": "โคมไฟแดงในซอยโฮเซนจิ",
-       "credit": "lumoplank · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Osaka_-_Osaka194.jpg",
-       "bg": "#49322b"
+       "src": "img/d6-inari-4.webp",
+       "caption": "รูปปั้นจิ้งจอกคิตสึเนะหน้าศาลเจ้า",
+       "credit": "Hyppolyte de Saint-Rambert · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_b%C3%A2timent_et_kitsune.jpg",
+       "bg": "#a69892"
       }
      ]
     },
     {
-     "id": "d3-ichiran",
+     "id": "d3-rikimaru",
      "kind": "meal",
      "time": "18:30",
-     "name": "Ichiran Ramen Dotonbori",
-     "jp": "一蘭 道頓堀店",
-     "text": "ราเมนทงคตสึต้นตำรับฟุกุโอกะ ที่โด่งดังเรื่องที่นั่งแบบช่องส่วนตัว ให้ทุกคนได้ตั้งใจลิ้มรสโดยไม่มีใครรบกวน กรอกใบสั่งเลือกความเข้มของซุป ความนุ่มของเส้น และปริมาณซอสพริกสูตรลับได้เอง",
+     "name": "Yakiniku Rikimaru Namba Minatomachi",
+     "jp": "焼肉力丸 なんば湊町店",
+     "text": "มื้อค่ำของวันนี้คือยากินิกุ ปิ้งเนื้อเองบนเตากลางโต๊ะ เนื้อแต่ละส่วนมีลายไขมันสวย ย่างเพียงไม่กี่วินาทีก็หอมไปทั้งโต๊ะ ร้านอยู่ข้างสถานี JR Namba ใกล้โรงแรม เดินกลับได้สบายหลังอิ่ม",
      "photos": [
       {
-       "src": "img/d3-ichiran-1.webp",
-       "caption": "ราเมนทงคตสึอิจิรัน",
-       "credit": "User: (WT-shared) Jpatokal at  wts wikivoyage · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ichiran_Ramen.JPG",
-       "bg": "#6c411e"
+       "src": "img/d7-rikimaru-1.webp",
+       "caption": "เนื้อวากิวหั่นบางย่างบนเตา (ภาพประกอบ)",
+       "credit": "Syced · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Sankaku_beef_slice_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg",
+       "bg": "#6a433d"
       },
       {
-       "src": "img/d3-ichiran-3.webp",
-       "caption": "ที่นั่งส่วนตัวสำหรับกินราเมน",
-       "credit": "Terabita34 · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Ichiran_Ramen-Takasaki-shi_2.jpg",
-       "bg": "#543d27"
+       "src": "img/d7-rikimaru-2.webp",
+       "caption": "เนื้อสันในย่างยากินิกุ (ภาพประกอบ)",
+       "credit": "Syced · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tomosankaku_beef_cut_on_a_yakiniku_grill_in_Shinjuku,_Tokyo.jpg",
+       "bg": "#6a3f3d"
+      },
+      {
+       "src": "img/d7-rikimaru-3.webp",
+       "caption": "เนื้อสไลซ์ลายหินอ่อนย่างร้อนๆ (ภาพประกอบ)",
+       "credit": "Syced · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Tatebara_beef_slices_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg",
+       "bg": "#734c44"
       }
      ],
      "meal": "มื้อค่ำ",
-     "signature": "ราเมนซุปกระดูกหมู กับซอสพริกแดงสูตรลับ"
+     "signature": "เนื้อย่างยากินิกุ"
     }
    ],
-   "tip": {
-    "place": "Osaka Castle",
-    "text": "ก่อนเดินขึ้นหอปราสาท แวะดูหินทาโกะอิชิในลานประตูซากุระมง เป็นหินก้อนเดียวที่ใหญ่ที่สุดในกำแพงปราสาทของญี่ปุ่น สูง 5.5 เมตร กว้าง 11.7 เมตร หนักราว 108 ตัน ลองยืนถ่ายรูปคู่กัน จะเห็นว่าหินใหญ่แค่ไหน"
-   }
+   "photos": []
   },
   "4": {
-   "intro": "วันนี้แยกกันเที่ยวสองเส้นทาง น้องๆ ไปสนุกเต็มวันที่ยูนิเวอร์แซล สตูดิโอ ส่วนผู้ใหญ่นั่งรถไฟไปเมืองท่าโกเบ ชิมเนื้อโกเบถึงถิ่น แล้วกลับมาเจอกันที่ CityWalk ตอนค่ำ",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/USJ_Christmas_tree_2016.jpg/960px-USJ_Christmas_tree_2016.jpg",
-     "caption": "USJ ต้นคริสต์มาสใหญ่",
-     "credit": "Rebirth10 · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:USJ_Christmas_tree_2016.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/USJ_Christmas_tree_2016.jpg/960px-USJ_Christmas_tree_2016.jpg",
-     "caption": "USJ ช่วงคริสต์มาส",
-     "credit": "Rebirth10 · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:USJ_Christmas_tree_2016.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Weathercock_House_Kobe_Kitano_Ijinkan_%E9%A2%A8%E8%A6%8B%E9%B6%8F%E3%81%AE%E9%A4%A8%EF%BC%88%E6%97%A7%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E4%BD%8F%E5%AE%85%EF%BC%89.jpg/960px-Weathercock_House_Kobe_Kitano_Ijinkan_%E9%A2%A8%E8%A6%8B%E9%B6%8F%E3%81%AE%E9%A4%A8%EF%BC%88%E6%97%A7%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E4%BD%8F%E5%AE%85%EF%BC%89.jpg",
-     "caption": "Kitano Ijinkan · Weathercock House",
-     "credit": "Manish Prabhune · CC BY 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Weathercock_House_Kobe_Kitano_Ijinkan_風見鶏の館（旧トーマス住宅）.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kobe_Tower_and_Kobe_Maritime_Museum_by_Night.jpg/960px-Kobe_Tower_and_Kobe_Maritime_Museum_by_Night.jpg",
-     "caption": "Kobe Port Tower ยามค่ำ",
-     "credit": "Sandro Mathys · CC BY 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kobe_Tower_and_Kobe_Maritime_Museum_by_Night.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Kobe_night_view_on_17th_January_2025.jpg/960px-Kobe_night_view_on_17th_January_2025.jpg",
-     "caption": "วิวกลางคืน Kobe",
-     "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kobe_night_view_on_17th_January_2025.jpg"
-    }
-   ],
-   "title": "USJ สำหรับเด็ก · Kobe สำหรับผู้ใหญ่",
+   "title": "USJ สำหรับน้องๆ · Kobe สำหรับผู้ใหญ่",
    "depart": "ออก 08:00",
+   "intro": "วันนี้แยกกันเที่ยวสองเส้นทาง น้องๆ ไปสนุกเต็มวันที่ยูนิเวอร์แซล สตูดิโอ ส่วนผู้ใหญ่นั่งรถไฟไปเมืองท่าโกเบ เดินย่านบ้านฝรั่งเก่า ไชน่าทาวน์ และริมอ่าว แล้วกลับมาเจอกันที่ CityWalk ตอนค่ำ",
+   "tip": {
+    "place": "Universal Studios Japan",
+    "text": "โหลดแอป Universal Studios Japan และผูกบัตรเข้าสวนในแอปไว้ก่อนวันเที่ยว วันที่คนแน่น การเข้าโซน Super Nintendo World ต้องใช้บัตรรอบเวลา ซึ่งกดรับในแอปได้หลังเข้าสวนแล้วเท่านั้น เข้าประตูแล้วให้กดรับทันที รอบหมดเร็ว"
+   },
    "places": [
     "Universal Studios Japan",
     "Kitano Ijinkan",
-    "เนื้อโกเบ",
     "Nankinmachi",
-    "Meriken Park",
-    "Harborland",
-    "Universal CityWalk"
+    "Motomachi",
+    "Harborland"
    ],
    "stops": [
     {
      "id": "d4-usj",
      "kind": "place",
-     "time": "09:00",
+     "time": "08:35",
      "name": "Universal Studios Japan",
      "jp": "ユニバーサル・スタジオ・ジャパン",
      "text": "สวนสนุกที่รวมโลกภาพยนตร์ไว้ในที่เดียว ไฮไลต์คือ Super Nintendo World ที่จำลองโลกของมาริโอให้เดินเข้าไปเล่นได้จริง และปราสาทฮอกวอตส์ในโลกเวทมนตร์ของแฮร์รี่ พอตเตอร์\nช่วงคริสต์มาสทั้งสวนประดับไฟและมีโชว์พิเศษตามฤดูกาล",
@@ -751,39 +656,12 @@
      "group": "adults"
     },
     {
-     "id": "d4-kobebeef",
-     "kind": "meal",
-     "time": "12:15",
-     "name": "เนื้อโกเบ ย่านซันโนมิยะ",
-     "jp": "神戸牛 三宮",
-     "text": "เนื้อโกเบมาจากวัวพันธุ์ทาจิมะที่เลี้ยงในจังหวัดเฮียวโงะ และต้องผ่านเกณฑ์คัดเกรดเข้มงวดจึงจะใช้ชื่อนี้ได้ ไขมันแทรกละเอียดเหมือนลายหินอ่อน พอเชฟย่างบนกระทะเหล็กตรงหน้า เนื้อจะละลายในปาก",
-     "photos": [
-      {
-       "src": "img/d4-kobebeef-1.webp",
-       "caption": "ซูชิเนื้อโกเบย่างหอม (ภาพประกอบ)",
-       "credit": "Zairon · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Kobe_Beef_2.jpg",
-       "bg": "#95726a"
-      },
-      {
-       "src": "img/d4-kobebeef-3.webp",
-       "caption": "เนื้อโกเบลายหินอ่อนสวย (ภาพประกอบ)",
-       "credit": "Maarten Heerlien from Voorschoten, The Netherlands · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Kobe_beef_(6454124161).jpg",
-       "bg": "#704939"
-      }
-     ],
-     "meal": "มื้อกลางวัน",
-     "group": "adults",
-     "signature": "สเต๊กเนื้อโกเบย่างบนกระทะเหล็ก"
-    },
-    {
      "id": "d4-nankinmachi",
      "kind": "place",
-     "time": "13:45",
-     "name": "Nankinmachi",
+     "time": "11:45",
+     "name": "Nankinmachi · มื้อกลางวันเลือกเอง",
      "jp": "南京町",
-     "text": "ไชน่าทาวน์ของโกเบเกิดขึ้นพร้อมการเปิดเมืองท่า ซุ้มประตูสีแดงทองพาเข้าสู่ถนนเล็กๆ ที่เต็มไปด้วยร้านของกินริมทาง เดินชิมซาลาเปาหมูร้อนๆ และขนมจีบไปทีละร้านได้เพลินๆ",
+     "text": "ไชน่าทาวน์ของโกเบเกิดขึ้นพร้อมการเปิดเมืองท่า ซุ้มประตูสีแดงทองพาเข้าสู่ถนนเล็กๆ ที่เต็มไปด้วยร้านของกินริมทาง มื้อกลางวันวันนี้เลือกร้านเองได้ตามใจ จะกินซาลาเปาหมูร้อนๆ ขนมจีบ หรือนั่งร้านก็ได้",
      "photos": [
       {
        "src": "img/d4-nankinmachi-1.webp",
@@ -814,15 +692,48 @@
        "bg": "#7f7870"
       }
      ],
+     "group": "adults",
+     "meal": "มื้อกลางวัน"
+    },
+    {
+     "id": "d4-motomachi",
+     "kind": "place",
+     "time": "13:15",
+     "name": "Motomachi shopping arcade",
+     "jp": "元町商店街",
+     "text": "อาเขตมีหลังคายาวหลายร้อยเมตร อยู่ติดกับ Nankinmachi เดินเล่นในร่มได้แม้วันที่อากาศไม่เป็นใจ ร้านเก่าแก่ ร้านขนม และร้านเสื้อผ้าเรียงกันตลอดทาง",
+     "photos": [
+      {
+       "src": "img/x-motomachi-1.webp",
+       "caption": "อาร์เคดหลังคาโค้งกระจกย่านโมโตมาจิ",
+       "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio.jpg",
+       "bg": "#45453f"
+      },
+      {
+       "src": "img/x-motomachi-2.webp",
+       "caption": "ถนนช้อปปิ้งโมโตมาจิจากมุมสูง",
+       "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio_(13).jpg",
+       "bg": "#797a72"
+      },
+      {
+       "src": "img/x-motomachi-3.webp",
+       "caption": "ร้านค้าเรียงรายใต้หลังคาอาร์เคด",
+       "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Kobe_Motomachi_Shopping_Street_-_panoramio_(6).jpg",
+       "bg": "#645e54"
+      }
+     ],
      "group": "adults"
     },
     {
      "id": "d4-harbor",
      "kind": "place",
-     "time": "15:00",
-     "name": "Meriken Park & Harborland",
+     "time": "14:15",
+     "name": "Harborland & Meriken Park",
      "jp": "メリケンパーク・ハーバーランド",
-     "text": "ริมอ่าวคือมุมที่สวยที่สุดของโกเบ หอคอย Kobe Port Tower สีแดงรูปทรงคล้ายกลองญี่ปุ่นตั้งเด่นข้างสวน Meriken Park\nถัดไปคือ Harborland ที่มีชิงช้าสวรรค์และร้านค้าริมน้ำ ช่วงเย็นแสงไฟค่อยๆ สว่างสะท้อนผิวน้ำ",
+     "text": "ริมอ่าวคือมุมที่สวยที่สุดของโกเบ ห้างริมน้ำ Harborland umie และ MOSAIC ให้เดินเล่นในร่ม ส่วนข้างนอกคือสวน Meriken Park ที่มีหอคอย Kobe Port Tower สีแดงรูปทรงคล้ายกลองญี่ปุ่นตั้งเด่น ช่วงเย็นแสงไฟค่อยๆ สว่างสะท้อนผิวน้ำ",
      "photos": [
       {
        "src": "img/d4-harbor-1.webp",
@@ -868,7 +779,7 @@
      "time": "18:00",
      "name": "Universal CityWalk Osaka",
      "jp": "ユニバーサル・シティウォーク大阪",
-     "text": "ถนนร้านอาหารและร้านค้าหน้าประตูยูนิเวอร์แซล สตูดิโอ ผู้ใหญ่นั่งทานมื้อค่ำสบายๆ รอเวลาที่น้องๆ ออกจากสวน แล้วกลับโรงแรมพร้อมกันทั้งเจ็ดคน",
+     "text": "ถนนร้านอาหารและร้านค้าหน้าประตูยูนิเวอร์แซล สตูดิโอ ผู้ใหญ่นั่งทานมื้อค่ำสบายๆ รอเวลาที่น้องๆ ออกจากสวน แล้วกลับโรงแรมพร้อมกัน",
      "photos": [
       {
        "src": "img/d4-citywalk-1.webp",
@@ -896,56 +807,19 @@
      "group": "adults"
     }
    ],
-   "tip": {
-    "place": "Universal Studios Japan",
-    "text": "โหลดแอป Universal Studios Japan และผูกบัตรเข้าสวนในแอปไว้ก่อนวันเที่ยว วันที่คนแน่น การเข้าโซน Super Nintendo World ต้องใช้บัตรรอบเวลา ซึ่งกดรับในแอปได้หลังเข้าสวนแล้วเท่านั้น เข้าประตูแล้วให้กดรับทันที รอบหมดเร็ว"
-   }
+   "photos": []
   },
   "5": {
    "intro": "วันเต็มในเกียวโต เริ่มที่วัดคิโยมิสึบนเนินเขา เดินลัดเลาะถนนหินเก่าลงมาที่เจดีย์ยาซากะ ชิมของกินในตลาดนิชิกิ แล้วไปถึงย่านกิออนทันแสงสุดท้ายของวัน",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg/960px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-01.jpg",
-     "caption": "Kiyomizu-dera ปลายฤดูใบไม้เปลี่ยนสี",
-     "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kiyomizu-dera_autumn_night.jpg/960px-Kiyomizu-dera_autumn_night.jpg",
-     "caption": "Kiyomizu-dera ยามค่ำ",
-     "credit": "lumoplank · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_autumn_night.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Kyoto_%2816042885718%29.jpg/960px-Kyoto_%2816042885718%29.jpg",
-     "caption": "Higashiyama · Yasaka Pagoda",
-     "credit": "Moyan Brenn from Italy · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kyoto_(16042885718).jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/A_view_of_Nishiki_Market%2C_Kyoto%2C_Japan.jpg/960px-A_view_of_Nishiki_Market%2C_Kyoto%2C_Japan.jpg",
-     "caption": "Nishiki Market",
-     "credit": "Joli Rumi · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Nishiki_Market,_Kyoto,_Japan.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/A_view_of_Gion_corner_in_Geisha_district%2C_Kyoto%2C_Japan.jpg/960px-A_view_of_Gion_corner_in_Geisha_district%2C_Kyoto%2C_Japan.jpg",
-     "caption": "Gion ยามเย็น",
-     "credit": "Joli Rumi · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Gion_corner_in_Geisha_district,_Kyoto,_Japan.jpg"
-    }
-   ],
    "title": "เกียวโตเมืองเก่า จากวัดบนเนินสู่กิออนยามพลบ",
    "depart": "ออก 08:00",
    "places": [
     "Kiyomizu-dera",
     "Sannenzaka · Ninenzaka",
-    "Yasaka Pagoda",
     "Yasaka Shrine",
     "Nishiki Market",
     "Takashimaya Kyoto",
-    "Hanamikoji",
-    "Tatsumi-bashi"
+    "Gion"
    ],
    "stops": [
     {
@@ -1134,6 +1008,37 @@
      ]
     },
     {
+     "id": "d5-takashimaya",
+     "kind": "place",
+     "time": "16:00",
+     "name": "Kyoto Takashimaya",
+     "jp": "京都髙島屋S.C.",
+     "text": "ห้างใหญ่ที่ปลายถนน Shijo เดินจาก Nishiki Market ไม่ไกล แวะเลือกรองเท้าและของฝากขนมเกียวโต มีที่นั่งพักกินขนมให้ก่อนเดินต่อไป Gion",
+     "photos": [
+      {
+       "src": "img/x-takashimaya-1.webp",
+       "caption": "อาคารห้างทาคาชิมายะ เกียวโต",
+       "credit": "inunami · CC BY 2.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya_Kyoto_20200405120216.jpg",
+       "bg": "#7c858d"
+      },
+      {
+       "src": "img/x-takashimaya-2.webp",
+       "caption": "มุมอาคารห้างทาคาชิมายะจากถนน",
+       "credit": "J o · CC BY-SA 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya-Kyoto-01.jpg",
+       "bg": "#858b96"
+      },
+      {
+       "src": "img/x-takashimaya-3.webp",
+       "caption": "ภาพอาคารห้างอีกมุมหนึ่ง",
+       "credit": "Shrr · CC BY-SA 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Takashimaya_Kyoto.jpg",
+       "bg": "#7c817d"
+      }
+     ]
+    },
+    {
      "id": "d5-gion",
      "kind": "place",
      "time": "17:00",
@@ -1208,303 +1113,70 @@
    "tip": {
     "place": "Kiyomizu-dera",
     "text": "ที่น้ำตกโอโตวะ ใช้กระบวยด้ามยาวรองน้ำแล้วเลือกดื่มเพียงสายเดียว เชื่อกันว่าดื่มครบทั้งสามสายเป็นความโลภ"
-   }
+   },
+   "photos": []
   },
   "6": {
-   "intro": "เช้านี้ไปเมืองชาอุจิ ชมศาลาหงส์ริมสระน้ำ ชิมมัทฉะจากแหล่งกำเนิด บ่ายเดินลอดอุโมงค์โทริอิสีแดงที่ฟุชิมิ อินาริ แล้วกลับมาฉลองคืนคริสต์มาสอีฟท่ามกลางไฟประดับทั่วโอซาก้า",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Byodoin_Phoenix_Hall_Uji_2009.jpg/960px-Byodoin_Phoenix_Hall_Uji_2009.jpg",
-     "caption": "Byodo-in · Phoenix Hall",
-     "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Byodoin_Phoenix_Hall_Uji_2009.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20181110_Fushimi_Inari_Torii_12.jpg/960px-20181110_Fushimi_Inari_Torii_12.jpg",
-     "caption": "Fushimi Inari · โทริอิ",
-     "credit": "Balon Greyjoy · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:20181110_Fushimi_Inari_Torii_12.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Torii%2C_Fushimi_Inari-Taisha.jpg/960px-Torii%2C_Fushimi_Inari-Taisha.jpg",
-     "caption": "อุโมงค์โทริอิ",
-     "credit": "Marco Almbauer · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Torii,_Fushimi_Inari-Taisha.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Midosuji_illumination_at_24th_December_2014_%283%29.JPG/960px-Midosuji_illumination_at_24th_December_2014_%283%29.JPG",
-     "caption": "Midosuji ยามค่ำคืนคริสต์มาสอีฟ",
-     "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Midosuji_illumination_at_24th_December_2014_(3).JPG"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Midosuji_illumination_at_24th_December_2014_%282%29.JPG/960px-Midosuji_illumination_at_24th_December_2014_%282%29.JPG",
-     "caption": "ไฟ Midosuji Illumination (24 ธ.ค.)",
-     "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Midosuji_illumination_at_24th_December_2014_(2).JPG"
-    }
-   ],
-   "title": "มัทฉะอุจิ ประตูแดงฟุชิมิ และคืนคริสต์มาสอีฟ",
-   "depart": "ออก 08:00",
+   "title": "ช้อปรองเท้ากีฬา ปราสาทโอซาก้ายามค่ำ และคืนคริสต์มาสอีฟ",
+   "depart": "ออก 10:30",
+   "intro": "เช้านี้ตื่นสายหลังวันเกียวโตที่เดินเยอะ สายๆ เดินช้อปที่ถนนชินไซบาชิ แวะ Mizuno และ Salomon กินซูชิสายพานเป็นมื้อเที่ยง พักผ่อนช่วงบ่าย แล้วออกไปปราสาทโอซาก้าตอนพระอาทิตย์ตก ชมไฟประดับ Illuminage เป็นการฉลองคืนคริสต์มาสอีฟ",
+   "tip": {
+    "place": "Osaka Castle",
+    "text": "ก่อนเดินขึ้นหอปราสาท แวะดูหินทาโกะอิชิในลานประตูซากุระมง เป็นหินก้อนเดียวที่ใหญ่ที่สุดในกำแพงปราสาทของญี่ปุ่น สูง 5.5 เมตร กว้าง 11.7 เมตร หนักราว 108 ตัน ลองยืนถ่ายรูปคู่กัน จะเห็นว่าหินใหญ่แค่ไหน"
+   },
    "places": [
-    "Byodo-in",
-    "Byodo-in Omotesando",
-    "Fushimi Inari Taisha",
-    "Hikari Renaissance Nakanoshima",
-    "ไฟถนน Midosuji",
-    "Genroku Sushi"
+    "Mizuno & Salomon",
+    "Shinsaibashi-suji",
+    "Genroku Sushi",
+    "Osaka Castle",
+    "Castle Illuminage"
    ],
    "stops": [
     {
-     "id": "d6-byodoin",
+     "id": "d6-shoes",
      "kind": "place",
-     "time": "09:30",
-     "name": "Byodo-in",
-     "jp": "平等院鳳凰堂",
-     "text": "วัดเบียวโดอินเดิมเป็นวิลล่าของตระกูลฟูจิวาระผู้ทรงอำนาจ ก่อนเปลี่ยนเป็นวัดในปี 1052 และเป็นมรดกโลก\nศาลาหงส์ (Phoenix Hall) กางปีกสองข้างเหนือสระน้ำ จนเงาสะท้อนดูเหมือนนกกำลังจะบินขึ้น ภาพนี้คือภาพเดียวกับที่ปรากฏบนเหรียญ 10 เยนของญี่ปุ่น",
-     "photos": [
-      {
-       "src": "img/d6-byodoin-1.webp",
-       "caption": "หอฟีนิกซ์สะท้อนบนผิวน้ำสระ",
-       "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Byodoin_Phoenix_Hall_Uji_2009.jpg",
-       "bg": "#6f7b84"
-      },
-      {
-       "src": "img/d6-byodoin-3.webp",
-       "caption": "ด้านหน้าหอฟีนิกซ์ใต้ท้องฟ้าสดใส",
-       "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20210721-4.jpg",
-       "bg": "#819293"
-      },
-      {
-       "src": "img/d6-byodoin-4.webp",
-       "caption": "หอฟีนิกซ์กับต้นไม้ดอกสีชมพู",
-       "credit": "Suicasmo · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall,_Byodo-in_20160728-2.jpg",
-       "bg": "#9d9b8a"
-      }
-     ]
-    },
-    {
-     "id": "d6-tanaka",
-     "kind": "meal",
      "time": "11:00",
-     "name": "Ramen Tanaka Kyu Shoten",
-     "jp": "ラーメン 田中九商店",
-     "text": "ร้านราเมนเล็กๆ ติดกับวัดเบียวโดอิน น้ำซุปเข้มข้นกับเส้นเหนียวนุ่ม ชามร้อนๆ ที่อุ่นท้องได้ดีในอากาศหนาวของเมืองอุจิ",
+     "name": "Mizuno & Salomon · Shinsaibashi-suji",
+     "jp": "ミズノ・サロモン 心斎橋",
+     "text": "สองร้านกีฬาที่อยู่บนถนนช้อปปิ้ง Shinsaibashi-suji เดินถึงกันได้ Mizuno มีรองเท้าฟุตบอลหลายรุ่น ส่วน Salomon มีรองเท้าเทรล เสื้อผ้า และอุปกรณ์เดินป่า\nระหว่างทางเดินดูร้านขายยาและเครื่องสำอางญี่ปุ่นริมถนนได้เพลินๆ",
      "photos": [
       {
-       "src": "img/d6-tanaka-1.webp",
-       "caption": "ราเมนซุปทงคตสึเข้มข้น (ภาพประกอบ)",
-       "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_ramen_in_Tokyo.jpg",
-       "bg": "#998b7c"
+       "src": "img/d3-shinsaibashi-1.webp",
+       "caption": "ถนนช้อปปิ้งมีหลังคาชินไซบาชิสุจิ",
+       "credit": "Francisco Restivo from Porto, Portugal · CC BY 2.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi-suji_(4793145349).jpg",
+       "bg": "#766c5e"
       },
       {
-       "src": "img/d6-tanaka-2.webp",
-       "caption": "ราเมนหมูหน้าไข่และผักโรยหน้า (ภาพประกอบ)",
-       "credit": "Guilhem Vellut from Paris, France · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tonkotsu_Ramen_Special,_Hakata_Choten,_Paris_001.jpg",
-       "bg": "#7a4424"
+       "src": "img/d3-shinsaibashi-2.webp",
+       "caption": "ป้ายไฟและซุ้มหลังคาถนนช้อปปิ้ง",
+       "credit": "Don Ramey Logan · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji_Shopping_Street_Osaka_Japan_by_Don_Ramey_Logan.jpg",
+       "bg": "#7a676e"
       },
       {
-       "src": "img/d6-tanaka-3.webp",
-       "caption": "ราเมนซุปใสหมูชาชู (ภาพประกอบ)",
-       "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Clear_tonkotsu_ramen.jpg",
-       "bg": "#8c7d5f"
-      }
-     ],
-     "meal": "มื้อกลางวัน"
-    },
-    {
-     "id": "d6-omotesando",
-     "kind": "place",
-     "time": "11:45",
-     "name": "Byodo-in Omotesando",
-     "jp": "平等院表参道",
-     "text": "ถนนสายสั้นที่นำไปสู่ประตูวัด เรียงรายด้วยร้านชาเก่าแก่ของอุจิ เมืองที่ปลูกชาชั้นดีมาหลายร้อยปี\nลองซอฟต์ครีมมัทฉะเนื้อเนียนรสเข้ม หรือเลือกผงมัทฉะกลับไปชงเองที่บ้าน",
-     "photos": [
-      {
-       "src": "img/d6-omotesando-1.webp",
-       "caption": "ร้านน้ำชาเก่าแก่ริมสะพานอุจิ",
-       "credit": "Ctny · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tea_house_next_to_Uji_bridge.jpg",
-       "bg": "#566c81"
+       "src": "img/d3-shinsaibashi-3.webp",
+       "caption": "ย่านชินไซบาชิยามค่ำ",
+       "credit": "そらみみ (Soramimi) · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashi_Suji.JPG",
+       "bg": "#594f48"
       },
       {
-       "src": "img/d6-omotesando-2.webp",
-       "caption": "ร้านชาเก่าแก่นากามูระโทคิจิในอุจิ",
-       "credit": "Dick Thomas Johnson from Tokyo, Japan · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Nakamura_Tokichi_Honten,_Uji_Main_Store_(50910885401).jpg",
-       "bg": "#6b5e58"
-      },
-      {
-       "src": "img/d6-omotesando-3.webp",
-       "caption": "ซอฟต์ครีมมัทฉะ (ภาพประกอบ)",
-       "credit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Serve_in_Miyajima_01.jpg",
-       "bg": "#989b79"
-      },
-      {
-       "src": "img/d6-omotesando-4.webp",
-       "caption": "ไอศกรีมมัทฉะรสเข้มข้น (ภาพประกอบ)",
-       "credit": "ノボホショコロトソ · CC BY 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Matcha_Soft_Cream_in_Kochi.jpg",
-       "bg": "#979682"
+       "src": "img/d3-shinsaibashi-4.webp",
+       "caption": "ร้านค้าสองข้างทางยามเย็น",
+       "credit": "DVMG · CC BY 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Shinsaibashisuji_-_panoramio_(2).jpg",
+       "bg": "#4e453b"
       }
      ]
-    },
-    {
-     "id": "d6-nezameya",
-     "kind": "meal",
-     "time": "13:15",
-     "name": "Nezameya",
-     "jp": "祢ざめ家",
-     "text": "ร้านเก่าแก่หน้าศาลเจ้าฟุชิมิ อินาริ เมนูขึ้นชื่อคืออินาริซูชิ ข้าวห่อด้วยเต้าหู้ทอดรสหวาน ซึ่งเชื่อกันว่าเป็นของโปรดของสุนัขจิ้งจอก ผู้ส่งสารของเทพอินาริ",
-     "photos": [
-      {
-       "src": "img/d6-nezameya-1.webp",
-       "caption": "อินาริซูชิห่อเต้าหู้ทอดหวาน",
-       "credit": "ภาพ: เว็บไซต์ทางการ Nezameya (祢ざめ家)",
-       "page": "https://nezameya.com/",
-       "bg": "#987b57"
-      },
-      {
-       "src": "img/d6-nezameya-2.webp",
-       "caption": "ข้าวหน้าปลาไหลย่างเสิร์ฟพร้อมซุป",
-       "credit": "ภาพ: เว็บไซต์ทางการ Nezameya (祢ざめ家)",
-       "page": "https://nezameya.com/",
-       "bg": "#6f5c50"
-      },
-      {
-       "src": "img/d6-nezameya-3.webp",
-       "caption": "ซูชิปลาซาบะแบบเกียวโต",
-       "credit": "ภาพ: เว็บไซต์ทางการ Nezameya (祢ざめ家)",
-       "page": "https://nezameya.com/",
-       "bg": "#6f5543"
-      }
-     ],
-     "meal": "ของว่าง",
-     "signature": "อินาริซูชิ ข้าวห่อเต้าหู้ทอด"
-    },
-    {
-     "id": "d6-inari",
-     "kind": "place",
-     "time": "13:45",
-     "name": "Fushimi Inari Taisha",
-     "jp": "伏見稲荷大社",
-     "text": "ศาลเจ้าใหญ่ของเทพอินาริ เทพแห่งการเพาะปลูกและความรุ่งเรือง ก่อตั้งในปี 711 ไฮไลต์คืออุโมงค์โทริอิสีชาดนับพันต้นที่ผู้ศรัทธาบริจาคเรียงต่อกันขึ้นภูเขาอินาริ\nระหว่างทางมีรูปปั้นสุนัขจิ้งจอก ผู้ส่งสารของเทพ คาบกุญแจหรือรวงข้าวยืนเฝ้าอยู่",
-     "photos": [
-      {
-       "src": "img/d6-inari-1.webp",
-       "caption": "อุโมงค์โทริอิเซ็นบงสีแดงชาดหลายพันต้น",
-       "credit": "Luka Peternel · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Fushimi-Inari-Shrine-Senbon-Torii-2018-Luka-Peternel.jpg",
-       "bg": "#8d290e"
-      },
-      {
-       "src": "img/d6-inari-2.webp",
-       "caption": "ทางโค้งของอุโมงค์โทริอิ",
-       "credit": "ot0rip 604 from Japan · CC BY 2.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Senbon_Torii_at_Fushimi_Inari_Taisha,_Kyoto;_September_2014.jpg",
-       "bg": "#9c583e"
-      },
-      {
-       "src": "img/d6-inari-3.webp",
-       "caption": "ประตูโรมอนยามพลบค่ำ",
-       "credit": "DimiTalen · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Romon_at_dusk,_view_from_inside,_Fushimi_Inari-taisha,_Kyoto,_2016.jpg",
-       "bg": "#685a5c"
-      },
-      {
-       "src": "img/d6-inari-4.webp",
-       "caption": "รูปปั้นจิ้งจอกคิตสึเนะหน้าศาลเจ้า",
-       "credit": "Hyppolyte de Saint-Rambert · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari-taisha_b%C3%A2timent_et_kitsune.jpg",
-       "bg": "#a69892"
-      }
-     ]
-    },
-    {
-     "id": "d6-hikari",
-     "kind": "light",
-     "time": "17:00",
-     "name": "OSAKA Hikari Renaissance",
-     "jp": "OSAKA光のルネサンス",
-     "text": "งานไฟประดับฤดูหนาวที่ใหญ่ที่สุดงานหนึ่งของโอซาก้า ย่านนากาโนชิมะเปลี่ยนเป็นถนนแห่งแสง\nไฮไลต์คือการฉายภาพ projection mapping บนผนังอิฐแดงของหอประชุมกลางเมืองโอซาก้า อาคารอายุกว่าร้อยปีที่ดูราวกับมีชีวิตขึ้นมาในคืนคริสต์มาสอีฟ",
-     "photos": [
-      {
-       "src": "img/d6-hikari-1.webp",
-       "caption": "โปรเจกชันแมปปิงบนหอประชุมกลางโอซาก้า",
-       "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance03.jpg",
-       "bg": "#44393e"
-      },
-      {
-       "src": "img/d6-hikari-2.webp",
-       "caption": "แสงสีโปรเจกชันบนผนังอาคารยามค่ำ",
-       "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance02.jpg",
-       "bg": "#3e484a"
-      },
-      {
-       "src": "img/d6-hikari-3.webp",
-       "caption": "ซุ้มไฟเกล็ดหิมะริมนากาโนชิมะ",
-       "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance05.jpg",
-       "bg": "#232626"
-      },
-      {
-       "src": "img/d6-hikari-4.webp",
-       "caption": "หอประชุมกลางยามค่ำคืน",
-       "credit": "Oilstreet · CC BY 2.5 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:OSAKA_Hikari-Renaissance12.jpg",
-       "bg": "#29261e"
-      }
-     ],
-     "season": "OSAKA Hikari Renaissance 2026 · 11–25 ธ.ค. · ฉายภาพ 17:30–21:30"
-    },
-    {
-     "id": "d6-midosuji",
-     "kind": "light",
-     "time": "18:15",
-     "name": "ไฟประดับถนนมิโดสุจิ",
-     "jp": "御堂筋イルミネーション",
-     "text": "ถนนมิโดสุจิ ถนนสายหลักของโอซาก้า ประดับไฟระยิบระยับบนต้นแปะก๊วยยาวราว 4 กิโลเมตร เดินชมจากโยโดยาบาชิลงไปทางชินไซบาชิ บรรยากาศคืนคริสต์มาสอีฟจะคึกคักเป็นพิเศษ",
-     "photos": [
-      {
-       "src": "img/d6-midosuji-1.webp",
-       "caption": "แถวต้นไม้ประดับไฟสีฟ้าริมถนนมิโดสุจิ",
-       "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:MIDOSUJI_ILLUMINATION_2019_(9).jpg",
-       "bg": "#453d3e"
-      },
-      {
-       "src": "img/d6-midosuji-2.webp",
-       "caption": "ถนนมิโดสุจิยามค่ำคืนกับไฟประดับ",
-       "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:MIDOSUJI_ILLUMINATION_2019_(7).jpg",
-       "bg": "#4b4341"
-      },
-      {
-       "src": "img/d6-midosuji-3.webp",
-       "caption": "แสงไฟส่องสว่างเรียงรายตามต้นแปะก๊วย",
-       "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Midosuji_illumination_2022.jpg",
-       "bg": "#807660"
-      }
-     ],
-     "season": "Midosuji Illumination 2026 · ถึง 31 ธ.ค. · ทุกคืนตั้งแต่ 17:00"
     },
     {
      "id": "d6-genroku",
      "kind": "meal",
-     "time": "19:00",
+     "time": "12:40",
      "name": "Genroku Sushi Sennichimae",
      "jp": "元祖廻る元禄寿司 千日前店",
-     "text": "จุดกำเนิดของซูชิสายพาน Genroku เปิดร้านแรกที่โอซาก้าในปี 1958 และเป็นร้านแรกของโลกที่ใช้สายพานส่งซูชิ คืนคริสต์มาสอีฟนี้ฉลองกันแบบสบายๆ ทุกคนหยิบจานที่ชอบจากสายพานได้เอง",
+     "text": "จุดกำเนิดของซูชิสายพาน Genroku เปิดร้านแรกที่โอซาก้าในปี 1958 และเป็นร้านแรกของโลกที่ใช้สายพานส่งซูชิ มื้อกลางวันสบายๆ ทุกคนหยิบจานที่ชอบจากสายพานได้เอง",
      "photos": [
       {
        "src": "img/d6-genroku-1.webp",
@@ -1528,65 +1200,145 @@
        "bg": "#a78585"
       }
      ],
-     "meal": "มื้อค่ำ",
+     "meal": "มื้อกลางวัน",
      "signature": "ซูชิสายพานต้นตำรับ"
+    },
+    {
+     "id": "d6-namba",
+     "kind": "place",
+     "time": "13:50",
+     "name": "ช้อปต่อที่ Namba & Dotonbori",
+     "jp": "なんば・道頓堀",
+     "text": "ช่วงบ่ายเดินช้อปแบบสบายๆ ในย่านใกล้โรงแรม Namba Parks, Namba CITY และถนน Dotonbori มีร้านให้เลือกมากมาย แวะพักคาเฟ่ได้ แล้วกลับไปพักก่อนออกไปปราสาทตอนเย็น",
+     "photos": [
+      {
+       "src": "img/d3-dotonbori-1.webp",
+       "caption": "ป้ายไฟโดทงโบริริมคลอง",
+       "credit": "Sakai Yayoi · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru_00.jpg",
+       "bg": "#4e4d61"
+      },
+      {
+       "src": "img/d3-dotonbori-2.webp",
+       "caption": "ทางเดินริมคลองโดทงโบริ",
+       "credit": "Emma0mb · CC BY 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori_river_night.jpg",
+       "bg": "#484547"
+      },
+      {
+       "src": "img/d3-dotonbori-3.webp",
+       "caption": "คลองโดทงโบริยามค่ำคืน",
+       "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Dotonbori,_Osaka,_at_night,_November_2016.jpg",
+       "bg": "#5c5456"
+      },
+      {
+       "src": "img/d3-dotonbori-4.webp",
+       "caption": "ซอยโฮเซนจิโยโกโจยามค่ำ",
+       "credit": "Choi2451 · CC BY-SA 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Hozenji_Yokocho_at_night.jpg",
+       "bg": "#544134"
+      },
+      {
+       "src": "img/d3-dotonbori-5.webp",
+       "caption": "โคมไฟแดงในซอยโฮเซนจิ",
+       "credit": "lumoplank · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_-_Osaka194.jpg",
+       "bg": "#49322b"
+      }
+     ]
+    },
+    {
+     "id": "d3-castle",
+     "kind": "place",
+     "time": "16:15",
+     "name": "Osaka Castle",
+     "jp": "大阪城天守閣",
+     "text": "ปราสาทโอซาก้าสร้างครั้งแรกในปี 1583 โดยโทโยโทมิ ฮิเดโยชิ ขุนพลผู้รวมแผ่นดินญี่ปุ่น หอคอยสีขาวหลังคาเขียวประดับลายทองตั้งอยู่บนกำแพงหินมหึมา ล้อมด้วยคูน้ำกว้างสองชั้น\nช่วงพระอาทิตย์ตกแสงอุ่นตกกระทบกำแพงหิน เป็นจังหวะที่ถ่ายรูปสวยที่สุดของวัน ก่อนเข้างานไฟประดับ",
+     "photos": [
+      {
+       "src": "img/d3-castle-1.webp",
+       "caption": "คูเมืองสะท้อนปราสาทโอซาก้า",
+       "credit": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_Outer_Moat_and_Osaka_Business_Park,_November_2016.jpg",
+       "bg": "#8b9392"
+      },
+      {
+       "src": "img/d3-castle-2.webp",
+       "caption": "หออาคารหลักปราสาทโอซาก้า",
+       "credit": "Syced · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_castle_7.jpg",
+       "bg": "#6d797f"
+      },
+      {
+       "src": "img/d3-castle-3.webp",
+       "caption": "ปราสาทกับกำแพงหินและย่านธุรกิจ",
+       "credit": "663highland · CC BY 2.5 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_02bs3200.jpg",
+       "bg": "#687269"
+      },
+      {
+       "src": "img/d3-castle-4.webp",
+       "caption": "ปราสาทโอซาก้ายามเย็น",
+       "credit": "Mr.ちゅらさん · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka-jo_Castle_Evening_2024-07.jpg",
+       "bg": "#62697f"
+      }
+     ]
+    },
+    {
+     "id": "d6-illuminage",
+     "kind": "light",
+     "time": "17:00",
+     "name": "Osaka Castle Illuminage",
+     "jp": "大阪城イルミナージュ",
+     "text": "งานไฟประดับในสวนปราสาทโอซาก้า เดินชมอุโมงค์ไฟและแสงสีรอบสวนกลางคืนที่หนาวเย็น เป็นการฉลองคืนคริสต์มาสอีฟที่ต่างจากย่านกลางเมือง",
+     "photos": [
+      {
+       "src": "img/d3-castle-4.webp",
+       "caption": "ปราสาทโอซาก้ายามเย็น (ภาพประกอบ)",
+       "credit": "Mr.ちゅらさん · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:Osaka-jo_Castle_Evening_2024-07.jpg",
+       "bg": "#62697f"
+      }
+     ],
+     "season": "Osaka Castle Illuminage 2026 · ไฟประดับยามค่ำ"
+    },
+    {
+     "id": "d6-makino",
+     "kind": "meal",
+     "time": "20:15",
+     "name": "Tempura Makino Namba Sennichimae",
+     "jp": "天ぷらまきの 難波千日前",
+     "text": "ร้านเทมปุระใกล้สถานี JR Namba ทอดร้อนๆ เสิร์ฟทีละชิ้น กินคู่ข้าวสวยและซอสเทนสึยุ เป็นมื้อค่ำอุ่นท้องหลังเดินชมไฟ",
+     "photos": [],
+     "meal": "มื้อค่ำ",
+     "signature": "เทมปุระทอดใหม่ร้อนๆ"
     }
    ],
-   "tip": {
-    "place": "Fushimi Inari Taisha",
-    "text": "ช่วงต้นทางของอุโมงค์โทริอิคนแน่นที่สุด เดินขึ้นต่ออีกราว 10–15 นาที คนจะบางลง และถ่ายรูปอุโมงค์ได้โดยไม่ติดคน"
-   }
+   "photos": []
   },
   "7": {
-   "intro": "วันพักผ่อนในโอซาก้าตามจังหวะของตัวเอง เช้าไหว้ศาลเจ้าหัวสิงโต กินมื้อสายในตลาดคุโรมง บ่ายเลือกเที่ยวย่านเรโทรชินเซไกหรือแหล่งอนิเมะเดนเดนทาวน์ แล้วปิดท้ายคืนคริสต์มาสด้วยเนื้อย่างและไฟประดับรอบนัมบะ",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Osaka_Kuromon_Ichiba_Market_2017-12_%281%29.jpg/960px-Osaka_Kuromon_Ichiba_Market_2017-12_%281%29.jpg",
-     "caption": "Kuromon Market เดือน ธ.ค.",
-     "credit": "Mr.ちゅらさん · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Osaka_Kuromon_Ichiba_Market_2017-12_(1).jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Night_of_Tsutenkaku_%26_Shinsekai_Osaka_2026-11.jpg/960px-Night_of_Tsutenkaku_%26_Shinsekai_Osaka_2026-11.jpg",
-     "caption": "Shinsekai ยามค่ำ",
-     "credit": "Mr.ちゅらさん · CC BY 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Night_of_Tsutenkaku_&_Shinsekai_Osaka_2026-11.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Shinsekai_and_Tsutenkaku_at_night_2019-04-12.jpg/960px-Shinsekai_and_Tsutenkaku_at_night_2019-04-12.jpg",
-     "caption": "Tsutenkaku",
-     "credit": "Dick Thomas Johnson from Tokyo · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Shinsekai_and_Tsutenkaku_at_night_2019-04-12.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Midosuji_illumination_at_24th_December_2014_%283%29.JPG/960px-Midosuji_illumination_at_24th_December_2014_%283%29.JPG",
-     "caption": "Midosuji ยามค่ำคืนคริสต์มาสอีฟ",
-     "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Midosuji_illumination_at_24th_December_2014_(3).JPG"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Dontonbori_%2854218757781%29.jpg/960px-Dontonbori_%2854218757781%29.jpg",
-     "caption": "Dotonbori ช่วงคริสต์มาส",
-     "credit": "Jeffrey Hayes · CC BY 2.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Dontonbori_(54218757781).jpg"
-    }
-   ],
    "title": "เดินกินย่านเก่าโอซาก้า และคืนคริสต์มาส",
-   "depart": "ออก 08:30",
+   "depart": "ออก 10:15",
+   "intro": "วันคริสต์มาสเริ่มช้าๆ ตามจังหวะสบายๆ เช้าไหว้ศาลเจ้าหัวสิงโต กินมื้อสายในตลาดคุโรมงตามใจชอบ บ่ายเดินเที่ยวย่านเกมและอนิเมะเดนเดนทาวน์ ต่อด้วยชินเซไกและหอสึเทนคาคุ แล้วปิดท้ายคืนคริสต์มาสด้วยชาบูหมูและไฟประดับรอบนัมบะ",
+   "tip": {
+    "place": "Kuromon Market",
+    "text": "ซื้อแล้วกินที่หน้าร้านหรือมุมที่ร้านจัดไว้ ไม่เดินไปกินไป และร้านส่วนใหญ่ไม่รับขยะของร้านอื่น ถือกลับไปทิ้งที่ร้านที่ซื้อมา"
+   },
    "places": [
     "Namba Yasaka Shrine",
     "Kuromon Market",
-    "Shinsekai · Tsutenkaku",
     "Den Den Town",
-    "Shinsaibashi",
-    "Yakiniku Rikimaru",
-    "ไฟคริสต์มาส Namba Parks"
+    "Shinsekai · Tsutenkaku",
+    "Kinno Buta",
+    "ไฟคริสต์มาส Namba"
    ],
    "stops": [
     {
      "id": "d7-yasaka",
      "kind": "place",
-     "time": "08:30",
+     "time": "10:15",
      "name": "Namba Yasaka Shrine",
      "jp": "難波八阪神社",
      "text": "ศาลเจ้าเล็กๆ กลางย่านนัมบะ ที่มีเวทีรูปหัวสิงโตยักษ์สูงราว 12 เมตร อ้าปากกว้างเหมือนจะกลืนเคราะห์ร้ายทิ้ง ชาวโอซาก้ามาขอพรเรื่องการงานและการสอบ",
@@ -1624,10 +1376,10 @@
     {
      "id": "d7-kuromon",
      "kind": "meal",
-     "time": "09:15",
+     "time": "11:15",
      "name": "Kuromon Market",
      "jp": "黒門市場",
-     "text": "ตลาดสดอายุราวสองร้อยปีที่ได้ชื่อว่าครัวของโอซาก้า ร้านค้ากว่าร้อยร้านขายอาหารทะเลสด ทูน่า หอยเชลล์ย่างเนย และเนื้อวากิวเสียบไม้ย่างร้อนๆ เดินชิมทีละร้านเป็นมื้อสายที่ทั้งอิ่มและสนุก",
+     "text": "ตลาดสดอายุราวสองร้อยปีที่ได้ชื่อว่าครัวของโอซาก้า ร้านค้ากว่าร้อยร้านขายอาหารทะเลสด ทูน่า หอยเชลล์ย่างเนย และเนื้อวากิวเสียบไม้ย่างร้อนๆ เดินชิมทีละร้านเป็นมื้อกลางวันที่ทั้งอิ่มและสนุก เลือกกินตามใจชอบ",
      "photos": [
       {
        "src": "img/d7-kuromon-1.webp",
@@ -1651,14 +1403,14 @@
        "bg": "#675f58"
       }
      ],
-     "meal": "มื้อสาย",
+     "meal": "มื้อกลางวัน",
      "signature": "หอยเชลล์ย่าง ซาชิมิทูน่า และวากิวเสียบไม้"
     },
     {
      "id": "d7-shinsekai",
      "kind": "place",
-     "time": "11:30",
-     "name": "Shinsekai & Tsutenkaku · Den Den Town",
+     "time": "13:00",
+     "name": "Den Den Town · Shinsekai & Tsutenkaku",
      "jp": "新世界・通天閣・でんでんタウン",
      "text": "ชินเซไกคือย่านเรโทรที่สร้างขึ้นในปี 1912 หอคอยสึเทนคาคุตั้งตระหง่านกลางถนนที่เต็มไปด้วยป้ายไฟสีสดและร้านคุชิคัตสึ ของทอดเสียบไม้ที่จิ้มซอสได้ครั้งเดียวเท่านั้น\nส่วนคนที่ชอบเกมและอนิเมะ เดนเดนทาวน์อยู่ห่างไปไม่ไกล มีร้านฟิกเกอร์และตู้กาชาปองให้เลือกไม่หมด",
      "photos": [
@@ -1688,7 +1440,7 @@
     {
      "id": "d7-cafe",
      "kind": "place",
-     "time": "14:15",
+     "time": "17:15",
      "name": "ชินไซบาชิ & LiLo Coffee Kissa",
      "jp": "心斎橋・LiLo Coffee Kissa",
      "text": "บ่ายนี้ช้อปต่อแบบสบายๆ ที่ชินไซบาชิ แล้วแวะพักขาที่ LiLo Coffee Kissa คาเฟ่บรรยากาศคิซซาเท็ง ร้านกาแฟญี่ปุ่นยุคโชวะ จิบกาแฟดริปอุ่นๆ ก่อนออกไปมื้อค่ำ",
@@ -1724,42 +1476,35 @@
      ]
     },
     {
-     "id": "d7-rikimaru",
+     "id": "d3-kinnobuta",
      "kind": "meal",
-     "time": "18:00",
-     "name": "Yakiniku Rikimaru Shinsaibashi",
-     "jp": "焼肉力丸 心斎橋店",
-     "text": "ฉลองคืนคริสต์มาสด้วยยากินิกุ ปิ้งเนื้อบนเตาร้อนกลางโต๊ะแบบบุฟเฟต์ 90 นาที เนื้อแต่ละส่วนมีลายไขมันสวย ย่างเพียงไม่กี่วินาทีก็หอมไปทั้งโต๊ะ",
+     "time": "19:00",
+     "name": "Kinno Buta PREMIUM Shinsaibashi",
+     "jp": "きんのぶた PREMIUM 心斎橋",
+     "text": "ชาบูหมูแบบบุฟเฟต์ในชินไซบาชิ ลวกหมูสไลซ์บางในน้ำซุปร้อนเพียงไม่กี่วินาทีจนเนื้อนุ่ม จิ้มซอสตามชอบ เติมผักและเส้นได้ไม่อั้น เป็นมื้ออบอุ่นปิดท้ายคืนคริสต์มาส",
      "photos": [
       {
-       "src": "img/d7-rikimaru-1.webp",
-       "caption": "เนื้อวากิวหั่นบางย่างบนเตา (ภาพประกอบ)",
-       "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Sankaku_beef_slice_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg",
-       "bg": "#6a433d"
+       "src": "img/d3-kinnobuta-1.webp",
+       "caption": "หม้อชาบูน้ำซุปพร้อมน้ำจิ้ม (ภาพประกอบ)",
+       "credit": "NORTLAUKAU 26088 JP · CC0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:JP_%E6%B2%96%E7%B9%A9_Okinawa_%E9%82%A3%E9%9C%B8_Naha_%E5%AE%89%E9%87%8C%E5%AE%B6_Asatoya_ShabuShabu_Hotpot_Restaurant_%E5%AE%89%E9%87%8C1%E4%B8%81%E7%9B%AE_3%E2%88%9213_MK_February_2026_N13P_113.jpg",
+       "bg": "#7d6552"
       },
       {
-       "src": "img/d7-rikimaru-2.webp",
-       "caption": "เนื้อสันในย่างยากินิกุ (ภาพประกอบ)",
-       "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tomosankaku_beef_cut_on_a_yakiniku_grill_in_Shinjuku,_Tokyo.jpg",
-       "bg": "#6a3f3d"
-      },
-      {
-       "src": "img/d7-rikimaru-3.webp",
-       "caption": "เนื้อสไลซ์ลายหินอ่อนย่างร้อนๆ (ภาพประกอบ)",
-       "credit": "Syced · CC0 · Wikimedia Commons",
-       "page": "https://commons.wikimedia.org/wiki/File:Tatebara_beef_slices_grilling_at_a_yakiniku_restaurant_in_Shinjuku,_Tokyo.jpg",
-       "bg": "#734c44"
+       "src": "img/d3-kinnobuta-2.webp",
+       "caption": "เนื้อสไลซ์และผักสำหรับชาบู (ภาพประกอบ)",
+       "credit": "Teacher83 · CC BY-SA 3.0 · Wikimedia Commons",
+       "page": "https://commons.wikimedia.org/wiki/File:A_portion_of_Korean_Shabu-Shabu.jpg",
+       "bg": "#8a5f53"
       }
      ],
      "meal": "มื้อค่ำ",
-     "signature": "เนื้อย่างยากินิกุ"
+     "signature": "ชาบูหมูสไลซ์บาง"
     },
     {
      "id": "d7-lights",
      "kind": "light",
-     "time": "20:00",
+     "time": "20:45",
      "name": "ไฟประดับนัมบะคืนคริสต์มาส",
      "jp": "なんばパークス イルミネーション",
      "text": "ย่านนัมบะประดับไฟฤดูหนาว Namba Hikari Tabi ด้วยหลอด LED ราวหนึ่งล้านดวง ที่ Namba Parks มีน้ำตกแห่งแสงยาว 18 เมตรไหลลงจากสวนลอยฟ้าชั้นบน\nเดินเล่นต่อไปถึงริมคลองโดทงโบริ ปิดคืนคริสต์มาสท่ามกลางแสงไฟทั้งย่าน",
@@ -1789,33 +1534,10 @@
      "season": "Namba Hikari Tabi 2026 · ถึง 14 ก.พ. 2027 · 17:00–24:00"
     }
    ],
-   "tip": {
-    "place": "Kuromon Market",
-    "text": "ซื้อแล้วกินที่หน้าร้านหรือมุมที่ร้านจัดไว้ ไม่เดินไปกินไป และร้านส่วนใหญ่ไม่รับขยะของร้านอื่น ถือกลับไปทิ้งที่ร้านที่ซื้อมา"
-   }
+   "photos": []
   },
   "8": {
    "intro": "เช้าวันสุดท้าย เก็บของฝากขึ้นชื่อของโอซาก้า มื้อกลางวันส่งท้ายด้วยปูที่โดทงโบริ แล้วนั่งรถบัสจากตึกโรงแรมไปสนามบิน บินกลับบ้านพร้อมความทรงจำเต็มกระเป๋า",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Crab_sign_on_Kani_Doraku_Dotombori_honten_on_21st_October_2020.jpg/960px-Crab_sign_on_Kani_Doraku_Dotombori_honten_on_21st_October_2020.jpg",
-     "caption": "ป้ายปู Kani Doraku",
-     "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Crab_sign_on_Kani_Doraku_Dotombori_honten_on_21st_October_2020.jp"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kani_Doraku_Restaurant_20190201.jpg/960px-Kani_Doraku_Restaurant_20190201.jpg",
-     "caption": "Kani Doraku Dotonbori Honten",
-     "credit": "そらみみ · CC BY-SA 4.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Kani_Doraku_Restaurant_20190201.jpg"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Dotombori_at_night_1.jpg/960px-Dotombori_at_night_1.jpg",
-     "caption": "Dotonbori ยามค่ำ ธ.ค.",
-     "credit": "そらみみ · CC BY-SA 3.0 · Wikimedia Commons",
-     "page": "https://commons.wikimedia.org/wiki/File:Dotombori_at_night_1.jpg"
-    }
-   ],
    "title": "ของฝากชิ้นสุดท้าย แล้วบินกลับบ้าน",
    "depart": "ออก 09:00",
    "places": [
@@ -1914,7 +1636,8 @@
    "tip": {
     "place": "คุณลุงริคุโร",
     "text": "ที่ร้านคุณลุงริคุโร ได้ยินเสียงกระดิ่งเมื่อไหร่ แปลว่าชีสเค้กถาดใหม่เพิ่งออกจากเตา ต่อคิวช่วงนั้นจะได้ก้อนที่ยังอุ่นอยู่"
-   }
+   },
+   "photos": []
   }
  },
  "tipCards": [
@@ -1995,7 +1718,7 @@
      "bg": "#795837"
     }
    ],
-   "area": "Dotonbori · D3, D7",
+   "area": "Dotonbori · D6–7",
    "signature": "ยามาอิโมะยากิ โอโคโนมิยากิมันภูเขา"
   },
   {
@@ -2026,7 +1749,7 @@
      "bg": "#b7a993"
     }
    ],
-   "area": "Namba · D8",
+   "area": "Namba · D6, D8",
    "signature": "แกงกะหรี่คลุกข้าวกับไข่ดิบ"
   },
   {
@@ -2119,7 +1842,7 @@
      "bg": "#71797f"
     }
    ],
-   "area": "USJ · D4 กลุ่มเด็ก",
+   "area": "USJ · D4 กลุ่มน้องๆ",
    "signature": "พิซซ่ามาริโอและเมนูธีมเห็ด"
   },
   {
@@ -2150,7 +1873,7 @@
      "bg": "#4f4741"
     }
    ],
-   "area": "USJ · D4 กลุ่มเด็ก",
+   "area": "USJ · D4 กลุ่มน้องๆ",
    "signature": "บัตเตอร์เบียร์และจานรวมแบบอังกฤษ"
   },
   {
@@ -2181,7 +1904,7 @@
      "bg": "#a6797b"
     }
    ],
-   "area": "Nara · D2",
+   "area": "Nara · D1",
    "signature": "คามาเมชิเจ็ดอย่างสไตล์นารา"
   },
   {
@@ -2269,7 +1992,7 @@
      "bg": "#4b3a31"
     }
    ],
-   "area": "Nara · D2",
+   "area": "Nara · D1",
    "signature": "โมจิโยโมกิไส้ถั่วแดง"
   },
   {
@@ -2300,7 +2023,7 @@
      "bg": "#786a5d"
     }
    ],
-   "area": "Kitahama · D6",
+   "area": "Kitahama · ถ้ามีเวลา",
    "signature": "ชุดน้ำชายามบ่ายกับสโคน"
   },
   {
@@ -2331,7 +2054,7 @@
      "bg": "#9e9790"
     }
    ],
-   "area": "Hozenji · D3",
+   "area": "Hozenji · D6–7",
    "signature": "เซ็นไซ ซุปถั่วแดงโมจิสองถ้วย"
   },
   {
@@ -2518,7 +2241,7 @@
      "bg": "#6c5d56"
     }
    ],
-   "area": "Uji · D6",
+   "area": "Uji · D3",
    "signature": "เยลลี่ชาเขียวในกระบอกไม้ไผ่"
   },
   {
@@ -2549,7 +2272,7 @@
      "bg": "#96685e"
     }
    ],
-   "area": "Uji · D6",
+   "area": "Uji · D3",
    "signature": "มัทฉะกับขนมวากาชิ"
   }
  ],
@@ -2558,7 +2281,7 @@
    "id": "umeda",
    "name": "Umeda",
    "jp": "梅田",
-   "when": "D1 ค่ำ · D2 บ่ายถึงค่ำ",
+   "when": "D1 ค่ำ · D2 ทั้งวัน",
    "intro": "ย่านห้างใหญ่ทางเหนือของโอซาก้า เชื่อมกันด้วยทางเดินใต้ดินและสะพานลอย เดือนธันวาคมไฟคริสต์มาสประดับทั้งย่าน",
    "items": [
     {
@@ -2716,7 +2439,7 @@
    "id": "nara",
    "name": "Nara",
    "jp": "奈良",
-   "when": "D2 เช้า",
+   "when": "D1 บ่าย",
    "intro": "เมืองหลวงเก่าของญี่ปุ่น วัดและศาลเจ้าอายุนับพันปีกระจายอยู่ในสวนกว้างที่มีกวางเดินเล่นอิสระ",
    "items": [
     {
@@ -2842,7 +2565,7 @@
    "id": "castle",
    "name": "Osaka Castle",
    "jp": "大阪城",
-   "when": "D3 เช้า",
+   "when": "D6 ตอนเย็น",
    "intro": "สวนรอบปราสาทกว้างกว่าที่คิด มีทั้งศาลเจ้า พิพิธภัณฑ์ และอาคารเก่าที่กลายเป็นร้านอาหารและร้านของฝาก",
    "items": [
     {
@@ -2938,7 +2661,7 @@
    "id": "namba",
    "name": "Namba · Shinsaibashi",
    "jp": "難波・心斎橋",
-   "when": "D3 · D7 · D8",
+   "when": "D6 · D7 · D8",
    "intro": "ย่านช้อปปิ้งที่คึกคักที่สุดของโอซาก้า ถนนมีหลังคาคลุมต่อเนื่องไปถึงแสงไฟริมคลองโดทงโบริ และอยู่ใกล้โรงแรมช่วงหลังของทริป",
    "items": [
     {
@@ -3467,7 +3190,7 @@
    "id": "uji",
    "name": "Uji · Fushimi",
    "jp": "宇治・伏見",
-   "when": "D6",
+   "when": "D3",
    "intro": "เมืองชาริมแม่น้ำและย่านศาลเจ้าจิ้งจอก ของฝากที่นี่หาไม่ได้ในเมืองใหญ่ ทั้งมัทฉะจากต้นกำเนิดและของที่ระลึกรูปจิ้งจอก",
    "items": [
     {
@@ -3819,5 +3542,27 @@
    "ถ้าคนแน่น ระบบอาจหยุดแจก จึงควรกดทันทีที่ 08:00",
    "บัตรนี้ใช้เข้าโซนเท่านั้น ร้านที่แจกบัตรของร้านเองต้องรับแยก"
   ]
- }
+ },
+ "prep": [
+  {
+   "title": "Visit Japan Web",
+   "text": "ลงทะเบียนก่อนบินเพื่อรับ QR สำหรับตรวจคนเข้าเมืองและศุลกากร ทำล่วงหน้าที่บ้านได้"
+  },
+  {
+   "title": "eSIM หรือ Pocket WiFi",
+   "text": "เตรียมอินเทอร์เน็ตให้ทุกคน อย่างน้อยหนึ่งเครื่องต่อกลุ่มย่อยที่แยกกันเที่ยว"
+  },
+  {
+   "title": "เงินสดเยน",
+   "text": "พกเงินสดติดตัวเผื่อร้านเก่า แผงตลาด และศาลเจ้าที่ไม่รับบัตร"
+  },
+  {
+   "title": "พาสปอร์ตตัวจริง",
+   "text": "ต้องใช้ทุกครั้งที่ขอคืนภาษี (Tax-free) พกติดตัวเวลาช้อปปิ้ง"
+  },
+  {
+   "title": "เสื้อกันหนาว",
+   "text": "ใส่หลายชั้น ในรถไฟและห้างอุ่นแต่ข้างนอกลมหนาว"
+  }
+ ]
 }

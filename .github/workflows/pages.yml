@@ -24,7 +24,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate trip data
-        run: python3 -c "import json; t=json.load(open('site/data/trip.json')); assert len(t['days']) == 8, 'expected 8 days'"
+        run: |
+          python3 - <<'PY'
+          import json, re
+          t = json.load(open('site/data/trip.json'))
+          assert len(t['days']) == 8, 'expected 8 days'
+          p = json.load(open('site/data/private.json'))
+          assert len(p['days']) == 8 and len(p['stories']) == 8, 'private data incomplete'
+          # the repo is public: no booking names, phone numbers (other than public emergency lines) or budgets
+          blob = open('site/data/trip.json', encoding='utf-8').read() + open('site/data/private.json', encoding='utf-8').read()
+          for rx in (r'Sangkham|Moosiri', r'\+81', r'(?<![\d-])06-6372|06-6282|06-4256|072-461', r'งบ ?~?¥'):
+              assert not re.search(rx, blob), f'sensitive text found: {rx}'
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
