@@ -320,7 +320,7 @@
           const i = dd.time.indexOf(d.iso);
           return i < 0
             ? ""
-            : `<li><span>D${d.n}</span><i aria-hidden="true">${WX(dd.weather_code[i])}</i><b>${Math.round(dd.temperature_2m_max[i])}°</b><small>${Math.round(dd.temperature_2m_min[i])}°</small><em>${dd.precipitation_probability_max[i] ?? "–"}%</em></li>`;
+            : `<li><span>D${d.n}</span><u>${esc(d.date.split(" ").slice(0, 2).join(" "))}</u><i aria-hidden="true">${WX(dd.weather_code[i])}</i><b>${Math.round(dd.temperature_2m_max[i])}°</b><small>${Math.round(dd.temperature_2m_min[i])}°</small><em>${dd.precipitation_probability_max[i] ?? "–"}%</em></li>`;
         })
         .join("");
       if (!rows) return;
