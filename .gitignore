@@ -12,3 +12,4 @@ __pycache__/
 
 # Local HyperFrames working directory for Story 2 (raw audio, cache, drafts)
 story2/
+story3/
