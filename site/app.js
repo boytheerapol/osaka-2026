@@ -169,6 +169,11 @@
     p?.credit
       ? `<details class="cred"><summary aria-label="ที่มารูป">i</summary><p>${esc(p.credit)}${httpsUrl(p.page) ? ` · <a href="${esc(p.page)}" target="_blank" rel="noopener">ที่มา</a>` : ""}</p></details>`
       : "";
+  // Photos under img/ have an 800px copy in img/m/: phones with a 2x screen get the small file, bigger screens the full one.
+  const photoSet = (src) =>
+    /^img\/[^/]+\.webp$/.test(src || "")
+      ? ` srcset="${esc(src.replace("img/", "img/m/"))} 800w, ${esc(src)} 1200w" sizes="(max-width: 520px) 100vw, 520px"`
+      : "";
   function carousel(photos, label = "รูปไฮไลต์", eager = false) {
     if (!photos || !photos.length) return "";
     return `<div class="carousel" data-carousel>
@@ -178,7 +183,7 @@
             (
               p,
               i,
-            ) => `<figure class="slide"${bgStyle(p)}><img src="${esc(p.src || p.url)}" alt="${esc(p.caption)}" loading="${!i && eager ? "eager" : "lazy"}" decoding="async" onload="this.classList.add('in')" onerror="this.classList.add('in')">
+            ) => `<figure class="slide"${bgStyle(p)}><img src="${esc(p.src || p.url)}"${photoSet(p.src || p.url)} alt="${esc(p.caption)}" loading="${!i && eager ? "eager" : "lazy"}" decoding="async" onload="this.classList.add('in')" onerror="this.classList.add('in')">
           <figcaption>${esc(p.caption)}</figcaption>
           ${credit(p)}</figure>`,
           )
@@ -285,7 +290,7 @@
   const HERO_SRC = "img/d5-kiyomizu-1.webp";
   const pic = (p, eager = false) =>
     p?.src
-      ? `<img src="${esc(p.src)}" alt="${esc(p.caption)}" loading="${eager ? "eager" : "lazy"}"${eager ? ' fetchpriority="high"' : ""} decoding="async" onload="this.classList.add('in')" onerror="this.classList.add('in')">`
+      ? `<img src="${esc(p.src)}"${photoSet(p.src)} alt="${esc(p.caption)}" loading="${eager ? "eager" : "lazy"}"${eager ? ' fetchpriority="high"' : ""} decoding="async" onload="this.classList.add('in')" onerror="this.classList.add('in')">`
       : "";
   /* ---------- countdown + forecast (Open-Meteo, optional: the strip works without it) ---------- */
   const dayNum = (iso) => Math.round(Date.parse(iso + "T00:00:00Z") / 864e5);
@@ -1112,6 +1117,55 @@
     $(".daybar a.on")?.scrollIntoView({ inline: "center", block: "nearest" });
     if (r.name === "go" && r.a && r.a !== "doc") store.set("osaka26-go-day", r.a);
   }
+  // First visit on a slow link: photos below the fold used to start only when scrolled near, so they showed blank.
+  // After the page is drawn, load its photos in order, three at a time, then the rest of the trip's photos
+  // in the background (skipped on Data Saver / slow links). The service worker keeps them, so later visits are instant.
+  const warmed = new Set();
+  let warmQueue = [];
+  let warming = 0;
+  function warmNext() {
+    while (warming < 3 && warmQueue.length) {
+      const el = warmQueue.shift();
+      if (el.complete) continue;
+      warming++;
+      const done = () => {
+        warming--;
+        warmNext();
+      };
+      const im = new Image();
+      im.sizes = el.sizes;
+      if (el.srcset) im.srcset = el.srcset;
+      im.onload = im.onerror = done;
+      im.src = el.src;
+    }
+  }
+  function warmPhotos(root) {
+    const imgs = [...root.querySelectorAll("img[loading=lazy]")].filter(
+      (i) => !warmed.has(i.getAttribute("src")),
+    );
+    imgs.forEach((i) => warmed.add(i.getAttribute("src")));
+    warmQueue = imgs.concat(warmQueue);
+    warmNext();
+  }
+  function warmTrip() {
+    const c = navigator.connection;
+    if (c?.saveData || /(^|-)2g$|3g$/.test(c?.effectiveType || "")) return;
+    const srcs = [];
+    JSON.stringify(T, (k, v) => {
+      if (k === "src" && /^img\/[^/]+\.webp$/.test(v)) srcs.push(v);
+      return v;
+    });
+    srcs.forEach((src) => {
+      if (warmed.has(src)) return;
+      warmed.add(src);
+      const el = new Image();
+      el.sizes = "(max-width: 520px) 100vw, 520px";
+      el.srcset = photoSet(src).match(/srcset="([^"]+)"/)[1].replace(/&#x2F;/g, "/");
+      el.src = src;
+      warmQueue.push(el);
+    });
+    warmNext();
+  }
   function renderGo(r, main) {
     main.innerHTML = `<p class="loading">กำลังโหลดโหมดหัวหน้าทัวร์…</p>`;
     loadPrivate()
@@ -1128,6 +1182,7 @@
                 : viewGoMenu();
         initGo(r);
         initCarousels(main);
+        warmPhotos(main);
         if (!(r.a && r.a !== "doc")) scrollTo(0, 0);
       })
       .catch(() => {
@@ -1182,6 +1237,12 @@
       a.classList.toggle("on", a.dataset.tab === tab),
     );
     initCarousels(main);
+    warmPhotos(main);
+    if (!warmed.has("*")) {
+      warmed.add("*");
+      const go = () => setTimeout(warmTrip, 1500);
+      document.readyState === "complete" ? go() : addEventListener("load", go, { once: true });
+    }
     if (!(travel && r.a)) scrollTo(0, 0);
     document.title = travel
       ? "เดินทาง · Osaka 2026"
