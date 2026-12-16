@@ -10,7 +10,7 @@ from pathlib import Path
 from PIL import Image
 
 SITE = Path(__file__).resolve().parent.parent / "site"
-BASE = "https://boytheerapol.github.io/osaka-2026"
+BASE = "https://cheerholidays.github.io/osaka-2026"
 
 
 def card(src: Path, dest: Path):

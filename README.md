@@ -2,7 +2,7 @@
 
 เว็บโปรแกรมทริป CHEER Holidays 19–26 ธ.ค. 2026 (Osaka · Kyoto · Nara · Uji) — static site บน GitHub Pages (HTML/CSS/JS ล้วน ไม่มีขั้น build, ใช้ออฟไลน์ได้แบบ PWA)
 
-**URL:** https://boytheerapol.github.io/osaka-2026/
+**URL:** https://cheerholidays.github.io/osaka-2026/
 
 ## สองโหมด
 - **โหมดลูกค้า** — hero แอนิเมชัน, การ์ดรายวัน, หน้ารายวัน, กิน, ช้อป/เที่ยว (แยกตามย่าน), คู่มือ (เคล็ดลับ + QR แชร์) · ไม่แสดงราคา แผนที่ เลขจอง ป้ายยืนยัน/ประมาณการ หรือแผนสำรอง

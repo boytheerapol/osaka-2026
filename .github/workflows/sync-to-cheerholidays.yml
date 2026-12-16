@@ -1,0 +1,51 @@
+name: Sync to cheerholidays/osaka-2026
+
+# Mirrors main to the customer-facing repo cheerholidays/osaka-2026 as a snapshot
+# (no commit history, author = CHEER Holidays). Needs the repo secret CHEER_DEPLOY_KEY
+# (private half of an SSH deploy key with write access on cheerholidays/osaka-2026).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-cheer
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'boytheerapol/osaka-2026'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check secret
+        env:
+          KEY: ${{ secrets.CHEER_DEPLOY_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then echo "::error::CHEER_DEPLOY_KEY secret is missing"; exit 1; fi
+      - name: Mirror files
+        env:
+          KEY: ${{ secrets.CHEER_DEPLOY_KEY }}
+        run: |
+          set -euo pipefail
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/cheer_key && chmod 600 ~/.ssh/cheer_key
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/cheer_key -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:cheerholidays/osaka-2026.git "$RUNNER_TEMP/target" 2>/dev/null \
+            || { mkdir "$RUNNER_TEMP/target"; git -C "$RUNNER_TEMP/target" init -q -b main; git -C "$RUNNER_TEMP/target" remote add origin git@github.com:cheerholidays/osaka-2026.git; }
+          rsync -a --delete \
+            --exclude='.git/' --exclude='.claude/' \
+            --exclude='.github/workflows/sync-to-cheerholidays.yml' \
+            ./ "$RUNNER_TEMP/target/"
+          cd "$RUNNER_TEMP/target"
+          git config user.name "CHEER Holidays"
+          git config user.email "noreply@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to sync"; exit 0; fi
+          git commit -q -m "Update site $(date -u +%Y-%m-%d\ %H:%M) UTC"
+          git push origin HEAD:main
