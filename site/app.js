@@ -1222,8 +1222,33 @@
     d.showModal();
     v.play().catch(() => {});
   }
+  /* Auto-advance a horizontal card rail; loops back to the first card. Pauses on touch/hover/focus, when off-screen, or with reduced motion. */
+  function autoRail(rail, ms = 3200) {
+    if (!rail || rail.children.length < 2) return;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let paused = false, visible = false, resumeAt = 0;
+    const hold = () => { resumeAt = Date.now() + 6000; };
+    ["pointerdown", "touchstart", "wheel", "focusin"].forEach((ev) => rail.addEventListener(ev, hold, { passive: true }));
+    rail.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") paused = true; });
+    rail.addEventListener("pointerleave", () => { paused = false; });
+    new IntersectionObserver((en) => { visible = en[0].isIntersecting; }).observe(rail);
+    const timer = setInterval(() => {
+      if (!rail.isConnected) return clearInterval(timer);
+      if (paused || !visible || document.hidden || Date.now() < resumeAt) return;
+      const kids = [...rail.children], rb = rail.getBoundingClientRect();
+      const pad = parseFloat(getComputedStyle(rail).scrollPaddingInlineStart) || 0;
+      const atEnd = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
+      let target = kids[0];
+      if (!atEnd) target = kids.find((k) => k.getBoundingClientRect().left - rb.left > pad + 8) || kids[0];
+      const dx = target.getBoundingClientRect().left - rb.left - pad;
+      rail.scrollBy({ left: dx, behavior: "smooth" });
+    }, ms);
+  }
+
   function initHome() {
     initPulse();
+    autoRail($(".lrow"), 3200);
+    autoRail($(".meals2"), 4000);
     $$("[data-video]").forEach((b) => b.addEventListener("click", openVideo));
     $$("[data-to]").forEach((b) =>
       b.addEventListener("click", () => {
